@@ -1,0 +1,43 @@
+{
+  "firmware": {
+    "GrayD10.hex": "4F2E35ABA1307B4EC70BB1078DB5B410595D05E5ACFE5FC6E54AB358AD4838C6",
+    "LeonardoDual.hex": "408A46FC32F069DE3BBF0A72871F14BF6EE0F74B4B2DC39BB5E6053FBDCC710F",
+    "LeonardoNano.hex": "5B90B06C45AF802F47E55AC1E6BBCF598D6594459848C8BDC3DA2CDA20BD9C0E",
+    "MotorLeonardo.hex": "930B0B314823A285E16751F26F3420A3B6BD1EC39E143C83283DF67F9DAC532B",
+    "Nano.hex": "45248E64BAB4020361644AC4EE569D2C4B6F91AAD2B7A55AC3E6525B92A5075C"
+  },
+  "version": "4.1.0",
+  "controllerIdentities": [
+    {
+      "image": "GrayD10.hex",
+      "role": "HID",
+      "version": "1.0",
+      "family": "V1"
+    },
+    {
+      "image": "LeonardoNano.hex",
+      "role": "HID",
+      "version": "1.0",
+      "family": "V2"
+    },
+    {
+      "image": "Nano.hex",
+      "role": "MOTOR",
+      "version": "1.0",
+      "family": "V2"
+    },
+    {
+      "image": "LeonardoDual.hex",
+      "role": "HID",
+      "version": "1.0",
+      "family": "V3"
+    },
+    {
+      "image": "MotorLeonardo.hex",
+      "role": "MOTOR",
+      "version": "1.0",
+      "family": "V3"
+    }
+  ],
+  "hardwareTested": false
+}

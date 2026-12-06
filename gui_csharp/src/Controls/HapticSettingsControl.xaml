@@ -1,0 +1,57 @@
+<UserControl x:Class="PedalCalibrator3Axis.Controls.HapticSettingsControl"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ xmlns:services="clr-namespace:PedalCalibrator3Axis.Services">
+ <UserControl.Resources><services:LocalizedTextConverter x:Key="LocalizedGame"/></UserControl.Resources>
+ <Viewbox Stretch="Uniform">
+  <StackPanel Margin="20,16" Width="1020" HorizontalAlignment="Stretch">
+   <TextBlock Text="{DynamicResource Loc.C0CE7853C9B8BB10}" FontSize="21" FontWeight="Bold" Foreground="White"/>
+   <TextBlock Text="{DynamicResource Loc.CF06E7E8C8526FA1}" Foreground="#A8B3CA" Margin="0,6,0,18" TextWrapping="Wrap"/>
+   <WrapPanel Margin="0,0,0,18">
+    <StackPanel Margin="0,0,24,8"><TextBlock Text="{DynamicResource Loc.1F9843B8DF6BDD49}" Foreground="#A8B3CA" Margin="0,0,0,5"/><ComboBox x:Name="GameSelector" Width="280" Height="32" SelectionChanged="OnGameChanged"><ComboBox.ItemTemplate><DataTemplate><TextBlock><TextBlock.Text><MultiBinding Converter="{StaticResource LocalizedGame}"><Binding/><Binding Source="{x:Static services:LocalizationService.State}" Path="Language"/></MultiBinding></TextBlock.Text></TextBlock></DataTemplate></ComboBox.ItemTemplate></ComboBox></StackPanel>
+    <StackPanel><TextBlock Text="{DynamicResource Loc.6826F38E58A09B11}" Foreground="#A8B3CA" Margin="0,0,0,5"/><ComboBox x:Name="SourceSelector" Width="235" Height="32" SelectionChanged="OnChanged"><ComboBoxItem Content="{DynamicResource Loc.BB4E7E7A6D0455B7}"/><ComboBoxItem Content="{DynamicResource Loc.C2B9BCFD92385F53}"/><ComboBoxItem Content="{DynamicResource Loc.03F5AF638922B8B6}"/></ComboBox></StackPanel>
+   </WrapPanel>
+   <Border Background="#141D2D" BorderBrush="#34516D" BorderThickness="1" CornerRadius="8" Padding="14" Margin="0,0,0,18">
+    <TextBlock x:Name="TelemetryStatus" Text="{DynamicResource Loc.FABB898FE5FF8FB3}" Foreground="#6DDCFF" FontSize="13" TextWrapping="Wrap"/>
+   </Border>
+   <Grid>
+    <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="20"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+    <Border Grid.Column="0" Background="#151A26" BorderBrush="#34404F" BorderThickness="1" CornerRadius="8" Padding="20">
+     <StackPanel>
+      <CheckBox x:Name="AbsEnabled" Content="{DynamicResource Loc.87F6B3C3363F41A0}" FontSize="18" Foreground="White" Click="OnChanged"/>
+      <TextBlock Text="{DynamicResource Loc.8E227ACDB22FB1FB}" Foreground="#A8B3CA" Margin="0,12,0,18" TextWrapping="Wrap"/>
+      <TextBlock x:Name="AbsValue" Foreground="#00E5FF" FontSize="16"/>
+      <Slider x:Name="AbsPower" Minimum="0" Maximum="100" Value="65" TickFrequency="5" IsSnapToTickEnabled="True" Margin="0,12,0,20" ValueChanged="OnChanged"/>
+      <Button Content="{DynamicResource Loc.095813B19EECC754}" Click="OnTestAbs" Height="36" Background="#163D50" Foreground="White"/>
+     </StackPanel>
+    </Border>
+    <Border Grid.Column="2" Background="#211A22" BorderBrush="#57404F" BorderThickness="1" CornerRadius="8" Padding="20">
+     <StackPanel>
+      <CheckBox x:Name="LockEnabled" Content="{DynamicResource Loc.640FBD0297DE9EA2}" FontSize="18" Foreground="White" Click="OnChanged"/>
+      <TextBlock Text="{DynamicResource Loc.48BCA2CC4BA2D58B}" Foreground="#C5AFC0" Margin="0,12,0,18" TextWrapping="Wrap"/>
+      <TextBlock x:Name="LockValue" Foreground="#FFAE76" FontSize="16"/>
+      <Slider x:Name="LockPower" Minimum="0" Maximum="100" Value="75" TickFrequency="5" IsSnapToTickEnabled="True" Margin="0,12,0,20" ValueChanged="OnChanged"/>
+      <Button Content="{DynamicResource Loc.7FF5FC88DE1DBA65}" Click="OnTestLock" Height="36" Background="#583021" Foreground="White"/>
+     </StackPanel>
+    </Border>
+   </Grid>
+   <StackPanel Margin="0,20,0,14">
+    <TextBlock x:Name="ThresholdValue" Foreground="#C1CADB" FontSize="13"/>
+    <Slider x:Name="LockThreshold" Minimum="1" Maximum="95" Value="20" TickFrequency="1" IsSnapToTickEnabled="True" ValueChanged="OnChanged" MaxWidth="440" HorizontalAlignment="Left" Width="440" Margin="0,8,0,0"/>
+   </StackPanel>
+   <Border Background="#1A1522" BorderBrush="#3B264A" BorderThickness="1" CornerRadius="6" Padding="14,10" Margin="0,0,0,14">
+    <Grid>
+     <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="130"/></Grid.ColumnDefinitions>
+     <StackPanel>
+      <TextBlock Text="{DynamicResource Loc.8CD7EEAECA16FF8D}" Foreground="#C882FF" FontSize="13"/>
+      <TextBlock x:Name="ManualPowerValue" Text="{DynamicResource Loc.3276353AC5CA5A61}" Foreground="#A8B3CA" FontSize="11" Margin="0,4,0,4"/>
+      <Slider x:Name="ManualHapticPower" Minimum="0" Maximum="255" Value="180" ValueChanged="OnManualPowerChanged" Margin="0,0,16,0"/>
+     </StackPanel>
+     <Button x:Name="ManualHapticTest" Grid.Column="1" Content="TEST · 250 ms" Height="36" Background="#4A186A" Foreground="White" Click="OnManualTest"/>
+    </Grid>
+   </Border>
+   <TextBlock Text="{DynamicResource Loc.E08F1184863DC05A}" Foreground="#A8B3CA" TextWrapping="Wrap" Margin="0,4,0,10"/>
+   <TextBlock Text="{DynamicResource Loc.225BD84329FEDE14}" Foreground="#8390A8" TextWrapping="Wrap"/>
+  </StackPanel>
+ </Viewbox>
+</UserControl>

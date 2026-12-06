@@ -1,0 +1,38 @@
+<UserControl x:Class="PedalCalibrator3Axis.Controls.FirmwareControl"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+ <Viewbox Stretch="Uniform" StretchDirection="DownOnly">
+  <Grid Width="1100" Height="610" Margin="20">
+   <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+   <StackPanel Margin="0,0,0,18"><TextBlock Text="FIRMWARE · SRC-X1F ESPORTS · GUI 4.1.0" Foreground="White" FontSize="26"/>
+    <TextBlock Text="Il modello selezionato in alto determina firmware, controller e collegamenti." Foreground="#A8B3CA" Margin="0,8,0,0"/>
+    <TextBlock x:Name="DeviceFirmwareDetails" Foreground="#6DDCFF" Margin="0,8,0,0"/>
+   </StackPanel>
+   <Grid Grid.Row="1"><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="20"/><ColumnDefinition/></Grid.ColumnDefinitions>
+    <Border Background="#151D2B" BorderBrush="#344455" BorderThickness="1" CornerRadius="8" Padding="20"><StackPanel>
+     <TextBlock Text="LEONARDO · PEDALI USB HID" Foreground="White" FontSize="20"/>
+     <TextBlock x:Name="HidDescription" Text="ATmega32U4 · ADS1115 + INA333 / HX711&#x0a;Rx / Ry / Rz · uscita 0–32767" Foreground="#A8B3CA" Margin="0,12"/>
+     <ComboBox x:Name="LeonardoPorts" Height="34"/>
+     <CheckBox x:Name="ConfirmLeonardo" Content="Confermo la porta del Leonardo" Foreground="#E4D4A4" Margin="0,12"/>
+     <Button x:Name="UploadLeonardo" Content="Carica firmware Leonardo" Height="40" Click="OnLeonardo"/>
+    </StackPanel></Border>
+    <Border x:Name="MotorBox" Grid.Column="2" Background="#151D2B" BorderBrush="#344455" BorderThickness="1" CornerRadius="8" Padding="20"><StackPanel>
+     <TextBlock x:Name="MotorTitle" Text="NANO · VIBRAZIONE" Foreground="White" FontSize="20"/>
+     <TextBlock x:Name="MotorDescription" Text="ATmega328P · D9 → TC4420 → MOSFET&#x0a;PWM 20 kHz · arresto automatico a scadenza comando" Foreground="#A8B3CA" Margin="0,12"/>
+     <TextBlock x:Name="MotorFirmwareDetails" Text="Controller motore non identificato" Foreground="#6DDCFF" Margin="0,0,0,8" TextWrapping="Wrap"/>
+     <ComboBox x:Name="NanoPorts" Height="34"/>
+     <CheckBox x:Name="OldBootloader" Content="Nano con vecchio bootloader (57600 baud)" Foreground="#A8B3CA" Margin="0,8,0,0"/>
+     <CheckBox x:Name="ConfirmNano" Content="Confermo la porta del Nano ATmega328P" Foreground="#E4D4A4" Margin="0,12"/>
+     <Button x:Name="UploadNano" Content="Carica firmware Nano" Height="40" Click="OnNano"/>
+    </StackPanel></Border>
+   </Grid>
+   <TextBox x:Name="UploadLog" Grid.Row="2" IsReadOnly="True" AcceptsReturn="True" VerticalScrollBarVisibility="Auto" Background="#0B1019" Foreground="#AFC0DA" FontFamily="Consolas" Margin="0,16,0,12" TextWrapping="Wrap"/>
+   <StackPanel Grid.Row="3"><WrapPanel><Button x:Name="RefreshButton" Content="Cerca schede" Click="OnRefresh" Padding="18,8" FontSize="14" MinHeight="34"/>
+    <Button Content="Controller di gioco Windows" Click="OnJoy" Margin="12,0" Padding="18,8" FontSize="14" MinHeight="34"/>
+    <Button Content="Licenze avrdude" Click="OnLicenses" Padding="18,8" FontSize="14" MinHeight="34"/></WrapPanel>
+    <ProgressBar x:Name="Progress" Height="5" IsIndeterminate="True" Visibility="Collapsed" Margin="0,10"/>
+    <TextBlock x:Name="Status" Foreground="#6DDCFF" TextWrapping="Wrap" Margin="0,10,0,0"/>
+   </StackPanel>
+  </Grid>
+ </Viewbox>
+</UserControl>

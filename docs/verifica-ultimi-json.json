@@ -1,0 +1,23 @@
+[
+  {
+    "file": "SCH_Pedaliera_SchedaGrigia2026-10-26.json",
+    "sha256": "ef9749680b64cc524967829a7c3bb2a33ea0eae1e64a242e43f83b04dd0fcd6c",
+    "bytes": 86451,
+    "jsonIdenticalToPrevious": false,
+    "wiresAndLabelsIdenticalToPrevious": true
+  },
+  {
+    "file": "SCH_SRC_Pedaliera_con_Software_Nano+Leonardo_2026-10-26.json",
+    "sha256": "c5a00215608e48f80194916f996a1b09bc394e024a6ad54785445c798a6d8132",
+    "bytes": 252332,
+    "jsonIdenticalToPrevious": false,
+    "wiresAndLabelsIdenticalToPrevious": true
+  },
+  {
+    "file": "SCH_SRC_Pedaliera_con_Software_Dual_Leonardo_2026-10-26.json",
+    "sha256": "6a8f5f26150166eab1b36f9c09401f400fcb327353eda4d620379a3853a4e331",
+    "bytes": 249132,
+    "jsonIdenticalToPrevious": false,
+    "wiresAndLabelsIdenticalToPrevious": true
+  }
+]

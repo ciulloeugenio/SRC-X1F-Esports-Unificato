@@ -1,0 +1,11 @@
+{
+  "version": "4.0.1",
+  "softwareChecksPassed": 241,
+  "grayPcbCopperPathsVerified": 15,
+  "grayMotorPin": 10,
+  "grayHx711SamplesPerSecond": 80,
+  "grayHx711RateSource": "User confirmation",
+  "hx711StaleTimeoutMilliseconds": 100,
+  "hardwareTested": false,
+  "firmwareFlashed": false
+}

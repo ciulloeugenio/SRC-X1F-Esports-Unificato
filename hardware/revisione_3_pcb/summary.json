@@ -1,0 +1,69 @@
+{
+  "sourceHashes": {
+    "grigia": "1de60ce4657a483cf23c7ce3d88fa94ada8b006a73e329832bdb61356b54295a",
+    "nano": "9ad2bfdcc48337b2e664c8b6d6577222b3f0f63b890d591f2dccc494338a1bea",
+    "dual": "c4fba57af245f5db97a743c3dddc162d91e7036832e0bb32c5b3c8d17bcf358f"
+  },
+  "filesModified": false,
+  "firmwareModified": false,
+  "nativeDrcRun": false,
+  "physicalHardwareTested": false,
+  "perBoard": {
+    "grigia": {
+      "pads": 82,
+      "tracks": 67,
+      "vias": 1,
+      "shortContactsDifferentNetNames": 0,
+      "splitNamedNets": 0,
+      "clearanceCandidates": 0,
+      "checks": 9,
+      "flaggedDesignConnections": []
+    },
+    "nano": {
+      "pads": 390,
+      "tracks": 566,
+      "vias": 76,
+      "shortContactsDifferentNetNames": 0,
+      "splitNamedNets": 0,
+      "clearanceCandidates": 0,
+      "checks": 18,
+      "flaggedDesignConnections": [
+        {
+          "function": "USB VBUS separate",
+          "a": "USB_32U4.2",
+          "b": "USB_328P.2",
+          "connected": true,
+          "expected": false,
+          "passes": false
+        },
+        {
+          "function": "3V3 outputs separate",
+          "a": "U2.2",
+          "b": "U5.17",
+          "connected": true,
+          "expected": false,
+          "passes": false
+        }
+      ]
+    },
+    "dual": {
+      "pads": 365,
+      "tracks": 584,
+      "vias": 54,
+      "shortContactsDifferentNetNames": 0,
+      "splitNamedNets": 0,
+      "clearanceCandidates": 0,
+      "checks": 19,
+      "flaggedDesignConnections": [
+        {
+          "function": "Q4 E/C separate",
+          "a": "Q4.2",
+          "b": "Q4.3",
+          "connected": true,
+          "expected": false,
+          "passes": false
+        }
+      ]
+    }
+  }
+}

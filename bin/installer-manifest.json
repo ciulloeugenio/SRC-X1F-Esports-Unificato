@@ -1,0 +1,46 @@
+{
+  "version": "4.1.0",
+  "product": "SRC-X1F ESPORTS Unificato",
+  "files": [
+    {
+      "path": "GUI/SRC_X1F_ESPORTS.exe",
+      "bytes": 172803796,
+      "sha256": "E1F05EAB5C1D674581670D4BC9162539CEB9D1A3FD4712245CBE90F5D25DA018"
+    },
+    {
+      "path": "GUI/simhub/PedalHaptics.SimHub.dll",
+      "bytes": 11264,
+      "sha256": "48FD86EE1664AD4E68F7694C9B512C4D08129BA337BF3775F90B5A676EF09B81"
+    },
+    {
+      "path": "Firmware/LeonardoNano.hex",
+      "bytes": 50254,
+      "sha256": "5B90B06C45AF802F47E55AC1E6BBCF598D6594459848C8BDC3DA2CDA20BD9C0E"
+    },
+    {
+      "path": "Firmware/LeonardoDual.hex",
+      "bytes": 50254,
+      "sha256": "408A46FC32F069DE3BBF0A72871F14BF6EE0F74B4B2DC39BB5E6053FBDCC710F"
+    },
+    {
+      "path": "Firmware/Nano.hex",
+      "bytes": 9787,
+      "sha256": "45248E64BAB4020361644AC4EE569D2C4B6F91AAD2B7A55AC3E6525B92A5075C"
+    },
+    {
+      "path": "Firmware/GrayD10.hex",
+      "bytes": 46454,
+      "sha256": "4F2E35ABA1307B4EC70BB1078DB5B410595D05E5ACFE5FC6E54AB358AD4838C6"
+    },
+    {
+      "path": "Firmware/MotorLeonardo.hex",
+      "bytes": 15808,
+      "sha256": "930B0B314823A285E16751F26F3420A3B6BD1EC39E143C83283DF67F9DAC532B"
+    },
+    {
+      "path": "bin/SRC-X1F-ESPORTS-Unificato-4.1.0-Setup.exe",
+      "bytes": 55949147,
+      "sha256": "9339683651FFF4C790FB2A1DED7D2B16EBD803884FDD1D76AF9E13903ECB4CAC"
+    }
+  ]
+}

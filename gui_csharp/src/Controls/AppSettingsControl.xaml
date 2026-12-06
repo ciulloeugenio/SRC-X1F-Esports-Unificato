@@ -1,0 +1,48 @@
+<UserControl x:Class="PedalCalibrator3Axis.Controls.AppSettingsControl"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+ <Viewbox Stretch="Uniform" StretchDirection="DownOnly">
+  <StackPanel Width="1100" Margin="24">
+   <TextBlock Text="{DynamicResource Loc.718CE17AEC851577}" Foreground="White" FontSize="26" FontWeight="Bold"/>
+   <TextBlock Text="{DynamicResource Loc.1B3B07D201B36588}" Foreground="#A8B3CA" FontSize="14" TextWrapping="Wrap" Margin="0,10,0,24"/>
+   <Grid><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="24"/><ColumnDefinition/></Grid.ColumnDefinitions>
+   <StackPanel>   <Border Background="#151D2B" BorderBrush="#344455" BorderThickness="1" CornerRadius="8" Padding="24" Margin="0,0,0,20">
+    <StackPanel>
+     <CheckBox x:Name="StartWithWindows" Content="{DynamicResource Loc.9F6DA4F5A8F2DD50}" FontSize="18" Foreground="White" Margin="0,0,0,18" Click="OnChanged"/>
+     <CheckBox x:Name="StartMinimized" Content="{DynamicResource Loc.9457EEBF0E04EA01}" FontSize="18" Foreground="White" Margin="0,0,0,18" Click="OnChanged"/>
+     <CheckBox x:Name="CloseToTray" Content="{DynamicResource Loc.22518DAC2EFE1DFE}" FontSize="18" Foreground="White" Click="OnChanged"/>
+     <TextBlock Text="{DynamicResource Loc.569DD97A22C9A55A}" Foreground="#A8B3CA" FontSize="14" TextWrapping="Wrap" Margin="0,18,0,0"/>
+    </StackPanel>
+   </Border>
+   <Border Background="#151D2B" BorderBrush="#344455" BorderThickness="1" CornerRadius="8" Padding="24">
+    <StackPanel>
+     <TextBlock Text="{DynamicResource Loc.50815F236FB5E70A}" Foreground="White" FontSize="18" Margin="0,0,0,14"/>
+     <ComboBox x:Name="LanguageSelector" Width="360" Height="38" HorizontalAlignment="Left" FontSize="16" SelectionChanged="OnLanguageChanged"/>
+     <TextBlock Text="{DynamicResource Loc.593BF9AA16242425}" Foreground="#A8B3CA" FontSize="14" TextWrapping="Wrap" Margin="0,16,0,0"/>
+    </StackPanel>
+   </Border>
+</StackPanel><StackPanel Grid.Column="2">   <Border Background="#151D2B" BorderBrush="#344455" BorderThickness="1" CornerRadius="8" Padding="24" Margin="0,18,0,0">
+    <StackPanel>
+     <TextBlock Text="Sorgente lettura FRENO · uscita sempre 0–32767" Foreground="White" FontSize="18"/>
+     <ComboBox x:Name="BrakeSourceSelector" Height="36" Margin="0,12,0,0" IsEnabled="False" SelectionChanged="OnBrakeSourceChanged">
+      <ComboBoxItem Content="INA333 + ADS1115 · risposta più rapida"/><ComboBoxItem Content="HX711 · lettura diretta cella di carico"/>
+     </ComboBox>
+     <TextBlock x:Name="BrakeSourceDetails" Foreground="#A8B3CA" TextWrapping="Wrap" Margin="0,12,0,0"/>
+     <TextBlock x:Name="SourceNote" Text="Tarature separate per le due sorgenti. Ricalibra MIN e MAX al primo utilizzo di ciascuna. La selezione viene salvata sulla scheda." Foreground="#E4D4A4" TextWrapping="Wrap" Margin="0,10,0,0"/>
+    </StackPanel>
+   </Border>
+   <Border x:Name="MotorSettings" Background="#151D2B" BorderBrush="#344455" BorderThickness="1" CornerRadius="8" Padding="24" Margin="0,18,0,0">
+    <StackPanel><TextBlock x:Name="MotorSettingsTitle" Text="Controller motore · vibrazione su D9" Foreground="White" FontSize="18"/>
+     <CheckBox x:Name="AutoNanoConnect" Content="Connessione automatica al Nano riconosciuto" Foreground="#6DDCFF" Margin="0,12,0,0" IsChecked="True" Click="OnAutoNanoChanged"/>
+     <WrapPanel Margin="0,12,0,0"><ComboBox x:Name="NanoPort" Width="170" Height="36"/>
+      <Button Content="Cerca porte" Click="OnNanoRefresh" Margin="12,0" Padding="12,6"/>
+      <Button x:Name="NanoConnectButton" Content="Connetti Nano" Click="OnNanoConnect" Padding="12,6"/>
+      <Button Content="Disconnetti" Click="OnNanoDisconnect" Margin="12,0" Padding="12,6"/>
+     </WrapPanel><TextBlock x:Name="NanoStatus" Foreground="#6DDCFF" TextWrapping="Wrap" Margin="0,12,0,0" Text="Nano non connesso"/>
+    </StackPanel>
+   </Border>
+</StackPanel></Grid>
+   <TextBlock x:Name="SaveStatus" Foreground="#6DDCFF" FontSize="14" TextWrapping="Wrap" Margin="0,18,0,0"/>
+  </StackPanel>
+ </Viewbox>
+</UserControl>

@@ -1,0 +1,615 @@
+{
+  "source": "C:\\Users\\ciull\\Downloads\\PCB_scheda_grigia.json",
+  "sha256": "1de60ce4657a483cf23c7ce3d88fa94ada8b006a73e329832bdb61356b54295a",
+  "nodeCount": 152,
+  "counts": {
+    "pads": 82,
+    "tracks": 67,
+    "vias": 1,
+    "pours": 2
+  },
+  "checks": [
+    {
+      "function": "Gas",
+      "a": "GAS.2",
+      "b": "CPU.20",
+      "connected": true,
+      "expected": true,
+      "passes": true
+    },
+    {
+      "function": "Clutch",
+      "a": "CLUTCH.2",
+      "b": "CPU.19",
+      "connected": true,
+      "expected": true,
+      "passes": true
+    },
+    {
+      "function": "HX DT",
+      "a": "LOADCELL_AMPLIFIER.9",
+      "b": "CPU.8",
+      "connected": true,
+      "expected": true,
+      "passes": true
+    },
+    {
+      "function": "HX SCK",
+      "a": "LOADCELL_AMPLIFIER.8",
+      "b": "CPU.7",
+      "connected": true,
+      "expected": true,
+      "passes": true
+    },
+    {
+      "function": "Motor Q1 D10",
+      "a": "Q1.1",
+      "b": "CPU.24",
+      "connected": true,
+      "expected": true,
+      "passes": true
+    },
+    {
+      "function": "Motor Q2 D10",
+      "a": "Q2.1",
+      "b": "CPU.24",
+      "connected": true,
+      "expected": true,
+      "passes": true
+    },
+    {
+      "function": "GND gas",
+      "a": "GAS.1",
+      "b": "CPU.9",
+      "connected": true,
+      "expected": true,
+      "passes": true
+    },
+    {
+      "function": "GND HX",
+      "a": "LOADCELL_AMPLIFIER.10",
+      "b": "CPU.9",
+      "connected": true,
+      "expected": true,
+      "passes": true
+    },
+    {
+      "function": "D9 separate from gate",
+      "a": "CPU.1",
+      "b": "Q1.1",
+      "connected": false,
+      "expected": false,
+      "passes": true
+    }
+  ],
+  "shortContacts": [],
+  "conflictingConnectedComponents": [],
+  "splitNamedNets": [],
+  "clearanceCandidates": [],
+  "physicalComponents": [
+    {
+      "nets": [
+        "VCC"
+      ],
+      "tags": [
+        "C1_0.1UF.1",
+        "R1.3",
+        "R2.3",
+        "R3.3",
+        "R4.3",
+        "R5.3",
+        "VR1.1",
+        "C2_10UF.1",
+        "CLUTCH.3",
+        "GAS.3",
+        "CPU.16",
+        "LOADCELL_AMPLIFIER.7",
+        "gge11043",
+        "gge11031",
+        "gge11010",
+        "gge11040",
+        "gge11037",
+        "gge11034",
+        "gge11028",
+        "gge11025",
+        "gge11022",
+        "gge11019",
+        "gge11016",
+        "gge11013"
+      ],
+      "pads": [
+        "C1_0.1UF.1",
+        "R1.3",
+        "R2.3",
+        "R3.3",
+        "R4.3",
+        "R5.3",
+        "VR1.1",
+        "C2_10UF.1",
+        "CLUTCH.3",
+        "GAS.3",
+        "CPU.16",
+        "LOADCELL_AMPLIFIER.7"
+      ]
+    },
+    {
+      "nets": [
+        "GND"
+      ],
+      "tags": [
+        "C1_0.1UF.2",
+        "R1.1",
+        "R2.1",
+        "R3.1",
+        "R4.1",
+        "R5.1",
+        "VR1.3",
+        "Q1.3",
+        "Q2.3",
+        "BRAKE.1",
+        "BRAKE.6",
+        "C2_10UF.2",
+        "CLUTCH.1",
+        "CLUTCH.4",
+        "GAS.1",
+        "GAS.4",
+        "CPU.9",
+        "CPU.10",
+        "CPU.14",
+        "DC_12V.1",
+        "LOADCELL_AMPLIFIER.10",
+        "gge10974",
+        "gge10971",
+        "gge10950",
+        "gge10947",
+        "gge10944",
+        "gge10941",
+        "gge10938",
+        "gge10935",
+        "gge10932",
+        "gge10929",
+        "gge10926",
+        "gge10923",
+        "gge10914",
+        "gge10911",
+        "gge10908",
+        "gge10905",
+        "gge10902",
+        "gge10899",
+        "gge10896",
+        "gge10893",
+        "gge10890",
+        "gge10887",
+        "gge10884",
+        "gge10881",
+        "gge10968",
+        "gge10965",
+        "gge10962",
+        "gge10959",
+        "gge10956",
+        "gge10953",
+        "gge10920",
+        "gge10917",
+        "POUR-2-gge6532",
+        "POUR-1-gge6526"
+      ],
+      "pads": [
+        "C1_0.1UF.2",
+        "R1.1",
+        "R2.1",
+        "R3.1",
+        "R4.1",
+        "R5.1",
+        "VR1.3",
+        "Q1.3",
+        "Q2.3",
+        "BRAKE.1",
+        "BRAKE.6",
+        "C2_10UF.2",
+        "CLUTCH.1",
+        "CLUTCH.4",
+        "GAS.1",
+        "GAS.4",
+        "CPU.9",
+        "CPU.10",
+        "CPU.14",
+        "DC_12V.1",
+        "LOADCELL_AMPLIFIER.10"
+      ]
+    },
+    {
+      "nets": [
+        "D9"
+      ],
+      "tags": [
+        "R1.2",
+        "CPU.1",
+        "gge10977"
+      ],
+      "pads": [
+        "R1.2",
+        "CPU.1"
+      ]
+    },
+    {
+      "nets": [
+        "D6"
+      ],
+      "tags": [
+        "R2.2",
+        "CPU.4",
+        "gge10980"
+      ],
+      "pads": [
+        "R2.2",
+        "CPU.4"
+      ]
+    },
+    {
+      "nets": [
+        "A2"
+      ],
+      "tags": [
+        "R3.2",
+        "CPU.18",
+        "gge11055",
+        "gge11052",
+        "gge11058"
+      ],
+      "pads": [
+        "R3.2",
+        "CPU.18"
+      ]
+    },
+    {
+      "nets": [
+        "A3"
+      ],
+      "tags": [
+        "R4.2",
+        "CPU.17",
+        "gge11076"
+      ],
+      "pads": [
+        "R4.2",
+        "CPU.17"
+      ]
+    },
+    {
+      "nets": [
+        "D8"
+      ],
+      "tags": [
+        "R5.2",
+        "CPU.2",
+        "gge11064"
+      ],
+      "pads": [
+        "R5.2",
+        "CPU.2"
+      ]
+    },
+    {
+      "nets": [
+        "D4"
+      ],
+      "tags": [
+        "VR1.2",
+        "CPU.6",
+        "gge11061"
+      ],
+      "pads": [
+        "VR1.2",
+        "CPU.6"
+      ]
+    },
+    {
+      "nets": [],
+      "tags": [
+        "VR1.4"
+      ],
+      "pads": [
+        "VR1.4"
+      ]
+    },
+    {
+      "nets": [],
+      "tags": [
+        "VR1.5"
+      ],
+      "pads": [
+        "VR1.5"
+      ]
+    },
+    {
+      "nets": [
+        "MOTORGND"
+      ],
+      "tags": [
+        "Q1.2",
+        "Q2.2",
+        "BRAKE.8",
+        "gge11007",
+        "gge11004",
+        "gge11001"
+      ],
+      "pads": [
+        "Q1.2",
+        "Q2.2",
+        "BRAKE.8"
+      ]
+    },
+    {
+      "nets": [
+        "D10"
+      ],
+      "tags": [
+        "Q1.1",
+        "Q2.1",
+        "CPU.24",
+        "gge10986",
+        "gge10995",
+        "gge10992",
+        "gge10989"
+      ],
+      "pads": [
+        "Q1.1",
+        "Q2.1",
+        "CPU.24"
+      ]
+    },
+    {
+      "nets": [
+        "E+"
+      ],
+      "tags": [
+        "BRAKE.2",
+        "LOADCELL_AMPLIFIER.6",
+        "gge10998"
+      ],
+      "pads": [
+        "BRAKE.2",
+        "LOADCELL_AMPLIFIER.6"
+      ]
+    },
+    {
+      "nets": [
+        "E-"
+      ],
+      "tags": [
+        "BRAKE.3",
+        "LOADCELL_AMPLIFIER.5",
+        "gge11046"
+      ],
+      "pads": [
+        "BRAKE.3",
+        "LOADCELL_AMPLIFIER.5"
+      ]
+    },
+    {
+      "nets": [
+        "A-"
+      ],
+      "tags": [
+        "BRAKE.4",
+        "LOADCELL_AMPLIFIER.4",
+        "gge11067"
+      ],
+      "pads": [
+        "BRAKE.4",
+        "LOADCELL_AMPLIFIER.4"
+      ]
+    },
+    {
+      "nets": [
+        "A+"
+      ],
+      "tags": [
+        "BRAKE.5",
+        "LOADCELL_AMPLIFIER.3",
+        "gge11070"
+      ],
+      "pads": [
+        "BRAKE.5",
+        "LOADCELL_AMPLIFIER.3"
+      ]
+    },
+    {
+      "nets": [
+        "MOTOR12VCC"
+      ],
+      "tags": [
+        "BRAKE.7",
+        "DC_12V.2",
+        "gge11073"
+      ],
+      "pads": [
+        "BRAKE.7",
+        "DC_12V.2"
+      ]
+    },
+    {
+      "nets": [
+        "A1"
+      ],
+      "tags": [
+        "CLUTCH.2",
+        "CPU.19",
+        "gge11079"
+      ],
+      "pads": [
+        "CLUTCH.2",
+        "CPU.19"
+      ]
+    },
+    {
+      "nets": [
+        "A0"
+      ],
+      "tags": [
+        "GAS.2",
+        "CPU.20",
+        "gge10983"
+      ],
+      "pads": [
+        "GAS.2",
+        "CPU.20"
+      ]
+    },
+    {
+      "nets": [
+        "D7"
+      ],
+      "tags": [
+        "CPU.3"
+      ],
+      "pads": [
+        "CPU.3"
+      ]
+    },
+    {
+      "nets": [
+        "D5"
+      ],
+      "tags": [
+        "CPU.5"
+      ],
+      "pads": [
+        "CPU.5"
+      ]
+    },
+    {
+      "nets": [
+        "D3"
+      ],
+      "tags": [
+        "CPU.7",
+        "LOADCELL_AMPLIFIER.8",
+        "gge10878"
+      ],
+      "pads": [
+        "CPU.7",
+        "LOADCELL_AMPLIFIER.8"
+      ]
+    },
+    {
+      "nets": [
+        "D2"
+      ],
+      "tags": [
+        "CPU.8",
+        "LOADCELL_AMPLIFIER.9",
+        "gge11049"
+      ],
+      "pads": [
+        "CPU.8",
+        "LOADCELL_AMPLIFIER.9"
+      ]
+    },
+    {
+      "nets": [
+        "RXI"
+      ],
+      "tags": [
+        "CPU.11"
+      ],
+      "pads": [
+        "CPU.11"
+      ]
+    },
+    {
+      "nets": [
+        "TXO"
+      ],
+      "tags": [
+        "CPU.12"
+      ],
+      "pads": [
+        "CPU.12"
+      ]
+    },
+    {
+      "nets": [
+        "RAW"
+      ],
+      "tags": [
+        "CPU.13"
+      ],
+      "pads": [
+        "CPU.13"
+      ]
+    },
+    {
+      "nets": [
+        "RST"
+      ],
+      "tags": [
+        "CPU.15"
+      ],
+      "pads": [
+        "CPU.15"
+      ]
+    },
+    {
+      "nets": [
+        "D15"
+      ],
+      "tags": [
+        "CPU.21"
+      ],
+      "pads": [
+        "CPU.21"
+      ]
+    },
+    {
+      "nets": [
+        "D14"
+      ],
+      "tags": [
+        "CPU.22"
+      ],
+      "pads": [
+        "CPU.22"
+      ]
+    },
+    {
+      "nets": [
+        "D16"
+      ],
+      "tags": [
+        "CPU.23"
+      ],
+      "pads": [
+        "CPU.23"
+      ]
+    },
+    {
+      "nets": [
+        "UNUSED1"
+      ],
+      "tags": [
+        "LOADCELL_AMPLIFIER.1"
+      ],
+      "pads": [
+        "LOADCELL_AMPLIFIER.1"
+      ]
+    },
+    {
+      "nets": [
+        "UNUSED"
+      ],
+      "tags": [
+        "LOADCELL_AMPLIFIER.2"
+      ],
+      "pads": [
+        "LOADCELL_AMPLIFIER.2"
+      ]
+    }
+  ],
+  "limitations": [
+    "Uses saved copper pour cache, not a repour in native editor.",
+    "Pads treated as copper silhouettes for connectivity.",
+    "No mechanical, USB impedance, thermal or component-stuffing verification.",
+    "Clearance scan is a geometric screening, not native DRC."
+  ]
+}

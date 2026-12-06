@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>PedalHaptics.SimHub</AssemblyName>
+    <Version>1.4.0</Version>
+    <SimHubPath Condition="'$(SimHubPath)' == ''">C:\Program Files (x86)\SimHub</SimHubPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="SimHub.Plugins"><HintPath>$(SimHubPath)\SimHub.Plugins.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="GameReaderCommon"><HintPath>$(SimHubPath)\GameReaderCommon.dll</HintPath><Private>false</Private></Reference>
+    <Compile Include="..\..\shared\src\HapticTelemetry.cs" Link="HapticTelemetry.cs" />
+  </ItemGroup>
+</Project>

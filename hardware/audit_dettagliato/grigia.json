@@ -1,0 +1,5445 @@
+{
+  "source": "SCH_Pedaliera_SchedaGrigia2026-10-26.json",
+  "sha256": "ef9749680b64cc524967829a7c3bb2a33ea0eae1e64a242e43f83b04dd0fcd6c",
+  "junctions": 22,
+  "components": [
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "id": "gge79223b6fc48727a0",
+      "xy": [
+        210.0,
+        -990.0
+      ]
+    },
+    {
+      "ref": "Q1",
+      "value": "IRF3205PBF",
+      "id": "gge7b1ab5c47f9ced76",
+      "xy": [
+        195.0,
+        -825.0
+      ]
+    },
+    {
+      "ref": "Q2",
+      "value": "IRF3205PBF",
+      "id": "gge8f054adf3fdcbb49",
+      "xy": [
+        195.0,
+        -685.0
+      ]
+    },
+    {
+      "ref": "R1",
+      "value": "20KΩ",
+      "id": "gge0e5901a8f921ec24",
+      "xy": [
+        550.0,
+        -1067.0
+      ]
+    },
+    {
+      "ref": "R2",
+      "value": "20KΩ",
+      "id": "ggec72a2b1cccd1de1b",
+      "xy": [
+        550.0,
+        -986.0
+      ]
+    },
+    {
+      "ref": "R3",
+      "value": "20KΩ",
+      "id": "ggeb7ea37d621a489a6",
+      "xy": [
+        550.0,
+        -901.0
+      ]
+    },
+    {
+      "ref": "R4",
+      "value": "20KΩ",
+      "id": "gge76f928ef2217b2eb",
+      "xy": [
+        550.0,
+        -816.0
+      ]
+    },
+    {
+      "ref": "R5",
+      "value": "20KΩ",
+      "id": "gge06fc5e432af18eb9",
+      "xy": [
+        550.0,
+        -736.0
+      ]
+    },
+    {
+      "ref": "VR1",
+      "value": "RV09AF-40-20K-B10K",
+      "id": "gge6f110bf17a2e80fa",
+      "xy": [
+        555.0,
+        -611.0
+      ]
+    },
+    {
+      "ref": "C3",
+      "value": "0.1uF",
+      "id": "rep3838",
+      "xy": [
+        350.0,
+        -290.0
+      ]
+    },
+    {
+      "ref": "JP4",
+      "value": "M05",
+      "id": "rep3829",
+      "xy": [
+        190.0,
+        -300.0
+      ]
+    },
+    {
+      "ref": "JP2",
+      "value": "M02",
+      "id": "rep3801",
+      "xy": [
+        190.0,
+        -220.0
+      ]
+    },
+    {
+      "ref": "C2",
+      "value": "0.1uF",
+      "id": "gge3759",
+      "xy": [
+        490.0,
+        -200.0
+      ]
+    },
+    {
+      "ref": "C5",
+      "value": "0.1uF",
+      "id": "rep3758",
+      "xy": [
+        350.0,
+        -400.0
+      ]
+    },
+    {
+      "ref": "C1",
+      "value": "0.1uF",
+      "id": "rep3749",
+      "xy": [
+        480.0,
+        -130.0
+      ]
+    },
+    {
+      "ref": "R6",
+      "value": "20K",
+      "id": "gge3699",
+      "xy": [
+        440.0,
+        -290.0
+      ]
+    },
+    {
+      "ref": "R7",
+      "value": "8.2K",
+      "id": "gge3685",
+      "xy": [
+        440.0,
+        -230.0
+      ]
+    },
+    {
+      "ref": "C7",
+      "value": "10uF",
+      "id": "rep3659",
+      "xy": [
+        390.0,
+        -290.0
+      ]
+    },
+    {
+      "ref": "C6",
+      "value": "10uF",
+      "id": "rep3650",
+      "xy": [
+        410.0,
+        -400.0
+      ]
+    },
+    {
+      "ref": "R8",
+      "value": "100",
+      "id": "rep3641",
+      "xy": [
+        450.0,
+        -110.0
+      ]
+    },
+    {
+      "ref": "R9",
+      "value": "100",
+      "id": "rep3627",
+      "xy": [
+        450.0,
+        -160.0
+      ]
+    },
+    {
+      "ref": "Q3",
+      "value": "MMBT4403",
+      "id": "gge3594",
+      "xy": [
+        470.0,
+        -350.0
+      ]
+    },
+    {
+      "ref": "U1",
+      "value": "HX711",
+      "id": "rep3593",
+      "xy": [
+        600.0,
+        -250.0
+      ]
+    },
+    {
+      "ref": "JP1",
+      "value": "M04",
+      "id": "gge3556",
+      "xy": [
+        800.0,
+        -240.0
+      ]
+    },
+    {
+      "ref": "C4",
+      "value": "1µF",
+      "id": "ggea2c5d49bc5dde298",
+      "xy": [
+        1060.0,
+        -1025.0
+      ]
+    },
+    {
+      "ref": "FB2",
+      "value": "MMZ2012Y152B",
+      "id": "gge62384c8cdaa0e7c8",
+      "xy": [
+        1100.0,
+        -1005.0
+      ]
+    },
+    {
+      "ref": "FB1",
+      "value": "MMZ2012Y152B",
+      "id": "gge323bb55b4674cf0d",
+      "xy": [
+        1100.0,
+        -1055.0
+      ]
+    },
+    {
+      "ref": "JP3",
+      "value": "HEADER-1X1070MIL",
+      "id": "gge4fe8deccf3ecd12b",
+      "xy": [
+        990.0,
+        -965.0
+      ]
+    },
+    {
+      "ref": "R10",
+      "value": "10K",
+      "id": "ggefdc86a4b576d9e98",
+      "xy": [
+        1375.0,
+        -890.0
+      ]
+    },
+    {
+      "ref": "R11",
+      "value": "10K",
+      "id": "ggefe89d0632cfce75f",
+      "xy": [
+        1345.0,
+        -890.0
+      ]
+    },
+    {
+      "ref": "R12",
+      "value": "10K",
+      "id": "gge6f63fc6711cfa315",
+      "xy": [
+        1315.0,
+        -890.0
+      ]
+    },
+    {
+      "ref": "R13",
+      "value": "10K",
+      "id": "gge353b166cc2dee846",
+      "xy": [
+        1285.0,
+        -890.0
+      ]
+    },
+    {
+      "ref": "C8",
+      "value": "1µF",
+      "id": "ggeb4693cfd16d534cd",
+      "xy": [
+        1215.0,
+        -930.0
+      ]
+    },
+    {
+      "ref": "U2",
+      "value": "ADS1115IDGST",
+      "id": "gge1bdc0ab44f99f92d",
+      "xy": [
+        1175.0,
+        -820.0
+      ]
+    },
+    {
+      "ref": "R14",
+      "value": "100kΩ",
+      "id": "ggeeab65c0657c6464b",
+      "xy": [
+        1030.0,
+        -765.0
+      ]
+    },
+    {
+      "ref": "R15",
+      "value": "100kΩ",
+      "id": "ggec924a8a8cdc208fc",
+      "xy": [
+        985.0,
+        -765.0
+      ]
+    }
+  ],
+  "pins": [
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "1",
+      "name": "D9",
+      "xy": [
+        125.0,
+        -935.0
+      ],
+      "id": "gge1006",
+      "net": 10
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "2",
+      "name": "D8",
+      "xy": [
+        125.0,
+        -945.0
+      ],
+      "id": "gge1013",
+      "net": 9
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "3",
+      "name": "D7",
+      "xy": [
+        125.0,
+        -955.0
+      ],
+      "id": "gge1020",
+      "net": 8
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "4",
+      "name": "D6",
+      "xy": [
+        125.0,
+        -965.0
+      ],
+      "id": "gge1027",
+      "net": 7
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "5",
+      "name": "D5",
+      "xy": [
+        125.0,
+        -975.0
+      ],
+      "id": "gge1034",
+      "net": 6
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "6",
+      "name": "D4",
+      "xy": [
+        125.0,
+        -985.0
+      ],
+      "id": "gge1041",
+      "net": 5
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "7",
+      "name": "D3",
+      "xy": [
+        125.0,
+        -995.0
+      ],
+      "id": "gge1048",
+      "net": 4
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "8",
+      "name": "D2",
+      "xy": [
+        125.0,
+        -1005.0
+      ],
+      "id": "gge1055",
+      "net": 3
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "9",
+      "name": "GND",
+      "xy": [
+        125.0,
+        -1015.0
+      ],
+      "id": "gge1062",
+      "net": 2
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "10",
+      "name": "GND",
+      "xy": [
+        125.0,
+        -1025.0
+      ],
+      "id": "gge1069",
+      "net": 2
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "11",
+      "name": "RXI",
+      "xy": [
+        125.0,
+        -1035.0
+      ],
+      "id": "gge1076",
+      "net": 1
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "12",
+      "name": "TXO",
+      "xy": [
+        125.0,
+        -1045.0
+      ],
+      "id": "gge1083",
+      "net": 0
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "13",
+      "name": "RAW",
+      "xy": [
+        295.0,
+        -1045.0
+      ],
+      "id": "gge1090",
+      "net": 17
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "14",
+      "name": "GND",
+      "xy": [
+        295.0,
+        -1035.0
+      ],
+      "id": "gge1097",
+      "net": 2
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "15",
+      "name": "RST",
+      "xy": [
+        295.0,
+        -1025.0
+      ],
+      "id": "gge1104",
+      "net": 18
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "16",
+      "name": "VCC",
+      "xy": [
+        295.0,
+        -1015.0
+      ],
+      "id": "gge1111",
+      "net": 19
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "17",
+      "name": "A3",
+      "xy": [
+        295.0,
+        -1005.0
+      ],
+      "id": "gge1118",
+      "net": 20
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "18",
+      "name": "A2",
+      "xy": [
+        295.0,
+        -995.0
+      ],
+      "id": "gge1125",
+      "net": 21
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "19",
+      "name": "A1",
+      "xy": [
+        295.0,
+        -985.0
+      ],
+      "id": "gge1132",
+      "net": 22
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "20",
+      "name": "A0",
+      "xy": [
+        295.0,
+        -975.0
+      ],
+      "id": "gge1139",
+      "net": 23
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "21",
+      "name": "D15",
+      "xy": [
+        295.0,
+        -965.0
+      ],
+      "id": "gge1146",
+      "net": 24
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "22",
+      "name": "D14",
+      "xy": [
+        295.0,
+        -955.0
+      ],
+      "id": "gge1153",
+      "net": 25
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "23",
+      "name": "D16",
+      "xy": [
+        295.0,
+        -945.0
+      ],
+      "id": "gge1160",
+      "net": 26
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "number": "24",
+      "name": "D10",
+      "xy": [
+        295.0,
+        -935.0
+      ],
+      "id": "gge1167",
+      "net": 27
+    },
+    {
+      "ref": "Q1",
+      "value": "IRF3205PBF",
+      "number": "2",
+      "name": "D",
+      "xy": [
+        205.0,
+        -845.0
+      ],
+      "id": "gge4475",
+      "net": 11
+    },
+    {
+      "ref": "Q1",
+      "value": "IRF3205PBF",
+      "number": "1",
+      "name": "G",
+      "xy": [
+        175.0,
+        -825.0
+      ],
+      "id": "gge4496",
+      "net": 10
+    },
+    {
+      "ref": "Q1",
+      "value": "IRF3205PBF",
+      "number": "3",
+      "name": "S",
+      "xy": [
+        205.0,
+        -805.0
+      ],
+      "id": "gge4517",
+      "net": 2
+    },
+    {
+      "ref": "Q2",
+      "value": "IRF3205PBF",
+      "number": "2",
+      "name": "D",
+      "xy": [
+        205.0,
+        -705.0
+      ],
+      "id": "gge4589",
+      "net": 11
+    },
+    {
+      "ref": "Q2",
+      "value": "IRF3205PBF",
+      "number": "1",
+      "name": "G",
+      "xy": [
+        175.0,
+        -685.0
+      ],
+      "id": "gge4610",
+      "net": 10
+    },
+    {
+      "ref": "Q2",
+      "value": "IRF3205PBF",
+      "number": "3",
+      "name": "S",
+      "xy": [
+        205.0,
+        -665.0
+      ],
+      "id": "gge4631",
+      "net": 2
+    },
+    {
+      "ref": "R1",
+      "value": "20KΩ",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        570.0,
+        -1061.0
+      ],
+      "id": "gge7287",
+      "net": 2
+    },
+    {
+      "ref": "R1",
+      "value": "20KΩ",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        550.0,
+        -1076.0
+      ],
+      "id": "gge7311",
+      "net": 10
+    },
+    {
+      "ref": "R1",
+      "value": "20KΩ",
+      "number": "3",
+      "name": "3",
+      "xy": [
+        530.0,
+        -1061.0
+      ],
+      "id": "gge7332",
+      "net": 33
+    },
+    {
+      "ref": "R2",
+      "value": "20KΩ",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        570.0,
+        -980.0
+      ],
+      "id": "gge7377",
+      "net": 2
+    },
+    {
+      "ref": "R2",
+      "value": "20KΩ",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        550.0,
+        -995.0
+      ],
+      "id": "gge7401",
+      "net": 7
+    },
+    {
+      "ref": "R2",
+      "value": "20KΩ",
+      "number": "3",
+      "name": "3",
+      "xy": [
+        530.0,
+        -980.0
+      ],
+      "id": "gge7422",
+      "net": 33
+    },
+    {
+      "ref": "R3",
+      "value": "20KΩ",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        570.0,
+        -895.0
+      ],
+      "id": "gge7467",
+      "net": 2
+    },
+    {
+      "ref": "R3",
+      "value": "20KΩ",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        550.0,
+        -910.0
+      ],
+      "id": "gge7491",
+      "net": 21
+    },
+    {
+      "ref": "R3",
+      "value": "20KΩ",
+      "number": "3",
+      "name": "3",
+      "xy": [
+        530.0,
+        -895.0
+      ],
+      "id": "gge7512",
+      "net": 33
+    },
+    {
+      "ref": "R4",
+      "value": "20KΩ",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        570.0,
+        -810.0
+      ],
+      "id": "gge7557",
+      "net": 2
+    },
+    {
+      "ref": "R4",
+      "value": "20KΩ",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        550.0,
+        -825.0
+      ],
+      "id": "gge7581",
+      "net": 20
+    },
+    {
+      "ref": "R4",
+      "value": "20KΩ",
+      "number": "3",
+      "name": "3",
+      "xy": [
+        530.0,
+        -810.0
+      ],
+      "id": "gge7602",
+      "net": 33
+    },
+    {
+      "ref": "R5",
+      "value": "20KΩ",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        570.0,
+        -730.0
+      ],
+      "id": "gge7647",
+      "net": 2
+    },
+    {
+      "ref": "R5",
+      "value": "20KΩ",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        550.0,
+        -745.0
+      ],
+      "id": "gge7671",
+      "net": 9
+    },
+    {
+      "ref": "R5",
+      "value": "20KΩ",
+      "number": "3",
+      "name": "3",
+      "xy": [
+        530.0,
+        -730.0
+      ],
+      "id": "gge7692",
+      "net": 33
+    },
+    {
+      "ref": "VR1",
+      "value": "RV09AF-40-20K-B10K",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        550.0,
+        -641.0
+      ],
+      "id": "gge8646",
+      "net": 33
+    },
+    {
+      "ref": "VR1",
+      "value": "RV09AF-40-20K-B10K",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        525.0,
+        -611.0
+      ],
+      "id": "gge8667",
+      "net": 5
+    },
+    {
+      "ref": "VR1",
+      "value": "RV09AF-40-20K-B10K",
+      "number": "3",
+      "name": "3",
+      "xy": [
+        550.0,
+        -581.0
+      ],
+      "id": "gge8688",
+      "net": 2
+    },
+    {
+      "ref": "C3",
+      "value": "0.1uF",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        350.0,
+        -310.0
+      ],
+      "id": "gge9542",
+      "net": 13
+    },
+    {
+      "ref": "C3",
+      "value": "0.1uF",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        350.0,
+        -280.0
+      ],
+      "id": "gge9563",
+      "net": 2
+    },
+    {
+      "ref": "JP4",
+      "value": "M05",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        220.0,
+        -280.0
+      ],
+      "id": "gge9629",
+      "net": 2
+    },
+    {
+      "ref": "JP4",
+      "value": "M05",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        220.0,
+        -290.0
+      ],
+      "id": "gge9650",
+      "net": 15
+    },
+    {
+      "ref": "JP4",
+      "value": "M05",
+      "number": "3",
+      "name": "3",
+      "xy": [
+        220.0,
+        -300.0
+      ],
+      "id": "gge9671",
+      "net": 14
+    },
+    {
+      "ref": "JP4",
+      "value": "M05",
+      "number": "4",
+      "name": "4",
+      "xy": [
+        220.0,
+        -310.0
+      ],
+      "id": "gge9692",
+      "net": 2
+    },
+    {
+      "ref": "JP4",
+      "value": "M05",
+      "number": "5",
+      "name": "5",
+      "xy": [
+        220.0,
+        -320.0
+      ],
+      "id": "gge9713",
+      "net": 13
+    },
+    {
+      "ref": "JP2",
+      "value": "M02",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        220.0,
+        -220.0
+      ],
+      "id": "gge9770",
+      "net": 12
+    },
+    {
+      "ref": "JP2",
+      "value": "M02",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        220.0,
+        -230.0
+      ],
+      "id": "gge9791",
+      "net": 16
+    },
+    {
+      "ref": "C2",
+      "value": "0.1uF",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        470.0,
+        -200.0
+      ],
+      "id": "gge9881",
+      "net": 2
+    },
+    {
+      "ref": "C2",
+      "value": "0.1uF",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        500.0,
+        -200.0
+      ],
+      "id": "gge9902",
+      "net": 32
+    },
+    {
+      "ref": "C5",
+      "value": "0.1uF",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        350.0,
+        -420.0
+      ],
+      "id": "gge9953",
+      "net": 33
+    },
+    {
+      "ref": "C5",
+      "value": "0.1uF",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        350.0,
+        -390.0
+      ],
+      "id": "gge9974",
+      "net": 2
+    },
+    {
+      "ref": "C1",
+      "value": "0.1uF",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        480.0,
+        -150.0
+      ],
+      "id": "gge10025",
+      "net": 29
+    },
+    {
+      "ref": "C1",
+      "value": "0.1uF",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        480.0,
+        -120.0
+      ],
+      "id": "gge10046",
+      "net": 30
+    },
+    {
+      "ref": "R6",
+      "value": "20K",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        440.0,
+        -270.0
+      ],
+      "id": "gge10172",
+      "net": 28
+    },
+    {
+      "ref": "R6",
+      "value": "20K",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        440.0,
+        -310.0
+      ],
+      "id": "gge10193",
+      "net": 13
+    },
+    {
+      "ref": "R7",
+      "value": "8.2K",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        440.0,
+        -250.0
+      ],
+      "id": "gge10259",
+      "net": 28
+    },
+    {
+      "ref": "R7",
+      "value": "8.2K",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        440.0,
+        -210.0
+      ],
+      "id": "gge10280",
+      "net": 2
+    },
+    {
+      "ref": "C7",
+      "value": "10uF",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        390.0,
+        -310.0
+      ],
+      "id": "gge10469",
+      "net": 13
+    },
+    {
+      "ref": "C7",
+      "value": "10uF",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        390.0,
+        -280.0
+      ],
+      "id": "gge10490",
+      "net": 2
+    },
+    {
+      "ref": "C6",
+      "value": "10uF",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        410.0,
+        -420.0
+      ],
+      "id": "gge10541",
+      "net": 33
+    },
+    {
+      "ref": "C6",
+      "value": "10uF",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        410.0,
+        -390.0
+      ],
+      "id": "gge10562",
+      "net": 2
+    },
+    {
+      "ref": "R8",
+      "value": "100",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        470.0,
+        -110.0
+      ],
+      "id": "gge10628",
+      "net": 30
+    },
+    {
+      "ref": "R8",
+      "value": "100",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        430.0,
+        -110.0
+      ],
+      "id": "gge10649",
+      "net": 15
+    },
+    {
+      "ref": "R9",
+      "value": "100",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        470.0,
+        -160.0
+      ],
+      "id": "gge10715",
+      "net": 29
+    },
+    {
+      "ref": "R9",
+      "value": "100",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        430.0,
+        -160.0
+      ],
+      "id": "gge10736",
+      "net": 14
+    },
+    {
+      "ref": "Q3",
+      "value": "MMBT4403",
+      "number": "1",
+      "name": "B",
+      "xy": [
+        480.0,
+        -350.0
+      ],
+      "id": "gge10826",
+      "net": 31
+    },
+    {
+      "ref": "Q3",
+      "value": "MMBT4403",
+      "number": "3",
+      "name": "C",
+      "xy": [
+        460.0,
+        -370.0
+      ],
+      "id": "gge10847",
+      "net": 33
+    },
+    {
+      "ref": "Q3",
+      "value": "MMBT4403",
+      "number": "2",
+      "name": "E",
+      "xy": [
+        460.0,
+        -330.0
+      ],
+      "id": "gge10868",
+      "net": 13
+    },
+    {
+      "ref": "U1",
+      "value": "HX711",
+      "number": "1",
+      "name": "VSUP",
+      "xy": [
+        540.0,
+        -320.0
+      ],
+      "id": "gge10919",
+      "net": 33
+    },
+    {
+      "ref": "U1",
+      "value": "HX711",
+      "number": "2",
+      "name": "BASE",
+      "xy": [
+        540.0,
+        -300.0
+      ],
+      "id": "gge10940",
+      "net": 31
+    },
+    {
+      "ref": "U1",
+      "value": "HX711",
+      "number": "3",
+      "name": "AVDD",
+      "xy": [
+        540.0,
+        -280.0
+      ],
+      "id": "gge10961",
+      "net": 13
+    },
+    {
+      "ref": "U1",
+      "value": "HX711",
+      "number": "4",
+      "name": "VFB",
+      "xy": [
+        540.0,
+        -260.0
+      ],
+      "id": "gge10982",
+      "net": 28
+    },
+    {
+      "ref": "U1",
+      "value": "HX711",
+      "number": "5",
+      "name": "AGND",
+      "xy": [
+        540.0,
+        -240.0
+      ],
+      "id": "gge11003",
+      "net": 2
+    },
+    {
+      "ref": "U1",
+      "value": "HX711",
+      "number": "6",
+      "name": "VBG",
+      "xy": [
+        540.0,
+        -220.0
+      ],
+      "id": "gge11024",
+      "net": 32
+    },
+    {
+      "ref": "U1",
+      "value": "HX711",
+      "number": "7",
+      "name": "INA-",
+      "xy": [
+        540.0,
+        -200.0
+      ],
+      "id": "gge11045",
+      "net": 29
+    },
+    {
+      "ref": "U1",
+      "value": "HX711",
+      "number": "8",
+      "name": "INA+",
+      "xy": [
+        540.0,
+        -180.0
+      ],
+      "id": "gge11066",
+      "net": 30
+    },
+    {
+      "ref": "U1",
+      "value": "HX711",
+      "number": "9",
+      "name": "INB-",
+      "xy": [
+        650.0,
+        -180.0
+      ],
+      "id": "gge11087",
+      "net": 16
+    },
+    {
+      "ref": "U1",
+      "value": "HX711",
+      "number": "10",
+      "name": "INB+",
+      "xy": [
+        650.0,
+        -200.0
+      ],
+      "id": "gge11108",
+      "net": 12
+    },
+    {
+      "ref": "U1",
+      "value": "HX711",
+      "number": "11",
+      "name": "PD_SCK",
+      "xy": [
+        650.0,
+        -220.0
+      ],
+      "id": "gge11129",
+      "net": 35
+    },
+    {
+      "ref": "U1",
+      "value": "HX711",
+      "number": "12",
+      "name": "DOUT",
+      "xy": [
+        650.0,
+        -240.0
+      ],
+      "id": "gge11150",
+      "net": 36
+    },
+    {
+      "ref": "U1",
+      "value": "HX711",
+      "number": "13",
+      "name": "XO",
+      "xy": [
+        650.0,
+        -260.0
+      ],
+      "id": "gge11171",
+      "net": 34
+    },
+    {
+      "ref": "U1",
+      "value": "HX711",
+      "number": "14",
+      "name": "XI",
+      "xy": [
+        650.0,
+        -280.0
+      ],
+      "id": "gge11192",
+      "net": 2
+    },
+    {
+      "ref": "U1",
+      "value": "HX711",
+      "number": "15",
+      "name": "RATE",
+      "xy": [
+        650.0,
+        -300.0
+      ],
+      "id": "gge11213",
+      "net": 33
+    },
+    {
+      "ref": "U1",
+      "value": "HX711",
+      "number": "16",
+      "name": "DVDD",
+      "xy": [
+        650.0,
+        -320.0
+      ],
+      "id": "gge11234",
+      "net": 33
+    },
+    {
+      "ref": "JP1",
+      "value": "M04",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        820.0,
+        -230.0
+      ],
+      "id": "gge11297",
+      "net": 40
+    },
+    {
+      "ref": "JP1",
+      "value": "M04",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        820.0,
+        -240.0
+      ],
+      "id": "gge11318",
+      "net": 39
+    },
+    {
+      "ref": "JP1",
+      "value": "M04",
+      "number": "3",
+      "name": "3",
+      "xy": [
+        820.0,
+        -250.0
+      ],
+      "id": "gge11339",
+      "net": 38
+    },
+    {
+      "ref": "JP1",
+      "value": "M04",
+      "number": "4",
+      "name": "4",
+      "xy": [
+        820.0,
+        -260.0
+      ],
+      "id": "gge11360",
+      "net": 37
+    },
+    {
+      "ref": "C4",
+      "value": "1µF",
+      "number": "1",
+      "name": "P$1",
+      "xy": [
+        1060.0,
+        -1045.0
+      ],
+      "id": "gge11898",
+      "net": 41
+    },
+    {
+      "ref": "C4",
+      "value": "1µF",
+      "number": "2",
+      "name": "P$2",
+      "xy": [
+        1060.0,
+        -1015.0
+      ],
+      "id": "gge11919",
+      "net": 50
+    },
+    {
+      "ref": "FB2",
+      "value": "MMZ2012Y152B",
+      "number": "1",
+      "name": "P$1",
+      "xy": [
+        1080.0,
+        -1005.0
+      ],
+      "id": "gge11979",
+      "net": 50
+    },
+    {
+      "ref": "FB2",
+      "value": "MMZ2012Y152B",
+      "number": "2",
+      "name": "P$2",
+      "xy": [
+        1120.0,
+        -1005.0
+      ],
+      "id": "gge12000",
+      "net": 2
+    },
+    {
+      "ref": "FB1",
+      "value": "MMZ2012Y152B",
+      "number": "1",
+      "name": "P$1",
+      "xy": [
+        1080.0,
+        -1055.0
+      ],
+      "id": "gge12060",
+      "net": 41
+    },
+    {
+      "ref": "FB1",
+      "value": "MMZ2012Y152B",
+      "number": "2",
+      "name": "P$2",
+      "xy": [
+        1120.0,
+        -1055.0
+      ],
+      "id": "gge12081",
+      "net": 51
+    },
+    {
+      "ref": "JP3",
+      "value": "HEADER-1X1070MIL",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        1000.0,
+        -925.0
+      ],
+      "id": "gge12186",
+      "net": 48
+    },
+    {
+      "ref": "JP3",
+      "value": "HEADER-1X1070MIL",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        1000.0,
+        -935.0
+      ],
+      "id": "gge12207",
+      "net": 47
+    },
+    {
+      "ref": "JP3",
+      "value": "HEADER-1X1070MIL",
+      "number": "3",
+      "name": "3",
+      "xy": [
+        1000.0,
+        -945.0
+      ],
+      "id": "gge12228",
+      "net": 49
+    },
+    {
+      "ref": "JP3",
+      "value": "HEADER-1X1070MIL",
+      "number": "4",
+      "name": "4",
+      "xy": [
+        1000.0,
+        -955.0
+      ],
+      "id": "gge12249",
+      "net": 46
+    },
+    {
+      "ref": "JP3",
+      "value": "HEADER-1X1070MIL",
+      "number": "5",
+      "name": "5",
+      "xy": [
+        1000.0,
+        -965.0
+      ],
+      "id": "gge12270",
+      "net": 45
+    },
+    {
+      "ref": "JP3",
+      "value": "HEADER-1X1070MIL",
+      "number": "6",
+      "name": "6",
+      "xy": [
+        1000.0,
+        -975.0
+      ],
+      "id": "gge12291",
+      "net": 44
+    },
+    {
+      "ref": "JP3",
+      "value": "HEADER-1X1070MIL",
+      "number": "7",
+      "name": "7",
+      "xy": [
+        1000.0,
+        -985.0
+      ],
+      "id": "gge12312",
+      "net": 43
+    },
+    {
+      "ref": "JP3",
+      "value": "HEADER-1X1070MIL",
+      "number": "8",
+      "name": "8",
+      "xy": [
+        1000.0,
+        -995.0
+      ],
+      "id": "gge12333",
+      "net": 42
+    },
+    {
+      "ref": "JP3",
+      "value": "HEADER-1X1070MIL",
+      "number": "9",
+      "name": "9",
+      "xy": [
+        1000.0,
+        -1005.0
+      ],
+      "id": "gge12354",
+      "net": 50
+    },
+    {
+      "ref": "JP3",
+      "value": "HEADER-1X1070MIL",
+      "number": "10",
+      "name": "10",
+      "xy": [
+        1000.0,
+        -1015.0
+      ],
+      "id": "gge12375",
+      "net": 41
+    },
+    {
+      "ref": "R10",
+      "value": "10K",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        1375.0,
+        -910.0
+      ],
+      "id": "gge12444",
+      "net": 51
+    },
+    {
+      "ref": "R10",
+      "value": "10K",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        1375.0,
+        -870.0
+      ],
+      "id": "gge12465",
+      "net": 45
+    },
+    {
+      "ref": "R11",
+      "value": "10K",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        1345.0,
+        -870.0
+      ],
+      "id": "gge12534",
+      "net": 44
+    },
+    {
+      "ref": "R11",
+      "value": "10K",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        1345.0,
+        -910.0
+      ],
+      "id": "gge12555",
+      "net": 2
+    },
+    {
+      "ref": "R12",
+      "value": "10K",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        1315.0,
+        -910.0
+      ],
+      "id": "gge12660",
+      "net": 51
+    },
+    {
+      "ref": "R12",
+      "value": "10K",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        1315.0,
+        -870.0
+      ],
+      "id": "gge12681",
+      "net": 43
+    },
+    {
+      "ref": "R13",
+      "value": "10K",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        1285.0,
+        -910.0
+      ],
+      "id": "gge12732",
+      "net": 51
+    },
+    {
+      "ref": "R13",
+      "value": "10K",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        1285.0,
+        -870.0
+      ],
+      "id": "gge12753",
+      "net": 42
+    },
+    {
+      "ref": "C8",
+      "value": "1µF",
+      "number": "1",
+      "name": "P$1",
+      "xy": [
+        1195.0,
+        -930.0
+      ],
+      "id": "gge12822",
+      "net": 2
+    },
+    {
+      "ref": "C8",
+      "value": "1µF",
+      "number": "2",
+      "name": "P$2",
+      "xy": [
+        1225.0,
+        -930.0
+      ],
+      "id": "gge12843",
+      "net": 51
+    },
+    {
+      "ref": "U2",
+      "value": "ADS1115IDGST",
+      "number": "4",
+      "name": "AIN0",
+      "xy": [
+        1115.0,
+        -830.0
+      ],
+      "id": "gge12882",
+      "net": 46
+    },
+    {
+      "ref": "U2",
+      "value": "ADS1115IDGST",
+      "number": "5",
+      "name": "AIN1",
+      "xy": [
+        1115.0,
+        -820.0
+      ],
+      "id": "gge12903",
+      "net": 49
+    },
+    {
+      "ref": "U2",
+      "value": "ADS1115IDGST",
+      "number": "6",
+      "name": "AIN2",
+      "xy": [
+        1115.0,
+        -810.0
+      ],
+      "id": "gge12924",
+      "net": 47
+    },
+    {
+      "ref": "U2",
+      "value": "ADS1115IDGST",
+      "number": "7",
+      "name": "AIN3",
+      "xy": [
+        1115.0,
+        -800.0
+      ],
+      "id": "gge12945",
+      "net": 48
+    },
+    {
+      "ref": "U2",
+      "value": "ADS1115IDGST",
+      "number": "8",
+      "name": "VDD",
+      "xy": [
+        1235.0,
+        -850.0
+      ],
+      "id": "gge12966",
+      "net": 51
+    },
+    {
+      "ref": "U2",
+      "value": "ADS1115IDGST",
+      "number": "3",
+      "name": "GND",
+      "xy": [
+        1235.0,
+        -780.0
+      ],
+      "id": "gge12987",
+      "net": 2
+    },
+    {
+      "ref": "U2",
+      "value": "ADS1115IDGST",
+      "number": "1",
+      "name": "ADDR",
+      "xy": [
+        1235.0,
+        -810.0
+      ],
+      "id": "gge13008",
+      "net": 44
+    },
+    {
+      "ref": "U2",
+      "value": "ADS1115IDGST",
+      "number": "10",
+      "name": "SCL",
+      "xy": [
+        1235.0,
+        -830.0
+      ],
+      "id": "gge13029",
+      "net": 42
+    },
+    {
+      "ref": "U2",
+      "value": "ADS1115IDGST",
+      "number": "9",
+      "name": "SDA",
+      "xy": [
+        1235.0,
+        -820.0
+      ],
+      "id": "gge13050",
+      "net": 43
+    },
+    {
+      "ref": "U2",
+      "value": "ADS1115IDGST",
+      "number": "2",
+      "name": "ALERT",
+      "xy": [
+        1235.0,
+        -800.0
+      ],
+      "id": "gge13071",
+      "net": 45
+    },
+    {
+      "ref": "R14",
+      "value": "100kΩ",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        1030.0,
+        -785.0
+      ],
+      "id": "gge13386",
+      "net": 48
+    },
+    {
+      "ref": "R14",
+      "value": "100kΩ",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        1030.0,
+        -745.0
+      ],
+      "id": "gge13407",
+      "net": 2
+    },
+    {
+      "ref": "R15",
+      "value": "100kΩ",
+      "number": "2",
+      "name": "2",
+      "xy": [
+        985.0,
+        -785.0
+      ],
+      "id": "gge13449",
+      "net": 47
+    },
+    {
+      "ref": "R15",
+      "value": "100kΩ",
+      "number": "1",
+      "name": "1",
+      "xy": [
+        985.0,
+        -745.0
+      ],
+      "id": "gge13470",
+      "net": 2
+    }
+  ],
+  "nets": [
+    {
+      "labels": [
+        "TXO"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "12",
+          "name": "TXO",
+          "xy": [
+            125.0,
+            -1045.0
+          ],
+          "id": "gge1083",
+          "net": 0
+        }
+      ],
+      "points": [
+        [
+          100.0,
+          -1045.0
+        ],
+        [
+          125.0,
+          -1045.0
+        ]
+      ],
+      "id": 0
+    },
+    {
+      "labels": [
+        "RXI"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "11",
+          "name": "RXI",
+          "xy": [
+            125.0,
+            -1035.0
+          ],
+          "id": "gge1076",
+          "net": 1
+        }
+      ],
+      "points": [
+        [
+          100.0,
+          -1035.0
+        ],
+        [
+          125.0,
+          -1035.0
+        ]
+      ],
+      "id": 1
+    },
+    {
+      "labels": [
+        "GND"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "9",
+          "name": "GND",
+          "xy": [
+            125.0,
+            -1015.0
+          ],
+          "id": "gge1062",
+          "net": 2
+        },
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "10",
+          "name": "GND",
+          "xy": [
+            125.0,
+            -1025.0
+          ],
+          "id": "gge1069",
+          "net": 2
+        },
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "14",
+          "name": "GND",
+          "xy": [
+            295.0,
+            -1035.0
+          ],
+          "id": "gge1097",
+          "net": 2
+        },
+        {
+          "ref": "Q1",
+          "value": "IRF3205PBF",
+          "number": "3",
+          "name": "S",
+          "xy": [
+            205.0,
+            -805.0
+          ],
+          "id": "gge4517",
+          "net": 2
+        },
+        {
+          "ref": "Q2",
+          "value": "IRF3205PBF",
+          "number": "3",
+          "name": "S",
+          "xy": [
+            205.0,
+            -665.0
+          ],
+          "id": "gge4631",
+          "net": 2
+        },
+        {
+          "ref": "R1",
+          "value": "20KΩ",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            570.0,
+            -1061.0
+          ],
+          "id": "gge7287",
+          "net": 2
+        },
+        {
+          "ref": "R2",
+          "value": "20KΩ",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            570.0,
+            -980.0
+          ],
+          "id": "gge7377",
+          "net": 2
+        },
+        {
+          "ref": "R3",
+          "value": "20KΩ",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            570.0,
+            -895.0
+          ],
+          "id": "gge7467",
+          "net": 2
+        },
+        {
+          "ref": "R4",
+          "value": "20KΩ",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            570.0,
+            -810.0
+          ],
+          "id": "gge7557",
+          "net": 2
+        },
+        {
+          "ref": "R5",
+          "value": "20KΩ",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            570.0,
+            -730.0
+          ],
+          "id": "gge7647",
+          "net": 2
+        },
+        {
+          "ref": "VR1",
+          "value": "RV09AF-40-20K-B10K",
+          "number": "3",
+          "name": "3",
+          "xy": [
+            550.0,
+            -581.0
+          ],
+          "id": "gge8688",
+          "net": 2
+        },
+        {
+          "ref": "C3",
+          "value": "0.1uF",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            350.0,
+            -280.0
+          ],
+          "id": "gge9563",
+          "net": 2
+        },
+        {
+          "ref": "JP4",
+          "value": "M05",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            220.0,
+            -280.0
+          ],
+          "id": "gge9629",
+          "net": 2
+        },
+        {
+          "ref": "JP4",
+          "value": "M05",
+          "number": "4",
+          "name": "4",
+          "xy": [
+            220.0,
+            -310.0
+          ],
+          "id": "gge9692",
+          "net": 2
+        },
+        {
+          "ref": "C2",
+          "value": "0.1uF",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            470.0,
+            -200.0
+          ],
+          "id": "gge9881",
+          "net": 2
+        },
+        {
+          "ref": "C5",
+          "value": "0.1uF",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            350.0,
+            -390.0
+          ],
+          "id": "gge9974",
+          "net": 2
+        },
+        {
+          "ref": "R7",
+          "value": "8.2K",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            440.0,
+            -210.0
+          ],
+          "id": "gge10280",
+          "net": 2
+        },
+        {
+          "ref": "C7",
+          "value": "10uF",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            390.0,
+            -280.0
+          ],
+          "id": "gge10490",
+          "net": 2
+        },
+        {
+          "ref": "C6",
+          "value": "10uF",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            410.0,
+            -390.0
+          ],
+          "id": "gge10562",
+          "net": 2
+        },
+        {
+          "ref": "U1",
+          "value": "HX711",
+          "number": "5",
+          "name": "AGND",
+          "xy": [
+            540.0,
+            -240.0
+          ],
+          "id": "gge11003",
+          "net": 2
+        },
+        {
+          "ref": "U1",
+          "value": "HX711",
+          "number": "14",
+          "name": "XI",
+          "xy": [
+            650.0,
+            -280.0
+          ],
+          "id": "gge11192",
+          "net": 2
+        },
+        {
+          "ref": "FB2",
+          "value": "MMZ2012Y152B",
+          "number": "2",
+          "name": "P$2",
+          "xy": [
+            1120.0,
+            -1005.0
+          ],
+          "id": "gge12000",
+          "net": 2
+        },
+        {
+          "ref": "R11",
+          "value": "10K",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            1345.0,
+            -910.0
+          ],
+          "id": "gge12555",
+          "net": 2
+        },
+        {
+          "ref": "C8",
+          "value": "1µF",
+          "number": "1",
+          "name": "P$1",
+          "xy": [
+            1195.0,
+            -930.0
+          ],
+          "id": "gge12822",
+          "net": 2
+        },
+        {
+          "ref": "U2",
+          "value": "ADS1115IDGST",
+          "number": "3",
+          "name": "GND",
+          "xy": [
+            1235.0,
+            -780.0
+          ],
+          "id": "gge12987",
+          "net": 2
+        },
+        {
+          "ref": "R14",
+          "value": "100kΩ",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            1030.0,
+            -745.0
+          ],
+          "id": "gge13407",
+          "net": 2
+        },
+        {
+          "ref": "R15",
+          "value": "100kΩ",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            985.0,
+            -745.0
+          ],
+          "id": "gge13470",
+          "net": 2
+        }
+      ],
+      "points": [
+        [
+          100.0,
+          -1025.0
+        ],
+        [
+          100.0,
+          -1015.0
+        ],
+        [
+          125.0,
+          -1025.0
+        ],
+        [
+          125.0,
+          -1015.0
+        ],
+        [
+          205.0,
+          -805.0
+        ],
+        [
+          205.0,
+          -790.0
+        ],
+        [
+          205.0,
+          -665.0
+        ],
+        [
+          205.0,
+          -650.0
+        ],
+        [
+          220.0,
+          -310.0
+        ],
+        [
+          220.0,
+          -280.0
+        ],
+        [
+          230.0,
+          -310.0
+        ],
+        [
+          230.0,
+          -280.0
+        ],
+        [
+          230.0,
+          -270.0
+        ],
+        [
+          295.0,
+          -1035.0
+        ],
+        [
+          325.0,
+          -1035.0
+        ],
+        [
+          350.0,
+          -390.0
+        ],
+        [
+          350.0,
+          -380.0
+        ],
+        [
+          350.0,
+          -280.0
+        ],
+        [
+          350.0,
+          -270.0
+        ],
+        [
+          390.0,
+          -280.0
+        ],
+        [
+          390.0,
+          -270.0
+        ],
+        [
+          410.0,
+          -390.0
+        ],
+        [
+          410.0,
+          -380.0
+        ],
+        [
+          440.0,
+          -210.0
+        ],
+        [
+          440.0,
+          -200.0
+        ],
+        [
+          440.0,
+          -190.0
+        ],
+        [
+          460.0,
+          -240.0
+        ],
+        [
+          460.0,
+          -200.0
+        ],
+        [
+          470.0,
+          -200.0
+        ],
+        [
+          540.0,
+          -571.0
+        ],
+        [
+          540.0,
+          -240.0
+        ],
+        [
+          550.0,
+          -581.0
+        ],
+        [
+          550.0,
+          -571.0
+        ],
+        [
+          570.0,
+          -1061.0
+        ],
+        [
+          570.0,
+          -980.0
+        ],
+        [
+          570.0,
+          -895.0
+        ],
+        [
+          570.0,
+          -810.0
+        ],
+        [
+          570.0,
+          -730.0
+        ],
+        [
+          585.0,
+          -1061.0
+        ],
+        [
+          585.0,
+          -980.0
+        ],
+        [
+          585.0,
+          -895.0
+        ],
+        [
+          585.0,
+          -810.0
+        ],
+        [
+          585.0,
+          -730.0
+        ],
+        [
+          585.0,
+          -691.0
+        ],
+        [
+          650.0,
+          -280.0
+        ],
+        [
+          670.0,
+          -280.0
+        ],
+        [
+          670.0,
+          -270.0
+        ],
+        [
+          770.0,
+          -220.0
+        ],
+        [
+          770.0,
+          -210.0
+        ],
+        [
+          780.0,
+          -220.0
+        ],
+        [
+          985.0,
+          -745.0
+        ],
+        [
+          985.0,
+          -735.0
+        ],
+        [
+          1030.0,
+          -745.0
+        ],
+        [
+          1030.0,
+          -735.0
+        ],
+        [
+          1120.0,
+          -1005.0
+        ],
+        [
+          1130.0,
+          -1005.0
+        ],
+        [
+          1130.0,
+          -995.0
+        ],
+        [
+          1185.0,
+          -930.0
+        ],
+        [
+          1185.0,
+          -920.0
+        ],
+        [
+          1195.0,
+          -930.0
+        ],
+        [
+          1235.0,
+          -780.0
+        ],
+        [
+          1245.0,
+          -780.0
+        ],
+        [
+          1245.0,
+          -770.0
+        ],
+        [
+          1345.0,
+          -940.0
+        ],
+        [
+          1345.0,
+          -910.0
+        ]
+      ],
+      "id": 2
+    },
+    {
+      "labels": [
+        "D2"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "8",
+          "name": "D2",
+          "xy": [
+            125.0,
+            -1005.0
+          ],
+          "id": "gge1055",
+          "net": 3
+        }
+      ],
+      "points": [
+        [
+          100.0,
+          -1005.0
+        ],
+        [
+          125.0,
+          -1005.0
+        ]
+      ],
+      "id": 3
+    },
+    {
+      "labels": [
+        "D3"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "7",
+          "name": "D3",
+          "xy": [
+            125.0,
+            -995.0
+          ],
+          "id": "gge1048",
+          "net": 4
+        }
+      ],
+      "points": [
+        [
+          100.0,
+          -995.0
+        ],
+        [
+          125.0,
+          -995.0
+        ]
+      ],
+      "id": 4
+    },
+    {
+      "labels": [
+        "D4"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "6",
+          "name": "D4",
+          "xy": [
+            125.0,
+            -985.0
+          ],
+          "id": "gge1041",
+          "net": 5
+        },
+        {
+          "ref": "VR1",
+          "value": "RV09AF-40-20K-B10K",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            525.0,
+            -611.0
+          ],
+          "id": "gge8667",
+          "net": 5
+        }
+      ],
+      "points": [
+        [
+          100.0,
+          -985.0
+        ],
+        [
+          125.0,
+          -985.0
+        ],
+        [
+          510.0,
+          -611.0
+        ],
+        [
+          525.0,
+          -611.0
+        ]
+      ],
+      "id": 5
+    },
+    {
+      "labels": [
+        "D5"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "5",
+          "name": "D5",
+          "xy": [
+            125.0,
+            -975.0
+          ],
+          "id": "gge1034",
+          "net": 6
+        }
+      ],
+      "points": [
+        [
+          100.0,
+          -975.0
+        ],
+        [
+          125.0,
+          -975.0
+        ]
+      ],
+      "id": 6
+    },
+    {
+      "labels": [
+        "D6"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "4",
+          "name": "D6",
+          "xy": [
+            125.0,
+            -965.0
+          ],
+          "id": "gge1027",
+          "net": 7
+        },
+        {
+          "ref": "R2",
+          "value": "20KΩ",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            550.0,
+            -995.0
+          ],
+          "id": "gge7401",
+          "net": 7
+        }
+      ],
+      "points": [
+        [
+          100.0,
+          -965.0
+        ],
+        [
+          125.0,
+          -965.0
+        ],
+        [
+          510.0,
+          -1001.0
+        ],
+        [
+          550.0,
+          -1001.0
+        ],
+        [
+          550.0,
+          -995.0
+        ]
+      ],
+      "id": 7
+    },
+    {
+      "labels": [
+        "D7"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "3",
+          "name": "D7",
+          "xy": [
+            125.0,
+            -955.0
+          ],
+          "id": "gge1020",
+          "net": 8
+        }
+      ],
+      "points": [
+        [
+          100.0,
+          -955.0
+        ],
+        [
+          125.0,
+          -955.0
+        ]
+      ],
+      "id": 8
+    },
+    {
+      "labels": [
+        "D8"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "2",
+          "name": "D8",
+          "xy": [
+            125.0,
+            -945.0
+          ],
+          "id": "gge1013",
+          "net": 9
+        },
+        {
+          "ref": "R5",
+          "value": "20KΩ",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            550.0,
+            -745.0
+          ],
+          "id": "gge7671",
+          "net": 9
+        }
+      ],
+      "points": [
+        [
+          100.0,
+          -945.0
+        ],
+        [
+          125.0,
+          -945.0
+        ],
+        [
+          510.0,
+          -751.0
+        ],
+        [
+          550.0,
+          -751.0
+        ],
+        [
+          550.0,
+          -745.0
+        ]
+      ],
+      "id": 9
+    },
+    {
+      "labels": [
+        "D9"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "1",
+          "name": "D9",
+          "xy": [
+            125.0,
+            -935.0
+          ],
+          "id": "gge1006",
+          "net": 10
+        },
+        {
+          "ref": "Q1",
+          "value": "IRF3205PBF",
+          "number": "1",
+          "name": "G",
+          "xy": [
+            175.0,
+            -825.0
+          ],
+          "id": "gge4496",
+          "net": 10
+        },
+        {
+          "ref": "Q2",
+          "value": "IRF3205PBF",
+          "number": "1",
+          "name": "G",
+          "xy": [
+            175.0,
+            -685.0
+          ],
+          "id": "gge4610",
+          "net": 10
+        },
+        {
+          "ref": "R1",
+          "value": "20KΩ",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            550.0,
+            -1076.0
+          ],
+          "id": "gge7311",
+          "net": 10
+        }
+      ],
+      "points": [
+        [
+          100.0,
+          -935.0
+        ],
+        [
+          125.0,
+          -935.0
+        ],
+        [
+          160.0,
+          -760.0
+        ],
+        [
+          165.0,
+          -825.0
+        ],
+        [
+          165.0,
+          -760.0
+        ],
+        [
+          165.0,
+          -685.0
+        ],
+        [
+          175.0,
+          -825.0
+        ],
+        [
+          175.0,
+          -685.0
+        ],
+        [
+          510.0,
+          -1096.0
+        ],
+        [
+          550.0,
+          -1096.0
+        ],
+        [
+          550.0,
+          -1076.0
+        ]
+      ],
+      "id": 10
+    },
+    {
+      "labels": [
+        "MotorGnd"
+      ],
+      "pins": [
+        {
+          "ref": "Q1",
+          "value": "IRF3205PBF",
+          "number": "2",
+          "name": "D",
+          "xy": [
+            205.0,
+            -845.0
+          ],
+          "id": "gge4475",
+          "net": 11
+        },
+        {
+          "ref": "Q2",
+          "value": "IRF3205PBF",
+          "number": "2",
+          "name": "D",
+          "xy": [
+            205.0,
+            -705.0
+          ],
+          "id": "gge4589",
+          "net": 11
+        }
+      ],
+      "points": [
+        [
+          205.0,
+          -860.0
+        ],
+        [
+          205.0,
+          -845.0
+        ],
+        [
+          205.0,
+          -720.0
+        ],
+        [
+          205.0,
+          -705.0
+        ],
+        [
+          215.0,
+          -860.0
+        ],
+        [
+          215.0,
+          -720.0
+        ]
+      ],
+      "id": 11
+    },
+    {
+      "labels": [
+        "B+"
+      ],
+      "pins": [
+        {
+          "ref": "JP2",
+          "value": "M02",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            220.0,
+            -220.0
+          ],
+          "id": "gge9770",
+          "net": 12
+        },
+        {
+          "ref": "U1",
+          "value": "HX711",
+          "number": "10",
+          "name": "INB+",
+          "xy": [
+            650.0,
+            -200.0
+          ],
+          "id": "gge11108",
+          "net": 12
+        }
+      ],
+      "points": [
+        [
+          220.0,
+          -220.0
+        ],
+        [
+          240.0,
+          -220.0
+        ],
+        [
+          290.0,
+          -220.0
+        ],
+        [
+          290.0,
+          -80.0
+        ],
+        [
+          650.0,
+          -200.0
+        ],
+        [
+          670.0,
+          -200.0
+        ],
+        [
+          670.0,
+          -80.0
+        ]
+      ],
+      "id": 12
+    },
+    {
+      "labels": [
+        "AVDD"
+      ],
+      "pins": [
+        {
+          "ref": "C3",
+          "value": "0.1uF",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            350.0,
+            -310.0
+          ],
+          "id": "gge9542",
+          "net": 13
+        },
+        {
+          "ref": "JP4",
+          "value": "M05",
+          "number": "5",
+          "name": "5",
+          "xy": [
+            220.0,
+            -320.0
+          ],
+          "id": "gge9713",
+          "net": 13
+        },
+        {
+          "ref": "R6",
+          "value": "20K",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            440.0,
+            -310.0
+          ],
+          "id": "gge10193",
+          "net": 13
+        },
+        {
+          "ref": "C7",
+          "value": "10uF",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            390.0,
+            -310.0
+          ],
+          "id": "gge10469",
+          "net": 13
+        },
+        {
+          "ref": "Q3",
+          "value": "MMBT4403",
+          "number": "2",
+          "name": "E",
+          "xy": [
+            460.0,
+            -330.0
+          ],
+          "id": "gge10868",
+          "net": 13
+        },
+        {
+          "ref": "U1",
+          "value": "HX711",
+          "number": "3",
+          "name": "AVDD",
+          "xy": [
+            540.0,
+            -280.0
+          ],
+          "id": "gge10961",
+          "net": 13
+        }
+      ],
+      "points": [
+        [
+          220.0,
+          -320.0
+        ],
+        [
+          240.0,
+          -320.0
+        ],
+        [
+          350.0,
+          -320.0
+        ],
+        [
+          350.0,
+          -310.0
+        ],
+        [
+          390.0,
+          -320.0
+        ],
+        [
+          390.0,
+          -310.0
+        ],
+        [
+          440.0,
+          -320.0
+        ],
+        [
+          440.0,
+          -310.0
+        ],
+        [
+          460.0,
+          -330.0
+        ],
+        [
+          460.0,
+          -320.0
+        ],
+        [
+          510.0,
+          -320.0
+        ],
+        [
+          510.0,
+          -280.0
+        ],
+        [
+          540.0,
+          -280.0
+        ]
+      ],
+      "id": 13
+    },
+    {
+      "labels": [
+        "A-"
+      ],
+      "pins": [
+        {
+          "ref": "JP4",
+          "value": "M05",
+          "number": "3",
+          "name": "3",
+          "xy": [
+            220.0,
+            -300.0
+          ],
+          "id": "gge9671",
+          "net": 14
+        },
+        {
+          "ref": "R9",
+          "value": "100",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            430.0,
+            -160.0
+          ],
+          "id": "gge10736",
+          "net": 14
+        }
+      ],
+      "points": [
+        [
+          220.0,
+          -300.0
+        ],
+        [
+          240.0,
+          -300.0
+        ],
+        [
+          320.0,
+          -300.0
+        ],
+        [
+          320.0,
+          -160.0
+        ],
+        [
+          430.0,
+          -160.0
+        ]
+      ],
+      "id": 14
+    },
+    {
+      "labels": [
+        "A+"
+      ],
+      "pins": [
+        {
+          "ref": "JP4",
+          "value": "M05",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            220.0,
+            -290.0
+          ],
+          "id": "gge9650",
+          "net": 15
+        },
+        {
+          "ref": "R8",
+          "value": "100",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            430.0,
+            -110.0
+          ],
+          "id": "gge10649",
+          "net": 15
+        }
+      ],
+      "points": [
+        [
+          220.0,
+          -290.0
+        ],
+        [
+          240.0,
+          -290.0
+        ],
+        [
+          310.0,
+          -290.0
+        ],
+        [
+          310.0,
+          -110.0
+        ],
+        [
+          430.0,
+          -110.0
+        ]
+      ],
+      "id": 15
+    },
+    {
+      "labels": [
+        "B-"
+      ],
+      "pins": [
+        {
+          "ref": "JP2",
+          "value": "M02",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            220.0,
+            -230.0
+          ],
+          "id": "gge9791",
+          "net": 16
+        },
+        {
+          "ref": "U1",
+          "value": "HX711",
+          "number": "9",
+          "name": "INB-",
+          "xy": [
+            650.0,
+            -180.0
+          ],
+          "id": "gge11087",
+          "net": 16
+        }
+      ],
+      "points": [
+        [
+          220.0,
+          -230.0
+        ],
+        [
+          240.0,
+          -230.0
+        ],
+        [
+          300.0,
+          -230.0
+        ],
+        [
+          300.0,
+          -90.0
+        ],
+        [
+          650.0,
+          -180.0
+        ],
+        [
+          660.0,
+          -180.0
+        ],
+        [
+          660.0,
+          -90.0
+        ]
+      ],
+      "id": 16
+    },
+    {
+      "labels": [
+        "Raw"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "13",
+          "name": "RAW",
+          "xy": [
+            295.0,
+            -1045.0
+          ],
+          "id": "gge1090",
+          "net": 17
+        }
+      ],
+      "points": [
+        [
+          295.0,
+          -1045.0
+        ],
+        [
+          325.0,
+          -1045.0
+        ]
+      ],
+      "id": 17
+    },
+    {
+      "labels": [
+        "RST"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "15",
+          "name": "RST",
+          "xy": [
+            295.0,
+            -1025.0
+          ],
+          "id": "gge1104",
+          "net": 18
+        }
+      ],
+      "points": [
+        [
+          295.0,
+          -1025.0
+        ],
+        [
+          325.0,
+          -1025.0
+        ]
+      ],
+      "id": 18
+    },
+    {
+      "labels": [
+        "VCC5V"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "16",
+          "name": "VCC",
+          "xy": [
+            295.0,
+            -1015.0
+          ],
+          "id": "gge1111",
+          "net": 19
+        }
+      ],
+      "points": [
+        [
+          295.0,
+          -1015.0
+        ],
+        [
+          325.0,
+          -1015.0
+        ]
+      ],
+      "id": 19
+    },
+    {
+      "labels": [
+        "A3"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "17",
+          "name": "A3",
+          "xy": [
+            295.0,
+            -1005.0
+          ],
+          "id": "gge1118",
+          "net": 20
+        },
+        {
+          "ref": "R4",
+          "value": "20KΩ",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            550.0,
+            -825.0
+          ],
+          "id": "gge7581",
+          "net": 20
+        }
+      ],
+      "points": [
+        [
+          295.0,
+          -1005.0
+        ],
+        [
+          325.0,
+          -1005.0
+        ],
+        [
+          510.0,
+          -831.0
+        ],
+        [
+          550.0,
+          -831.0
+        ],
+        [
+          550.0,
+          -825.0
+        ]
+      ],
+      "id": 20
+    },
+    {
+      "labels": [
+        "A2"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "18",
+          "name": "A2",
+          "xy": [
+            295.0,
+            -995.0
+          ],
+          "id": "gge1125",
+          "net": 21
+        },
+        {
+          "ref": "R3",
+          "value": "20KΩ",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            550.0,
+            -910.0
+          ],
+          "id": "gge7491",
+          "net": 21
+        }
+      ],
+      "points": [
+        [
+          295.0,
+          -995.0
+        ],
+        [
+          325.0,
+          -995.0
+        ],
+        [
+          510.0,
+          -916.0
+        ],
+        [
+          550.0,
+          -916.0
+        ],
+        [
+          550.0,
+          -910.0
+        ]
+      ],
+      "id": 21
+    },
+    {
+      "labels": [
+        "A1"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "19",
+          "name": "A1",
+          "xy": [
+            295.0,
+            -985.0
+          ],
+          "id": "gge1132",
+          "net": 22
+        }
+      ],
+      "points": [
+        [
+          295.0,
+          -985.0
+        ],
+        [
+          325.0,
+          -985.0
+        ]
+      ],
+      "id": 22
+    },
+    {
+      "labels": [
+        "A0"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "20",
+          "name": "A0",
+          "xy": [
+            295.0,
+            -975.0
+          ],
+          "id": "gge1139",
+          "net": 23
+        }
+      ],
+      "points": [
+        [
+          295.0,
+          -975.0
+        ],
+        [
+          325.0,
+          -975.0
+        ]
+      ],
+      "id": 23
+    },
+    {
+      "labels": [
+        "D15"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "21",
+          "name": "D15",
+          "xy": [
+            295.0,
+            -965.0
+          ],
+          "id": "gge1146",
+          "net": 24
+        }
+      ],
+      "points": [
+        [
+          295.0,
+          -965.0
+        ],
+        [
+          325.0,
+          -965.0
+        ]
+      ],
+      "id": 24
+    },
+    {
+      "labels": [
+        "D14"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "22",
+          "name": "D14",
+          "xy": [
+            295.0,
+            -955.0
+          ],
+          "id": "gge1153",
+          "net": 25
+        }
+      ],
+      "points": [
+        [
+          295.0,
+          -955.0
+        ],
+        [
+          325.0,
+          -955.0
+        ]
+      ],
+      "id": 25
+    },
+    {
+      "labels": [
+        "D16"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "23",
+          "name": "D16",
+          "xy": [
+            295.0,
+            -945.0
+          ],
+          "id": "gge1160",
+          "net": 26
+        }
+      ],
+      "points": [
+        [
+          295.0,
+          -945.0
+        ],
+        [
+          325.0,
+          -945.0
+        ]
+      ],
+      "id": 26
+    },
+    {
+      "labels": [
+        "D10"
+      ],
+      "pins": [
+        {
+          "ref": "CPU",
+          "value": "Pro Micro - 5V",
+          "number": "24",
+          "name": "D10",
+          "xy": [
+            295.0,
+            -935.0
+          ],
+          "id": "gge1167",
+          "net": 27
+        }
+      ],
+      "points": [
+        [
+          295.0,
+          -935.0
+        ],
+        [
+          325.0,
+          -935.0
+        ]
+      ],
+      "id": 27
+    },
+    {
+      "labels": [],
+      "pins": [
+        {
+          "ref": "R6",
+          "value": "20K",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            440.0,
+            -270.0
+          ],
+          "id": "gge10172",
+          "net": 28
+        },
+        {
+          "ref": "R7",
+          "value": "8.2K",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            440.0,
+            -250.0
+          ],
+          "id": "gge10259",
+          "net": 28
+        },
+        {
+          "ref": "U1",
+          "value": "HX711",
+          "number": "4",
+          "name": "VFB",
+          "xy": [
+            540.0,
+            -260.0
+          ],
+          "id": "gge10982",
+          "net": 28
+        }
+      ],
+      "points": [
+        [
+          440.0,
+          -270.0
+        ],
+        [
+          440.0,
+          -260.0
+        ],
+        [
+          440.0,
+          -250.0
+        ],
+        [
+          540.0,
+          -260.0
+        ]
+      ],
+      "id": 28
+    },
+    {
+      "labels": [],
+      "pins": [
+        {
+          "ref": "C1",
+          "value": "0.1uF",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            480.0,
+            -150.0
+          ],
+          "id": "gge10025",
+          "net": 29
+        },
+        {
+          "ref": "R9",
+          "value": "100",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            470.0,
+            -160.0
+          ],
+          "id": "gge10715",
+          "net": 29
+        },
+        {
+          "ref": "U1",
+          "value": "HX711",
+          "number": "7",
+          "name": "INA-",
+          "xy": [
+            540.0,
+            -200.0
+          ],
+          "id": "gge11045",
+          "net": 29
+        }
+      ],
+      "points": [
+        [
+          470.0,
+          -160.0
+        ],
+        [
+          480.0,
+          -160.0
+        ],
+        [
+          480.0,
+          -150.0
+        ],
+        [
+          520.0,
+          -200.0
+        ],
+        [
+          520.0,
+          -160.0
+        ],
+        [
+          540.0,
+          -200.0
+        ]
+      ],
+      "id": 29
+    },
+    {
+      "labels": [],
+      "pins": [
+        {
+          "ref": "C1",
+          "value": "0.1uF",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            480.0,
+            -120.0
+          ],
+          "id": "gge10046",
+          "net": 30
+        },
+        {
+          "ref": "R8",
+          "value": "100",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            470.0,
+            -110.0
+          ],
+          "id": "gge10628",
+          "net": 30
+        },
+        {
+          "ref": "U1",
+          "value": "HX711",
+          "number": "8",
+          "name": "INA+",
+          "xy": [
+            540.0,
+            -180.0
+          ],
+          "id": "gge11066",
+          "net": 30
+        }
+      ],
+      "points": [
+        [
+          470.0,
+          -110.0
+        ],
+        [
+          480.0,
+          -120.0
+        ],
+        [
+          480.0,
+          -110.0
+        ],
+        [
+          530.0,
+          -180.0
+        ],
+        [
+          530.0,
+          -110.0
+        ],
+        [
+          540.0,
+          -180.0
+        ]
+      ],
+      "id": 30
+    },
+    {
+      "labels": [],
+      "pins": [
+        {
+          "ref": "Q3",
+          "value": "MMBT4403",
+          "number": "1",
+          "name": "B",
+          "xy": [
+            480.0,
+            -350.0
+          ],
+          "id": "gge10826",
+          "net": 31
+        },
+        {
+          "ref": "U1",
+          "value": "HX711",
+          "number": "2",
+          "name": "BASE",
+          "xy": [
+            540.0,
+            -300.0
+          ],
+          "id": "gge10940",
+          "net": 31
+        }
+      ],
+      "points": [
+        [
+          480.0,
+          -350.0
+        ],
+        [
+          520.0,
+          -350.0
+        ],
+        [
+          520.0,
+          -300.0
+        ],
+        [
+          540.0,
+          -300.0
+        ]
+      ],
+      "id": 31
+    },
+    {
+      "labels": [],
+      "pins": [
+        {
+          "ref": "C2",
+          "value": "0.1uF",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            500.0,
+            -200.0
+          ],
+          "id": "gge9902",
+          "net": 32
+        },
+        {
+          "ref": "U1",
+          "value": "HX711",
+          "number": "6",
+          "name": "VBG",
+          "xy": [
+            540.0,
+            -220.0
+          ],
+          "id": "gge11024",
+          "net": 32
+        }
+      ],
+      "points": [
+        [
+          500.0,
+          -200.0
+        ],
+        [
+          510.0,
+          -220.0
+        ],
+        [
+          510.0,
+          -200.0
+        ],
+        [
+          540.0,
+          -220.0
+        ]
+      ],
+      "id": 32
+    },
+    {
+      "labels": [
+        "VCC"
+      ],
+      "pins": [
+        {
+          "ref": "R1",
+          "value": "20KΩ",
+          "number": "3",
+          "name": "3",
+          "xy": [
+            530.0,
+            -1061.0
+          ],
+          "id": "gge7332",
+          "net": 33
+        },
+        {
+          "ref": "R2",
+          "value": "20KΩ",
+          "number": "3",
+          "name": "3",
+          "xy": [
+            530.0,
+            -980.0
+          ],
+          "id": "gge7422",
+          "net": 33
+        },
+        {
+          "ref": "R3",
+          "value": "20KΩ",
+          "number": "3",
+          "name": "3",
+          "xy": [
+            530.0,
+            -895.0
+          ],
+          "id": "gge7512",
+          "net": 33
+        },
+        {
+          "ref": "R4",
+          "value": "20KΩ",
+          "number": "3",
+          "name": "3",
+          "xy": [
+            530.0,
+            -810.0
+          ],
+          "id": "gge7602",
+          "net": 33
+        },
+        {
+          "ref": "R5",
+          "value": "20KΩ",
+          "number": "3",
+          "name": "3",
+          "xy": [
+            530.0,
+            -730.0
+          ],
+          "id": "gge7692",
+          "net": 33
+        },
+        {
+          "ref": "VR1",
+          "value": "RV09AF-40-20K-B10K",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            550.0,
+            -641.0
+          ],
+          "id": "gge8646",
+          "net": 33
+        },
+        {
+          "ref": "C5",
+          "value": "0.1uF",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            350.0,
+            -420.0
+          ],
+          "id": "gge9953",
+          "net": 33
+        },
+        {
+          "ref": "C6",
+          "value": "10uF",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            410.0,
+            -420.0
+          ],
+          "id": "gge10541",
+          "net": 33
+        },
+        {
+          "ref": "Q3",
+          "value": "MMBT4403",
+          "number": "3",
+          "name": "C",
+          "xy": [
+            460.0,
+            -370.0
+          ],
+          "id": "gge10847",
+          "net": 33
+        },
+        {
+          "ref": "U1",
+          "value": "HX711",
+          "number": "1",
+          "name": "VSUP",
+          "xy": [
+            540.0,
+            -320.0
+          ],
+          "id": "gge10919",
+          "net": 33
+        },
+        {
+          "ref": "U1",
+          "value": "HX711",
+          "number": "15",
+          "name": "RATE",
+          "xy": [
+            650.0,
+            -300.0
+          ],
+          "id": "gge11213",
+          "net": 33
+        },
+        {
+          "ref": "U1",
+          "value": "HX711",
+          "number": "16",
+          "name": "DVDD",
+          "xy": [
+            650.0,
+            -320.0
+          ],
+          "id": "gge11234",
+          "net": 33
+        }
+      ],
+      "points": [
+        [
+          350.0,
+          -430.0
+        ],
+        [
+          350.0,
+          -420.0
+        ],
+        [
+          410.0,
+          -430.0
+        ],
+        [
+          410.0,
+          -420.0
+        ],
+        [
+          460.0,
+          -380.0
+        ],
+        [
+          460.0,
+          -370.0
+        ],
+        [
+          510.0,
+          -1061.0
+        ],
+        [
+          520.0,
+          -1061.0
+        ],
+        [
+          520.0,
+          -980.0
+        ],
+        [
+          520.0,
+          -895.0
+        ],
+        [
+          520.0,
+          -810.0
+        ],
+        [
+          520.0,
+          -730.0
+        ],
+        [
+          530.0,
+          -1061.0
+        ],
+        [
+          530.0,
+          -980.0
+        ],
+        [
+          530.0,
+          -895.0
+        ],
+        [
+          530.0,
+          -810.0
+        ],
+        [
+          530.0,
+          -730.0
+        ],
+        [
+          530.0,
+          -330.0
+        ],
+        [
+          530.0,
+          -320.0
+        ],
+        [
+          540.0,
+          -651.0
+        ],
+        [
+          540.0,
+          -320.0
+        ],
+        [
+          550.0,
+          -651.0
+        ],
+        [
+          550.0,
+          -641.0
+        ],
+        [
+          650.0,
+          -320.0
+        ],
+        [
+          650.0,
+          -300.0
+        ],
+        [
+          660.0,
+          -330.0
+        ],
+        [
+          660.0,
+          -320.0
+        ],
+        [
+          670.0,
+          -330.0
+        ],
+        [
+          670.0,
+          -300.0
+        ],
+        [
+          700.0,
+          -390.0
+        ],
+        [
+          700.0,
+          -380.0
+        ],
+        [
+          700.0,
+          -340.0
+        ],
+        [
+          700.0,
+          -330.0
+        ],
+        [
+          770.0,
+          -260.0
+        ],
+        [
+          770.0,
+          -250.0
+        ],
+        [
+          780.0,
+          -250.0
+        ]
+      ],
+      "id": 33
+    },
+    {
+      "labels": [],
+      "pins": [
+        {
+          "ref": "U1",
+          "value": "HX711",
+          "number": "13",
+          "name": "XO",
+          "xy": [
+            650.0,
+            -260.0
+          ],
+          "id": "gge11171",
+          "net": 34
+        }
+      ],
+      "points": [
+        [
+          650.0,
+          -260.0
+        ]
+      ],
+      "id": 34
+    },
+    {
+      "labels": [
+        "SCK"
+      ],
+      "pins": [
+        {
+          "ref": "U1",
+          "value": "HX711",
+          "number": "11",
+          "name": "PD_SCK",
+          "xy": [
+            650.0,
+            -220.0
+          ],
+          "id": "gge11129",
+          "net": 35
+        }
+      ],
+      "points": [
+        [
+          650.0,
+          -220.0
+        ],
+        [
+          670.0,
+          -230.0
+        ],
+        [
+          670.0,
+          -220.0
+        ],
+        [
+          750.0,
+          -230.0
+        ],
+        [
+          780.0,
+          -230.0
+        ]
+      ],
+      "id": 35
+    },
+    {
+      "labels": [
+        "DAT"
+      ],
+      "pins": [
+        {
+          "ref": "U1",
+          "value": "HX711",
+          "number": "12",
+          "name": "DOUT",
+          "xy": [
+            650.0,
+            -240.0
+          ],
+          "id": "gge11150",
+          "net": 36
+        }
+      ],
+      "points": [
+        [
+          650.0,
+          -240.0
+        ],
+        [
+          750.0,
+          -240.0
+        ],
+        [
+          780.0,
+          -240.0
+        ]
+      ],
+      "id": 36
+    },
+    {
+      "labels": [],
+      "pins": [
+        {
+          "ref": "JP1",
+          "value": "M04",
+          "number": "4",
+          "name": "4",
+          "xy": [
+            820.0,
+            -260.0
+          ],
+          "id": "gge11360",
+          "net": 37
+        }
+      ],
+      "points": [
+        [
+          820.0,
+          -260.0
+        ]
+      ],
+      "id": 37
+    },
+    {
+      "labels": [],
+      "pins": [
+        {
+          "ref": "JP1",
+          "value": "M04",
+          "number": "3",
+          "name": "3",
+          "xy": [
+            820.0,
+            -250.0
+          ],
+          "id": "gge11339",
+          "net": 38
+        }
+      ],
+      "points": [
+        [
+          820.0,
+          -250.0
+        ]
+      ],
+      "id": 38
+    },
+    {
+      "labels": [],
+      "pins": [
+        {
+          "ref": "JP1",
+          "value": "M04",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            820.0,
+            -240.0
+          ],
+          "id": "gge11318",
+          "net": 39
+        }
+      ],
+      "points": [
+        [
+          820.0,
+          -240.0
+        ]
+      ],
+      "id": 39
+    },
+    {
+      "labels": [],
+      "pins": [
+        {
+          "ref": "JP1",
+          "value": "M04",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            820.0,
+            -230.0
+          ],
+          "id": "gge11297",
+          "net": 40
+        }
+      ],
+      "points": [
+        [
+          820.0,
+          -230.0
+        ]
+      ],
+      "id": 40
+    },
+    {
+      "labels": [],
+      "pins": [
+        {
+          "ref": "C4",
+          "value": "1µF",
+          "number": "1",
+          "name": "P$1",
+          "xy": [
+            1060.0,
+            -1045.0
+          ],
+          "id": "gge11898",
+          "net": 41
+        },
+        {
+          "ref": "FB1",
+          "value": "MMZ2012Y152B",
+          "number": "1",
+          "name": "P$1",
+          "xy": [
+            1080.0,
+            -1055.0
+          ],
+          "id": "gge12060",
+          "net": 41
+        },
+        {
+          "ref": "JP3",
+          "value": "HEADER-1X1070MIL",
+          "number": "10",
+          "name": "10",
+          "xy": [
+            1000.0,
+            -1015.0
+          ],
+          "id": "gge12375",
+          "net": 41
+        }
+      ],
+      "points": [
+        [
+          1000.0,
+          -1015.0
+        ],
+        [
+          1030.0,
+          -1055.0
+        ],
+        [
+          1030.0,
+          -1015.0
+        ],
+        [
+          1060.0,
+          -1055.0
+        ],
+        [
+          1060.0,
+          -1045.0
+        ],
+        [
+          1080.0,
+          -1055.0
+        ]
+      ],
+      "id": 41
+    },
+    {
+      "labels": [
+        "SCL"
+      ],
+      "pins": [
+        {
+          "ref": "JP3",
+          "value": "HEADER-1X1070MIL",
+          "number": "8",
+          "name": "8",
+          "xy": [
+            1000.0,
+            -995.0
+          ],
+          "id": "gge12333",
+          "net": 42
+        },
+        {
+          "ref": "R13",
+          "value": "10K",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            1285.0,
+            -870.0
+          ],
+          "id": "gge12753",
+          "net": 42
+        },
+        {
+          "ref": "U2",
+          "value": "ADS1115IDGST",
+          "number": "10",
+          "name": "SCL",
+          "xy": [
+            1235.0,
+            -830.0
+          ],
+          "id": "gge13029",
+          "net": 42
+        }
+      ],
+      "points": [
+        [
+          1000.0,
+          -995.0
+        ],
+        [
+          1020.0,
+          -995.0
+        ],
+        [
+          1060.0,
+          -995.0
+        ],
+        [
+          1235.0,
+          -830.0
+        ],
+        [
+          1245.0,
+          -830.0
+        ],
+        [
+          1285.0,
+          -870.0
+        ],
+        [
+          1285.0,
+          -830.0
+        ]
+      ],
+      "id": 42
+    },
+    {
+      "labels": [
+        "SDA"
+      ],
+      "pins": [
+        {
+          "ref": "JP3",
+          "value": "HEADER-1X1070MIL",
+          "number": "7",
+          "name": "7",
+          "xy": [
+            1000.0,
+            -985.0
+          ],
+          "id": "gge12312",
+          "net": 43
+        },
+        {
+          "ref": "R12",
+          "value": "10K",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            1315.0,
+            -870.0
+          ],
+          "id": "gge12681",
+          "net": 43
+        },
+        {
+          "ref": "U2",
+          "value": "ADS1115IDGST",
+          "number": "9",
+          "name": "SDA",
+          "xy": [
+            1235.0,
+            -820.0
+          ],
+          "id": "gge13050",
+          "net": 43
+        }
+      ],
+      "points": [
+        [
+          1000.0,
+          -985.0
+        ],
+        [
+          1020.0,
+          -985.0
+        ],
+        [
+          1060.0,
+          -985.0
+        ],
+        [
+          1235.0,
+          -820.0
+        ],
+        [
+          1245.0,
+          -820.0
+        ],
+        [
+          1315.0,
+          -870.0
+        ],
+        [
+          1315.0,
+          -820.0
+        ]
+      ],
+      "id": 43
+    },
+    {
+      "labels": [
+        "ADDR"
+      ],
+      "pins": [
+        {
+          "ref": "JP3",
+          "value": "HEADER-1X1070MIL",
+          "number": "6",
+          "name": "6",
+          "xy": [
+            1000.0,
+            -975.0
+          ],
+          "id": "gge12291",
+          "net": 44
+        },
+        {
+          "ref": "R11",
+          "value": "10K",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            1345.0,
+            -870.0
+          ],
+          "id": "gge12534",
+          "net": 44
+        },
+        {
+          "ref": "U2",
+          "value": "ADS1115IDGST",
+          "number": "1",
+          "name": "ADDR",
+          "xy": [
+            1235.0,
+            -810.0
+          ],
+          "id": "gge13008",
+          "net": 44
+        }
+      ],
+      "points": [
+        [
+          1000.0,
+          -975.0
+        ],
+        [
+          1020.0,
+          -975.0
+        ],
+        [
+          1060.0,
+          -975.0
+        ],
+        [
+          1235.0,
+          -810.0
+        ],
+        [
+          1245.0,
+          -810.0
+        ],
+        [
+          1345.0,
+          -870.0
+        ],
+        [
+          1345.0,
+          -810.0
+        ]
+      ],
+      "id": 44
+    },
+    {
+      "labels": [
+        "ALERT"
+      ],
+      "pins": [
+        {
+          "ref": "JP3",
+          "value": "HEADER-1X1070MIL",
+          "number": "5",
+          "name": "5",
+          "xy": [
+            1000.0,
+            -965.0
+          ],
+          "id": "gge12270",
+          "net": 45
+        },
+        {
+          "ref": "R10",
+          "value": "10K",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            1375.0,
+            -870.0
+          ],
+          "id": "gge12465",
+          "net": 45
+        },
+        {
+          "ref": "U2",
+          "value": "ADS1115IDGST",
+          "number": "2",
+          "name": "ALERT",
+          "xy": [
+            1235.0,
+            -800.0
+          ],
+          "id": "gge13071",
+          "net": 45
+        }
+      ],
+      "points": [
+        [
+          1000.0,
+          -965.0
+        ],
+        [
+          1020.0,
+          -965.0
+        ],
+        [
+          1060.0,
+          -965.0
+        ],
+        [
+          1235.0,
+          -800.0
+        ],
+        [
+          1245.0,
+          -800.0
+        ],
+        [
+          1375.0,
+          -870.0
+        ],
+        [
+          1375.0,
+          -800.0
+        ]
+      ],
+      "id": 45
+    },
+    {
+      "labels": [
+        "AIN0",
+        "GAS"
+      ],
+      "pins": [
+        {
+          "ref": "JP3",
+          "value": "HEADER-1X1070MIL",
+          "number": "4",
+          "name": "4",
+          "xy": [
+            1000.0,
+            -955.0
+          ],
+          "id": "gge12249",
+          "net": 46
+        },
+        {
+          "ref": "U2",
+          "value": "ADS1115IDGST",
+          "number": "4",
+          "name": "AIN0",
+          "xy": [
+            1115.0,
+            -830.0
+          ],
+          "id": "gge12882",
+          "net": 46
+        }
+      ],
+      "points": [
+        [
+          1000.0,
+          -955.0
+        ],
+        [
+          1020.0,
+          -955.0
+        ],
+        [
+          1020.0,
+          -830.0
+        ],
+        [
+          1035.0,
+          -830.0
+        ],
+        [
+          1060.0,
+          -955.0
+        ],
+        [
+          1075.0,
+          -830.0
+        ],
+        [
+          1115.0,
+          -830.0
+        ]
+      ],
+      "id": 46
+    },
+    {
+      "labels": [
+        "AIN2"
+      ],
+      "pins": [
+        {
+          "ref": "JP3",
+          "value": "HEADER-1X1070MIL",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            1000.0,
+            -935.0
+          ],
+          "id": "gge12207",
+          "net": 47
+        },
+        {
+          "ref": "U2",
+          "value": "ADS1115IDGST",
+          "number": "6",
+          "name": "AIN2",
+          "xy": [
+            1115.0,
+            -810.0
+          ],
+          "id": "gge12924",
+          "net": 47
+        },
+        {
+          "ref": "R15",
+          "value": "100kΩ",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            985.0,
+            -785.0
+          ],
+          "id": "gge13449",
+          "net": 47
+        }
+      ],
+      "points": [
+        [
+          985.0,
+          -810.0
+        ],
+        [
+          985.0,
+          -785.0
+        ],
+        [
+          1000.0,
+          -935.0
+        ],
+        [
+          1020.0,
+          -935.0
+        ],
+        [
+          1035.0,
+          -810.0
+        ],
+        [
+          1060.0,
+          -935.0
+        ],
+        [
+          1115.0,
+          -810.0
+        ]
+      ],
+      "id": 47
+    },
+    {
+      "labels": [
+        "AIN3"
+      ],
+      "pins": [
+        {
+          "ref": "JP3",
+          "value": "HEADER-1X1070MIL",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            1000.0,
+            -925.0
+          ],
+          "id": "gge12186",
+          "net": 48
+        },
+        {
+          "ref": "U2",
+          "value": "ADS1115IDGST",
+          "number": "7",
+          "name": "AIN3",
+          "xy": [
+            1115.0,
+            -800.0
+          ],
+          "id": "gge12945",
+          "net": 48
+        },
+        {
+          "ref": "R14",
+          "value": "100kΩ",
+          "number": "2",
+          "name": "2",
+          "xy": [
+            1030.0,
+            -785.0
+          ],
+          "id": "gge13386",
+          "net": 48
+        }
+      ],
+      "points": [
+        [
+          1000.0,
+          -925.0
+        ],
+        [
+          1020.0,
+          -925.0
+        ],
+        [
+          1030.0,
+          -800.0
+        ],
+        [
+          1030.0,
+          -785.0
+        ],
+        [
+          1035.0,
+          -800.0
+        ],
+        [
+          1060.0,
+          -925.0
+        ],
+        [
+          1115.0,
+          -800.0
+        ]
+      ],
+      "id": 48
+    },
+    {
+      "labels": [
+        "AIN1",
+        "CLK"
+      ],
+      "pins": [
+        {
+          "ref": "JP3",
+          "value": "HEADER-1X1070MIL",
+          "number": "3",
+          "name": "3",
+          "xy": [
+            1000.0,
+            -945.0
+          ],
+          "id": "gge12228",
+          "net": 49
+        },
+        {
+          "ref": "U2",
+          "value": "ADS1115IDGST",
+          "number": "5",
+          "name": "AIN1",
+          "xy": [
+            1115.0,
+            -820.0
+          ],
+          "id": "gge12903",
+          "net": 49
+        }
+      ],
+      "points": [
+        [
+          1000.0,
+          -945.0
+        ],
+        [
+          1020.0,
+          -945.0
+        ],
+        [
+          1020.0,
+          -820.0
+        ],
+        [
+          1035.0,
+          -820.0
+        ],
+        [
+          1060.0,
+          -945.0
+        ],
+        [
+          1115.0,
+          -820.0
+        ]
+      ],
+      "id": 49
+    },
+    {
+      "labels": [],
+      "pins": [
+        {
+          "ref": "C4",
+          "value": "1µF",
+          "number": "2",
+          "name": "P$2",
+          "xy": [
+            1060.0,
+            -1015.0
+          ],
+          "id": "gge11919",
+          "net": 50
+        },
+        {
+          "ref": "FB2",
+          "value": "MMZ2012Y152B",
+          "number": "1",
+          "name": "P$1",
+          "xy": [
+            1080.0,
+            -1005.0
+          ],
+          "id": "gge11979",
+          "net": 50
+        },
+        {
+          "ref": "JP3",
+          "value": "HEADER-1X1070MIL",
+          "number": "9",
+          "name": "9",
+          "xy": [
+            1000.0,
+            -1005.0
+          ],
+          "id": "gge12354",
+          "net": 50
+        }
+      ],
+      "points": [
+        [
+          1000.0,
+          -1005.0
+        ],
+        [
+          1060.0,
+          -1015.0
+        ],
+        [
+          1060.0,
+          -1005.0
+        ],
+        [
+          1080.0,
+          -1005.0
+        ]
+      ],
+      "id": 50
+    },
+    {
+      "labels": [
+        "VDD"
+      ],
+      "pins": [
+        {
+          "ref": "FB1",
+          "value": "MMZ2012Y152B",
+          "number": "2",
+          "name": "P$2",
+          "xy": [
+            1120.0,
+            -1055.0
+          ],
+          "id": "gge12081",
+          "net": 51
+        },
+        {
+          "ref": "R10",
+          "value": "10K",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            1375.0,
+            -910.0
+          ],
+          "id": "gge12444",
+          "net": 51
+        },
+        {
+          "ref": "R12",
+          "value": "10K",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            1315.0,
+            -910.0
+          ],
+          "id": "gge12660",
+          "net": 51
+        },
+        {
+          "ref": "R13",
+          "value": "10K",
+          "number": "1",
+          "name": "1",
+          "xy": [
+            1285.0,
+            -910.0
+          ],
+          "id": "gge12732",
+          "net": 51
+        },
+        {
+          "ref": "C8",
+          "value": "1µF",
+          "number": "2",
+          "name": "P$2",
+          "xy": [
+            1225.0,
+            -930.0
+          ],
+          "id": "gge12843",
+          "net": 51
+        },
+        {
+          "ref": "U2",
+          "value": "ADS1115IDGST",
+          "number": "8",
+          "name": "VDD",
+          "xy": [
+            1235.0,
+            -850.0
+          ],
+          "id": "gge12966",
+          "net": 51
+        }
+      ],
+      "points": [
+        [
+          1120.0,
+          -1055.0
+        ],
+        [
+          1130.0,
+          -1075.0
+        ],
+        [
+          1130.0,
+          -1055.0
+        ],
+        [
+          1225.0,
+          -930.0
+        ],
+        [
+          1235.0,
+          -850.0
+        ],
+        [
+          1255.0,
+          -940.0
+        ],
+        [
+          1255.0,
+          -930.0
+        ],
+        [
+          1255.0,
+          -850.0
+        ],
+        [
+          1285.0,
+          -940.0
+        ],
+        [
+          1285.0,
+          -910.0
+        ],
+        [
+          1315.0,
+          -940.0
+        ],
+        [
+          1315.0,
+          -910.0
+        ],
+        [
+          1375.0,
+          -940.0
+        ],
+        [
+          1375.0,
+          -910.0
+        ]
+      ],
+      "id": 51
+    }
+  ]
+}

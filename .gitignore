@@ -1,0 +1,18 @@
+# Temporary files & logs
+crash.log
+*.tmp
+*.log
+.vs/
+artifacts/obj/
+artifacts/build/
+artifacts/tests/*.obj
+gui_csharp/**/obj/
+gui_csharp/**/bin/
+__pycache__/
+*.pyc
+/tmp/
+/artifacts/firmware/
+/artifacts/render-tools/
+/artifacts/tests/*.exe
+/GUI/
+/bin/*.exe

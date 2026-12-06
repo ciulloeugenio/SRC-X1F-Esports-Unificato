@@ -1,0 +1,171 @@
+<UserControl x:Class="PedalCalibrator3Axis.Controls.PedalCardControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:c="clr-namespace:PedalCalibrator3Axis.Controls">
+    <Border Background="#141722" BorderBrush="#262D3D" BorderThickness="1.5" CornerRadius="8" Padding="12">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>  <!-- 0: Header & Badges -->
+                <RowDefinition Height="175"/>   <!-- 1: Curve Graph & Meter -->
+                <RowDefinition Height="Auto"/>  <!-- 2: Min / Max Calibration -->
+                <RowDefinition Height="Auto"/>  <!-- 3: Deadzones -->
+                <RowDefinition Height="Auto"/>  <!-- 4: Curva & Risposta -->
+                <RowDefinition Height="Auto"/>  <!-- 5: Invert & EMA Filter -->
+                <RowDefinition Height="Auto"/>  <!-- 6: Auto-Calib Button -->
+            </Grid.RowDefinitions>
+
+            <!-- Row 0: Header -->
+            <Grid Grid.Row="0" Margin="0,0,0,10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <TextBlock x:Name="TxtTitle" Text="{DynamicResource Loc.C8CEB0A7E336980F}" FontSize="13" FontWeight="Black" Foreground="#FFFFFF" VerticalAlignment="Center"/>
+                    <Border x:Name="BadgeAxis" Margin="8,0,0,0" Background="#1E2838" BorderBrush="#00E5FF" BorderThickness="1" CornerRadius="4" Padding="5,2" VerticalAlignment="Center">
+                        <TextBlock x:Name="TxtAxis" Text="Rx" FontSize="10" FontWeight="Black" Foreground="#00E5FF"/>
+                    </Border>
+                </StackPanel>
+
+                <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                    <TextBlock x:Name="TxtRaw" Text="RAW: 0" FontSize="10" FontWeight="Bold" Foreground="#8890A5" Margin="0,0,8,0" VerticalAlignment="Center"/>
+                    <Border x:Name="BadgeOutput" Background="#1D2E1D" BorderBrush="#00FF66" BorderThickness="1" CornerRadius="4" Padding="6,2">
+                        <TextBlock x:Name="TxtOutPct" Text="0.0%" FontSize="11" FontWeight="Black" Foreground="#00FF66"/>
+                    </Border>
+                </StackPanel>
+            </Grid>
+
+            <!-- Row 1: Graph + Vertical Output Meter -->
+            <Grid Grid.Row="1" Margin="0,0,0,10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="22"/>
+                </Grid.ColumnDefinitions>
+
+                <c:CurveGraph x:Name="Graph" Grid.Column="0" Margin="0,0,8,0"/>
+
+                <!-- Vertical Meter -->
+                <Border Grid.Column="1" Background="#0C0E14" BorderBrush="#2A2A38" BorderThickness="1" CornerRadius="4" ClipToBounds="True">
+                    <Grid>
+                        <ProgressBar x:Name="BarOutput" Minimum="0" Maximum="32767" Value="0" Orientation="Vertical"
+                                     Background="Transparent" BorderThickness="0" Foreground="#00FF66"/>
+                        <TextBlock x:Name="TxtMeterPct" Text="0%" FontSize="8" FontWeight="Black" Foreground="#FFFFFF"
+                                   VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0,0,0,3"/>
+                    </Grid>
+                </Border>
+            </Grid>
+
+            <!-- Row 2: Min / Max Calibration Readouts & Quick Set -->
+            <Border Grid.Row="2" Background="#10121A" BorderBrush="#222838" BorderThickness="1" CornerRadius="6" Padding="8,6" Margin="0,0,0,8">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <!-- Min -->
+                    <StackPanel Grid.Row="0" Grid.Column="0" Margin="0,0,4,4">
+                        <TextBlock Text="{DynamicResource Loc.5F29A684E5DFEEE0}" FontSize="8.5" FontWeight="Black" Foreground="#727D96"/>
+                        <Grid Margin="0,2,0,0">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+                            <TextBox x:Name="TxtMin" Text="0" Height="22" Background="#1A1C24" Foreground="#FFF" BorderBrush="#2F364A" FontSize="10" FontWeight="Bold" VerticalContentAlignment="Center" LostFocus="OnMinMaxEdited"/>
+                            <Button Grid.Column="1" x:Name="BtnSetMin" Content="MIN" Width="32" Height="22" Margin="3,0,0,0" Background="#232733" Foreground="#00E5FF" BorderBrush="#2F364A" FontSize="8.5" FontWeight="Bold" Click="OnSetMinCurrent"/>
+                        </Grid>
+                    </StackPanel>
+
+                    <!-- Max -->
+                    <StackPanel Grid.Row="0" Grid.Column="1" Margin="4,0,0,4">
+                        <TextBlock Text="{DynamicResource Loc.5C0CA03A9E3B0EB8}" FontSize="8.5" FontWeight="Black" Foreground="#727D96"/>
+                        <Grid Margin="0,2,0,0">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+                            <TextBox x:Name="TxtMax" Text="16368" Height="22" Background="#1A1C24" Foreground="#FFF" BorderBrush="#2F364A" FontSize="10" FontWeight="Bold" VerticalContentAlignment="Center" LostFocus="OnMinMaxEdited"/>
+                            <Button Grid.Column="1" x:Name="BtnSetMax" Content="MAX" Width="32" Height="22" Margin="3,0,0,0" Background="#232733" Foreground="#FF3C00" BorderBrush="#2F364A" FontSize="8.5" FontWeight="Bold" Click="OnSetMaxCurrent"/>
+                        </Grid>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Row 3: Deadzones -->
+            <Border Grid.Row="3" Background="#10121A" BorderBrush="#222838" BorderThickness="1" CornerRadius="6" Padding="8,6" Margin="0,0,0,8">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid Grid.Row="0" Margin="0,0,0,4">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="{DynamicResource Loc.09194A8925E5C98B}" FontSize="9" FontWeight="Bold" Foreground="#8890A5"/>
+                        <TextBlock x:Name="TxtDzMinVal" Grid.Column="1" Text="1.0%" FontSize="9" FontWeight="Black" Foreground="#00E5FF"/>
+                    </Grid>
+                    <Slider Grid.Row="0" x:Name="SldDzMin" Minimum="0" Maximum="20" Value="1.0" Margin="0,16,0,6"/>
+
+                    <Grid Grid.Row="1" Margin="0,2,0,4">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="{DynamicResource Loc.DD8D6571A03DFE1E}" FontSize="9" FontWeight="Bold" Foreground="#8890A5"/>
+                        <TextBlock x:Name="TxtDzMaxVal" Grid.Column="1" Text="1.0%" FontSize="9" FontWeight="Black" Foreground="#FF3C00"/>
+                    </Grid>
+                    <Slider Grid.Row="1" x:Name="SldDzMax" Minimum="0" Maximum="20" Value="1.0" Margin="0,18,0,0"/>
+                </Grid>
+            </Border>
+
+            <!-- Row 4: Mode & Gamma -->
+            <Grid Grid.Row="4" Margin="0,0,0,8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <ComboBox x:Name="CmbMode" Grid.Column="0" Height="26" Background="#1D212E" Foreground="#FFF" BorderBrush="#2F364A" FontSize="9.5" FontWeight="Bold" Margin="0,0,6,0">
+                    <ComboBoxItem Content="{DynamicResource Loc.AAB507AB4CE48001}"/>
+                    <ComboBoxItem Content="{DynamicResource Loc.AC45FC531C813A8A}"/>
+                    <ComboBoxItem Content="{DynamicResource Loc.995EE6A5455DFE3F}"/>
+                    <ComboBoxItem Content="{DynamicResource Loc.CB206CC1ED1DCA5A}"/>
+                    <ComboBoxItem Content="{DynamicResource Loc.DF92832E16D8BC61}"/>
+                </ComboBox>
+
+                <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                    <TextBlock Text="γ:" Foreground="#8890A5" FontSize="11" FontWeight="Bold" VerticalAlignment="Center" Margin="0,0,4,0"/>
+                    <TextBox x:Name="TxtGamma" Text="1.0" Width="40" Height="24" Background="#1A1C24" Foreground="#FFF" BorderBrush="#2F364A" FontSize="9.5" FontWeight="Bold" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" LostFocus="OnGammaEdited"/>
+                </StackPanel>
+            </Grid>
+
+            <!-- Row 5: Invert & EMA Filter -->
+            <Grid Grid.Row="5" Margin="0,0,0,8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <CheckBox x:Name="ChkInvert" Content="{DynamicResource Loc.7CC7D099A3C934FD}" Foreground="#CCC" FontSize="10" FontWeight="Bold" VerticalAlignment="Center" Margin="0,0,8,0" Click="OnParamsChanged"/>
+
+                <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Right">
+                    <CheckBox x:Name="ChkEma" Content="EMA" IsChecked="True" Foreground="#CCC" FontSize="10" FontWeight="Bold" VerticalAlignment="Center" Margin="0,0,6,0" Click="OnParamsChanged"/>
+                    <Slider x:Name="SldEma" Minimum="1" Maximum="100" Value="35" Width="70" VerticalAlignment="Center"/>
+                </StackPanel>
+            </Grid>
+
+            <!-- Row 6: 1-Click Auto Calibrate -->
+            <Button Grid.Row="6" x:Name="BtnAutoCalib" Content="{DynamicResource Loc.35DA847E8DACEF06}" Height="30"
+                    Background="#8B1D00" Foreground="#FFFFFF" BorderBrush="#FF5E00" BorderThickness="1.5"
+                    FontSize="10" FontWeight="Black" Cursor="Hand" Click="OnAutoCalibClicked"/>
+        </Grid>
+    </Border>
+</UserControl>

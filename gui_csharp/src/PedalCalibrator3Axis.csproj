@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>SRC_X1F_ESPORTS</AssemblyName>
+    <RootNamespace>PedalCalibrator3Axis</RootNamespace>
+    <Version>4.1.0</Version>
+    <ApplicationIcon>Assets\src-pedals.ico</ApplicationIcon>
+    <Description>SRC-X1F ESPORTS Unificato</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+    <EmbeddedResource Include="Localization\catalog.json" LogicalName="Localization.catalog.json" />
+    <Resource Include="Assets\src-pedals.ico" />
+    <EmbeddedResource Include="..\..\Firmware\LeonardoNano.hex" LogicalName="Firmware.LeonardoNano.hex" />
+    <EmbeddedResource Include="..\..\Firmware\Nano.hex" LogicalName="Firmware.Nano.hex" />
+    <EmbeddedResource Include="..\..\Firmware\LeonardoDual.hex" LogicalName="Firmware.LeonardoDual.hex" />
+    <EmbeddedResource Include="..\..\Firmware\GrayD10.hex" LogicalName="Firmware.GrayD10.hex" />
+    <EmbeddedResource Include="..\..\Firmware\MotorLeonardo.hex" LogicalName="Firmware.MotorLeonardo.hex" />
+<EmbeddedResource Include="$(MSBuildThisFileDirectory)..\..\artifacts\tools\avrdude.exe" LogicalName="Firmware.avrdude.exe" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)..\..\artifacts\tools\avrdude.conf" LogicalName="Firmware.avrdude.conf" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)..\..\artifacts\tools\LICENSE-avrdude.txt" LogicalName="Firmware.LICENSE-avrdude.txt" />
+    <EmbeddedResource Include="..\..\third_party\avrdude\avrdude-v8.0-source.zip" LogicalName="Firmware.avrdude-source.zip" />
+    <EmbeddedResource Include="..\..\third_party\avrdude\arduino-packing-8.0-arduino.1-source.zip" LogicalName="Firmware.avrdude-arduino-patches-source.zip" />
+    <EmbeddedResource Include="..\..\third_party\avrdude\README.md" LogicalName="Firmware.AVRDUDE-SOURCES.md" />
+    <Compile Include="..\..\shared\src\HapticTelemetry.cs" Link="Models\HapticTelemetry.cs" />
+    <PackageReference Include="System.IO.Ports" Version="8.0.0" />
+    <PackageReference Include="System.Management" Version="8.0.0" />
+  </ItemGroup>
+
+</Project>

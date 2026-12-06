@@ -1,0 +1,23 @@
+[
+  {
+    "file": "Scheda Grigia.json",
+    "sha256": "c90064392cb9c444cbb7813f6bc8a241528840d23f49d6ddffdb6f0118911cf3",
+    "bytes": 86352
+  },
+  {
+    "file": "NANO+Leonardo.json",
+    "sha256": "0dfc2551f9aad103575a711731c3bed28d515b97e6d42a8c1bdb2a80f5d56dcd",
+    "bytes": 252104
+  },
+  {
+    "file": "Leonardo+Leonardo.json",
+    "sha256": "eed1c7f2becbe16213efb14c00899a41942993903ae1ddec2392181a4cd371f0",
+    "bytes": 249096
+  },
+  {
+    "file": "PCB_scheda_grigia.json",
+    "sha256": "1de60ce4657a483cf23c7ce3d88fa94ada8b006a73e329832bdb61356b54295a",
+    "bytes": 545034,
+    "role": "authoritative gray PCB"
+  }
+]

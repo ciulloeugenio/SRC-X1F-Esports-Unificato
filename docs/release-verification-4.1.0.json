@@ -1,0 +1,16 @@
+{
+  "guiVersion": "4.1.0",
+  "firmwareVersions": {
+    "V2": "1.0",
+    "V1": "1.0",
+    "V3": "1.0"
+  },
+  "softwareChecksPassed": 301,
+  "firmwareChecks": 136,
+  "integrationAndLayoutChecks": 165,
+  "firmwareImages": 5,
+  "screenshots": 35,
+  "identityRecognitionTestedWith": "Simulated responses and real WPF discovery callback",
+  "hardwareTested": false,
+  "firmwareFlashed": false
+}

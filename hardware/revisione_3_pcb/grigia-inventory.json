@@ -1,0 +1,2795 @@
+{
+  "source": "C:\\Users\\ciull\\Downloads\\PCB_scheda_grigia.json",
+  "sha256": "1de60ce4657a483cf23c7ce3d88fa94ada8b006a73e329832bdb61356b54295a",
+  "components": [
+    {
+      "ref": "C1_0.1UF",
+      "value": "10u",
+      "header": "LIB~4212~3412~package`CAP-D6.3×F2.5`Contributor`LCEDA_Lib`timeStamp`1473061935`sourceId`ecuoGYg9P`link``3DModel`CAP-D6.3×H11.2×F2.5`nameAlias`Value(F)`BOM_Supplier Part``BOM_Supplier``spicePre`C`spiceSymbolName`CE_TH_D6.3×F2.5_US`BOM_Manufacturer Part``~90~~ggebff8a3048850a437~1~f22f57806f1b484c9525ae585bd9e142~1585826266~0~~yes~~"
+    },
+    {
+      "ref": "R1",
+      "value": "20KΩ",
+      "header": "LIB~4206.5~3445.5~package`RES-ADJ_3296W`BOM_Supplier Part`C13649`BOM_Supplier`LCSC`BOM_Manufacturer`ReliaPro`BOM_Manufacturer Part`Precision potentiometer20KΩ`nameAlias`Value`Contributor`carpenterpa`spicePre`R`spiceSymbolName`Precision_potentiometer20KΩ`~~~gge0e5901a8f921ec24~1~18a4eea519bf625ea19312b61cb66302~1540446769~0~~yes~~"
+    },
+    {
+      "ref": "R2",
+      "value": "20KΩ",
+      "header": "LIB~4226.5~3445.5~package`RES-ADJ_3296W`BOM_Supplier Part`C13649`BOM_Supplier`LCSC`BOM_Manufacturer`ReliaPro`BOM_Manufacturer Part`Precision potentiometer20KΩ`nameAlias`Value`Contributor`carpenterpa`spicePre`R`spiceSymbolName`Precision_potentiometer20KΩ`~~~ggec72a2b1cccd1de1b~1~18a4eea519bf625ea19312b61cb66302~1540446769~0~~yes~~"
+    },
+    {
+      "ref": "R3",
+      "value": "20KΩ",
+      "header": "LIB~4246.5~3445.5~package`RES-ADJ_3296W`BOM_Supplier Part`C13649`BOM_Supplier`LCSC`BOM_Manufacturer`ReliaPro`BOM_Manufacturer Part`Precision potentiometer20KΩ`nameAlias`Value`Contributor`carpenterpa`spicePre`R`spiceSymbolName`Precision_potentiometer20KΩ`~~~ggeb7ea37d621a489a6~1~18a4eea519bf625ea19312b61cb66302~1540446769~0~~yes~~"
+    },
+    {
+      "ref": "R4",
+      "value": "20KΩ",
+      "header": "LIB~4266.5~3445.5~package`RES-ADJ_3296W`BOM_Supplier Part`C13649`BOM_Supplier`LCSC`BOM_Manufacturer`ReliaPro`BOM_Manufacturer Part`Precision potentiometer20KΩ`nameAlias`Value`Contributor`carpenterpa`spicePre`R`spiceSymbolName`Precision_potentiometer20KΩ`~~~gge76f928ef2217b2eb~1~18a4eea519bf625ea19312b61cb66302~1540446769~0~~yes~~"
+    },
+    {
+      "ref": "R5",
+      "value": "20KΩ",
+      "header": "LIB~4286.5~3445.5~package`RES-ADJ_3296W`BOM_Supplier Part`C13649`BOM_Supplier`LCSC`BOM_Manufacturer`ReliaPro`BOM_Manufacturer Part`Precision potentiometer20KΩ`nameAlias`Value`Contributor`carpenterpa`spicePre`R`spiceSymbolName`Precision_potentiometer20KΩ`~~~gge06fc5e432af18eb9~1~18a4eea519bf625ea19312b61cb66302~1540446769~0~~yes~~"
+    },
+    {
+      "ref": "VR1",
+      "value": "RV09AF-40-20K-B10K",
+      "header": "LIB~4156~3449~package`RV09AF4020KB10K`Contributor`doomofthemoon`spicePre`V`spiceSymbolName`RV09AF-40-20K-B10K`BOM_Manufacturer Part``~~~gge6f110bf17a2e80fa~1~fcfb67014b3e46288eb9d0ee71dbab37~1608487033~0~~yes~~"
+    },
+    {
+      "ref": "Q1",
+      "value": "IRF3205PBF",
+      "header": "LIB~4180.5~3551~package`TO-220-3_L10.0-W4.5-P2.54-L`Contributor`lcsc`link`https://item.szlcsc.com/233115.html`3DModel`TO-220-3_L10.0-W4.5-P2.54-L`BOM_Supplier`LCSC`BOM_Manufacturer`IR`BOM_Manufacturer Part`IRF3205PBF`BOM_Supplier Part`C2561`BOM_JLCPCB Part Class`Extended Part`spicePre`Q`spiceSymbolName`IRF3205PBF`~180~~gge7b1ab5c47f9ced76~1~948e610cffd14df79f04c73832b1409b~1641554898~0~~yes~~"
+    },
+    {
+      "ref": "Q2",
+      "value": "IRF3205PBF",
+      "header": "LIB~4224~3551~package`TO-220-3_L10.0-W4.5-P2.54-L`Contributor`lcsc`link`https://item.szlcsc.com/233115.html`3DModel`TO-220-3_L10.0-W4.5-P2.54-L`BOM_Supplier`LCSC`BOM_Manufacturer`IR`BOM_Manufacturer Part`IRF3205PBF`BOM_Supplier Part`C2561`BOM_JLCPCB Part Class`Extended Part`spicePre`Q`spiceSymbolName`IRF3205PBF`~180~~gge8f054adf3fdcbb49~1~948e610cffd14df79f04c73832b1409b~1641554898~0~~yes~~"
+    },
+    {
+      "ref": "BRAKE",
+      "value": "HDR-M-2.54_1x8",
+      "header": "LIB~4151.5~3511~package`HDR-M-2.54_1X8`Contributor`LCEDA_Lib`3DModel`HDR-M-2.54_1x8`BOM_Supplier Part`C190820`BOM_Supplier`LCSC`BOM_Manufacturer``BOM_Manufacturer Part``spicePre`J`spiceSymbolName`HDR-M-2.54_1x8`~270~~gge1575041e8f84589b~1~fb11a1cdebf6433b8a3c664a100689e6~1585833600~0~~yes~~"
+    },
+    {
+      "ref": "C2_10UF",
+      "value": "10u",
+      "header": "LIB~4247.5~3412~package`CAP-D6.3×F2.5`Contributor`LCEDA_Lib`timeStamp`1473061935`sourceId`ecuoGYg9P`link``3DModel`CAP-D6.3×H11.2×F2.5`nameAlias`Value(F)`BOM_Supplier Part``BOM_Supplier``spicePre`C`spiceSymbolName`CE_TH_D6.3×F2.5_US`BOM_Manufacturer Part``~90~~gge47aae605a8a1e6bf~1~f22f57806f1b484c9525ae585bd9e142~1585826266~0~~yes~~"
+    },
+    {
+      "ref": "CLUTCH",
+      "value": "HDR-M-2.54_1x4",
+      "header": "LIB~4056.5~3509.5~package`HDR-M-2.54_1X4`Contributor`LCEDA_Lib`3DModel`HDR-M-2.54_1x4`BOM_Supplier Part`C124378`BOM_Supplier`LCSC`BOM_Manufacturer``BOM_Manufacturer Part``spicePre`J`spiceSymbolName`HDR-M-2.54_1x4`~90~~gge70059d91a4bfab72~1~282f7786cb6144d097ae00194c3e3fb3~1585833375~0~~yes~~"
+    },
+    {
+      "ref": "GAS",
+      "value": "HDR-M-2.54_1x4",
+      "header": "LIB~4056.5~3461.5~package`HDR-M-2.54_1X4`Contributor`LCEDA_Lib`3DModel`HDR-M-2.54_1x4`BOM_Supplier Part`C124378`BOM_Supplier`LCSC`BOM_Manufacturer``BOM_Manufacturer Part``spicePre`J`spiceSymbolName`HDR-M-2.54_1x4`~90~~gge3dce7d4ca60b0305~1~282f7786cb6144d097ae00194c3e3fb3~1585833375~0~~yes~~"
+    },
+    {
+      "ref": "CPU",
+      "value": "Pro Micro - 5V",
+      "header": "LIB~4099~3459~Contributor`SparkFun`sourceId`1T5FDZYC8`timeStamp`1460375612`package`PRO MICRO - 5V`spicePre`P`spiceSymbolName`Pro Micro - 5V`BOM_Manufacturer Part``~180~~gge79223b6fc48727a0~1~3ea9970c2dbe44bab245d59fc031146e~1541746211~0~~yes~~"
+    },
+    {
+      "ref": "DC_12V",
+      "value": "HDR-M-2.54_1x2",
+      "header": "LIB~4258.5~3554~package`HDR-M-2.54_1X2`Contributor`LCEDA_Lib`3DModel`HDR-M-2.54_1x2`BOM_Supplier Part`C124375`BOM_Supplier`LCSC`BOM_Manufacturer``BOM_Manufacturer Part``spicePre`J`spiceSymbolName`HDR-M-2.54_1x2`~~~ggeb60d75b464ad8899~1~70aa5812f21f4991bf427395d51849f4~1585833228~0~~yes~~"
+    },
+    {
+      "ref": "LOADCELL_AMPLIFIER",
+      "value": "HX711",
+      "header": "LIB~4160~3541.5~Contributor`Shreyansh_D`sourceId`trlewOI0i`timeStamp`1462262185`package`HX711-MODULE`link``BOM_Manufacturer``BOM_Manufacturer Part``BOM_Supplier Part``BOM_Supplier``spicePre`U`spiceSymbolName`HX711`~~~gge794cef790a25ee0d~1~615991a159b1476eaaea6a3651ab92d1~1589809923~0~~yes~~"
+    }
+  ],
+  "pads": [
+    {
+      "ref": "C1_0.1UF",
+      "number": "1",
+      "net": "VCC",
+      "x": 4212.0,
+      "y": 3417.0,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 90.0,
+      "id": "gge6916"
+    },
+    {
+      "ref": "C1_0.1UF",
+      "number": "2",
+      "net": "GND",
+      "x": 4212.0,
+      "y": 3407.0,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 90.0,
+      "id": "gge6931"
+    },
+    {
+      "ref": "R1",
+      "number": "2",
+      "net": "D9",
+      "x": 4206.5,
+      "y": 3445.5,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge5278"
+    },
+    {
+      "ref": "R1",
+      "number": "1",
+      "net": "GND",
+      "x": 4206.5,
+      "y": 3435.5,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge5293"
+    },
+    {
+      "ref": "R1",
+      "number": "3",
+      "net": "VCC",
+      "x": 4206.5,
+      "y": 3455.579,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge5308"
+    },
+    {
+      "ref": "R2",
+      "number": "2",
+      "net": "D6",
+      "x": 4226.5,
+      "y": 3445.5,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge5341"
+    },
+    {
+      "ref": "R2",
+      "number": "1",
+      "net": "GND",
+      "x": 4226.5,
+      "y": 3435.5,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge5356"
+    },
+    {
+      "ref": "R2",
+      "number": "3",
+      "net": "VCC",
+      "x": 4226.5,
+      "y": 3455.579,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge5371"
+    },
+    {
+      "ref": "R3",
+      "number": "2",
+      "net": "A2",
+      "x": 4246.5,
+      "y": 3445.5,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge5404"
+    },
+    {
+      "ref": "R3",
+      "number": "1",
+      "net": "GND",
+      "x": 4246.5,
+      "y": 3435.5,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge5419"
+    },
+    {
+      "ref": "R3",
+      "number": "3",
+      "net": "VCC",
+      "x": 4246.5,
+      "y": 3455.579,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge5434"
+    },
+    {
+      "ref": "R4",
+      "number": "2",
+      "net": "A3",
+      "x": 4266.5,
+      "y": 3445.5,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge5467"
+    },
+    {
+      "ref": "R4",
+      "number": "1",
+      "net": "GND",
+      "x": 4266.5,
+      "y": 3435.5,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge5482"
+    },
+    {
+      "ref": "R4",
+      "number": "3",
+      "net": "VCC",
+      "x": 4266.5,
+      "y": 3455.579,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge5497"
+    },
+    {
+      "ref": "R5",
+      "number": "2",
+      "net": "D8",
+      "x": 4286.5,
+      "y": 3445.5,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge5530"
+    },
+    {
+      "ref": "R5",
+      "number": "1",
+      "net": "GND",
+      "x": 4286.5,
+      "y": 3435.5,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge5545"
+    },
+    {
+      "ref": "R5",
+      "number": "3",
+      "net": "VCC",
+      "x": 4286.5,
+      "y": 3455.579,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge5560"
+    },
+    {
+      "ref": "VR1",
+      "number": "1",
+      "net": "VCC",
+      "x": 4156.157,
+      "y": 3449.0,
+      "w": 7.087,
+      "h": 7.087,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge5608"
+    },
+    {
+      "ref": "VR1",
+      "number": "2",
+      "net": "D4",
+      "x": 4166.0,
+      "y": 3449.0,
+      "w": 7.087,
+      "h": 7.087,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge5623"
+    },
+    {
+      "ref": "VR1",
+      "number": "3",
+      "net": "GND",
+      "x": 4175.842,
+      "y": 3449.0,
+      "w": 7.087,
+      "h": 7.087,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge5638"
+    },
+    {
+      "ref": "VR1",
+      "number": "4",
+      "net": "",
+      "x": 4148.677,
+      "y": 3421.441,
+      "w": 16.535,
+      "h": 16.535,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge5653"
+    },
+    {
+      "ref": "VR1",
+      "number": "5",
+      "net": "",
+      "x": 4183.323,
+      "y": 3421.441,
+      "w": 16.535,
+      "h": 16.535,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge5668"
+    },
+    {
+      "ref": "Q1",
+      "number": "2",
+      "net": "MOTORGND",
+      "x": 4180.501,
+      "y": 3551.02,
+      "w": 7.0866,
+      "h": 10.2362,
+      "layer": "11",
+      "kind": "OVAL",
+      "points": "4180.501 3552.5948 4180.501 3549.4452",
+      "angle": 180.0,
+      "id": "gge4226"
+    },
+    {
+      "ref": "Q1",
+      "number": "3",
+      "net": "GND",
+      "x": 4170.5,
+      "y": 3550.981,
+      "w": 7.0866,
+      "h": 10.2362,
+      "layer": "11",
+      "kind": "OVAL",
+      "points": "4170.5 3552.5558 4170.5 3549.4062",
+      "angle": 180.0,
+      "id": "gge4241"
+    },
+    {
+      "ref": "Q1",
+      "number": "1",
+      "net": "D10",
+      "x": 4190.501,
+      "y": 3551.02,
+      "w": 7.0866,
+      "h": 10.2362,
+      "layer": "11",
+      "kind": "RECT",
+      "points": "4194.0438 3556.1376 4186.9572 3556.1376 4186.9572 3545.9014 4194.0438 3545.9014",
+      "angle": 180.0,
+      "id": "gge4256"
+    },
+    {
+      "ref": "Q2",
+      "number": "2",
+      "net": "MOTORGND",
+      "x": 4224.001,
+      "y": 3551.02,
+      "w": 7.0866,
+      "h": 10.2362,
+      "layer": "11",
+      "kind": "OVAL",
+      "points": "4224.001 3552.5948 4224.001 3549.4452",
+      "angle": 180.0,
+      "id": "gge4319"
+    },
+    {
+      "ref": "Q2",
+      "number": "3",
+      "net": "GND",
+      "x": 4214.0,
+      "y": 3550.981,
+      "w": 7.0866,
+      "h": 10.2362,
+      "layer": "11",
+      "kind": "OVAL",
+      "points": "4214 3552.5558 4214 3549.4062",
+      "angle": 180.0,
+      "id": "gge4334"
+    },
+    {
+      "ref": "Q2",
+      "number": "1",
+      "net": "D10",
+      "x": 4234.001,
+      "y": 3551.02,
+      "w": 7.0866,
+      "h": 10.2362,
+      "layer": "11",
+      "kind": "RECT",
+      "points": "4237.5438 3556.1376 4230.4572 3556.1376 4230.4572 3545.9014 4237.5438 3545.9014",
+      "angle": 180.0,
+      "id": "gge4349"
+    },
+    {
+      "ref": "BRAKE",
+      "number": "1",
+      "net": "GND",
+      "x": 4151.5,
+      "y": 3471.0,
+      "w": 6.2,
+      "h": 6.2,
+      "layer": "11",
+      "kind": "RECT",
+      "points": "4154.6 3467.9 4154.6 3474.1 4148.4 3474.1 4148.4 3467.9",
+      "angle": 270.0,
+      "id": "gge63"
+    },
+    {
+      "ref": "BRAKE",
+      "number": "2",
+      "net": "E+",
+      "x": 4151.5,
+      "y": 3481.0,
+      "w": 6.2,
+      "h": 6.2,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge78"
+    },
+    {
+      "ref": "BRAKE",
+      "number": "3",
+      "net": "E-",
+      "x": 4151.5,
+      "y": 3491.0,
+      "w": 6.2,
+      "h": 6.2,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge93"
+    },
+    {
+      "ref": "BRAKE",
+      "number": "4",
+      "net": "A-",
+      "x": 4151.5,
+      "y": 3501.0,
+      "w": 6.2,
+      "h": 6.2,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge108"
+    },
+    {
+      "ref": "BRAKE",
+      "number": "5",
+      "net": "A+",
+      "x": 4151.5,
+      "y": 3511.0,
+      "w": 6.2,
+      "h": 6.2,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge123"
+    },
+    {
+      "ref": "BRAKE",
+      "number": "6",
+      "net": "GND",
+      "x": 4151.5,
+      "y": 3521.0,
+      "w": 6.2,
+      "h": 6.2,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge138"
+    },
+    {
+      "ref": "BRAKE",
+      "number": "7",
+      "net": "MOTOR12VCC",
+      "x": 4151.5,
+      "y": 3531.0,
+      "w": 6.2,
+      "h": 6.2,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge153"
+    },
+    {
+      "ref": "BRAKE",
+      "number": "8",
+      "net": "MOTORGND",
+      "x": 4151.5,
+      "y": 3541.0,
+      "w": 6.2,
+      "h": 6.2,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 270.0,
+      "id": "gge168"
+    },
+    {
+      "ref": "C2_10UF",
+      "number": "1",
+      "net": "VCC",
+      "x": 4247.5,
+      "y": 3417.0,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 90.0,
+      "id": "gge285"
+    },
+    {
+      "ref": "C2_10UF",
+      "number": "2",
+      "net": "GND",
+      "x": 4247.5,
+      "y": 3407.0,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 90.0,
+      "id": "gge300"
+    },
+    {
+      "ref": "CLUTCH",
+      "number": "1",
+      "net": "GND",
+      "x": 4056.5,
+      "y": 3524.5,
+      "w": 6.2,
+      "h": 6.2,
+      "layer": "11",
+      "kind": "RECT",
+      "points": "4053.4 3527.6 4053.4 3521.4 4059.6 3521.4 4059.6 3527.6",
+      "angle": 90.0,
+      "id": "gge363"
+    },
+    {
+      "ref": "CLUTCH",
+      "number": "2",
+      "net": "A1",
+      "x": 4056.5,
+      "y": 3514.5,
+      "w": 6.2,
+      "h": 6.2,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 90.0,
+      "id": "gge378"
+    },
+    {
+      "ref": "CLUTCH",
+      "number": "3",
+      "net": "VCC",
+      "x": 4056.5,
+      "y": 3504.5,
+      "w": 6.2,
+      "h": 6.2,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 90.0,
+      "id": "gge393"
+    },
+    {
+      "ref": "CLUTCH",
+      "number": "4",
+      "net": "GND",
+      "x": 4056.5,
+      "y": 3494.5,
+      "w": 6.2,
+      "h": 6.2,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 90.0,
+      "id": "gge408"
+    },
+    {
+      "ref": "GAS",
+      "number": "1",
+      "net": "GND",
+      "x": 4056.5,
+      "y": 3476.5,
+      "w": 6.2,
+      "h": 6.2,
+      "layer": "11",
+      "kind": "RECT",
+      "points": "4053.4 3479.6 4053.4 3473.4 4059.6 3473.4 4059.6 3479.6",
+      "angle": 90.0,
+      "id": "gge471"
+    },
+    {
+      "ref": "GAS",
+      "number": "2",
+      "net": "A0",
+      "x": 4056.5,
+      "y": 3466.5,
+      "w": 6.2,
+      "h": 6.2,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 90.0,
+      "id": "gge486"
+    },
+    {
+      "ref": "GAS",
+      "number": "3",
+      "net": "VCC",
+      "x": 4056.5,
+      "y": 3456.5,
+      "w": 6.2,
+      "h": 6.2,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 90.0,
+      "id": "gge501"
+    },
+    {
+      "ref": "GAS",
+      "number": "4",
+      "net": "GND",
+      "x": 4056.5,
+      "y": 3446.5,
+      "w": 6.2,
+      "h": 6.2,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 90.0,
+      "id": "gge516"
+    },
+    {
+      "ref": "CPU",
+      "number": "1",
+      "net": "D9",
+      "x": 4129.0,
+      "y": 3404.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 180.0,
+      "id": "gge723"
+    },
+    {
+      "ref": "CPU",
+      "number": "2",
+      "net": "D8",
+      "x": 4129.0,
+      "y": 3414.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 180.0,
+      "id": "gge738"
+    },
+    {
+      "ref": "CPU",
+      "number": "3",
+      "net": "D7",
+      "x": 4129.0,
+      "y": 3424.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 180.0,
+      "id": "gge753"
+    },
+    {
+      "ref": "CPU",
+      "number": "4",
+      "net": "D6",
+      "x": 4129.0,
+      "y": 3434.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 180.0,
+      "id": "gge768"
+    },
+    {
+      "ref": "CPU",
+      "number": "5",
+      "net": "D5",
+      "x": 4129.0,
+      "y": 3444.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 180.0,
+      "id": "gge783"
+    },
+    {
+      "ref": "CPU",
+      "number": "6",
+      "net": "D4",
+      "x": 4129.0,
+      "y": 3454.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 180.0,
+      "id": "gge798"
+    },
+    {
+      "ref": "CPU",
+      "number": "7",
+      "net": "D3",
+      "x": 4129.0,
+      "y": 3464.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 180.0,
+      "id": "gge813"
+    },
+    {
+      "ref": "CPU",
+      "number": "8",
+      "net": "D2",
+      "x": 4129.0,
+      "y": 3474.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 180.0,
+      "id": "gge828"
+    },
+    {
+      "ref": "CPU",
+      "number": "9",
+      "net": "GND",
+      "x": 4129.0,
+      "y": 3484.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 180.0,
+      "id": "gge843"
+    },
+    {
+      "ref": "CPU",
+      "number": "10",
+      "net": "GND",
+      "x": 4129.0,
+      "y": 3494.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 180.0,
+      "id": "gge858"
+    },
+    {
+      "ref": "CPU",
+      "number": "11",
+      "net": "RXI",
+      "x": 4129.0,
+      "y": 3504.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 180.0,
+      "id": "gge873"
+    },
+    {
+      "ref": "CPU",
+      "number": "12",
+      "net": "TXO",
+      "x": 4129.0,
+      "y": 3514.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 180.0,
+      "id": "gge888"
+    },
+    {
+      "ref": "CPU",
+      "number": "13",
+      "net": "RAW",
+      "x": 4069.0,
+      "y": 3514.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge903"
+    },
+    {
+      "ref": "CPU",
+      "number": "14",
+      "net": "GND",
+      "x": 4069.0,
+      "y": 3504.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge918"
+    },
+    {
+      "ref": "CPU",
+      "number": "15",
+      "net": "RST",
+      "x": 4069.0,
+      "y": 3494.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge933"
+    },
+    {
+      "ref": "CPU",
+      "number": "16",
+      "net": "VCC",
+      "x": 4069.0,
+      "y": 3484.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge948"
+    },
+    {
+      "ref": "CPU",
+      "number": "17",
+      "net": "A3",
+      "x": 4069.0,
+      "y": 3474.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge963"
+    },
+    {
+      "ref": "CPU",
+      "number": "18",
+      "net": "A2",
+      "x": 4069.0,
+      "y": 3464.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge978"
+    },
+    {
+      "ref": "CPU",
+      "number": "19",
+      "net": "A1",
+      "x": 4069.0,
+      "y": 3454.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge993"
+    },
+    {
+      "ref": "CPU",
+      "number": "20",
+      "net": "A0",
+      "x": 4069.0,
+      "y": 3444.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge1008"
+    },
+    {
+      "ref": "CPU",
+      "number": "21",
+      "net": "D15",
+      "x": 4069.0,
+      "y": 3434.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge1023"
+    },
+    {
+      "ref": "CPU",
+      "number": "22",
+      "net": "D14",
+      "x": 4069.0,
+      "y": 3424.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge1038"
+    },
+    {
+      "ref": "CPU",
+      "number": "23",
+      "net": "D16",
+      "x": 4069.0,
+      "y": 3414.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge1053"
+    },
+    {
+      "ref": "CPU",
+      "number": "24",
+      "net": "D10",
+      "x": 4069.0,
+      "y": 3404.0,
+      "w": 7.4,
+      "h": 7.4,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge1068"
+    },
+    {
+      "ref": "DC_12V",
+      "number": "1",
+      "net": "GND",
+      "x": 4253.5,
+      "y": 3554.0,
+      "w": 6.6929,
+      "h": 6.2,
+      "layer": "11",
+      "kind": "RECT",
+      "points": "4250.1536 3550.9 4256.8465 3550.9 4256.8465 3557.1 4250.1536 3557.1",
+      "angle": 0.0,
+      "id": "gge1125"
+    },
+    {
+      "ref": "DC_12V",
+      "number": "2",
+      "net": "MOTOR12VCC",
+      "x": 4263.5,
+      "y": 3554.0,
+      "w": 6.6929,
+      "h": 6.6929,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge1140"
+    },
+    {
+      "ref": "LOADCELL_AMPLIFIER",
+      "number": "10",
+      "net": "GND",
+      "x": 4274.17,
+      "y": 3487.37,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge1353"
+    },
+    {
+      "ref": "LOADCELL_AMPLIFIER",
+      "number": "1",
+      "net": "UNUSED1",
+      "x": 4175.75,
+      "y": 3526.74,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge1218"
+    },
+    {
+      "ref": "LOADCELL_AMPLIFIER",
+      "number": "2",
+      "net": "UNUSED",
+      "x": 4175.75,
+      "y": 3516.89,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge1233"
+    },
+    {
+      "ref": "LOADCELL_AMPLIFIER",
+      "number": "3",
+      "net": "A+",
+      "x": 4175.75,
+      "y": 3507.05,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge1248"
+    },
+    {
+      "ref": "LOADCELL_AMPLIFIER",
+      "number": "4",
+      "net": "A-",
+      "x": 4175.75,
+      "y": 3497.21,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge1263"
+    },
+    {
+      "ref": "LOADCELL_AMPLIFIER",
+      "number": "5",
+      "net": "E-",
+      "x": 4175.75,
+      "y": 3487.37,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge1278"
+    },
+    {
+      "ref": "LOADCELL_AMPLIFIER",
+      "number": "6",
+      "net": "E+",
+      "x": 4175.75,
+      "y": 3477.52,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge1293"
+    },
+    {
+      "ref": "LOADCELL_AMPLIFIER",
+      "number": "7",
+      "net": "VCC",
+      "x": 4274.17,
+      "y": 3516.89,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge1308"
+    },
+    {
+      "ref": "LOADCELL_AMPLIFIER",
+      "number": "8",
+      "net": "D3",
+      "x": 4274.17,
+      "y": 3507.05,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge1323"
+    },
+    {
+      "ref": "LOADCELL_AMPLIFIER",
+      "number": "9",
+      "net": "D2",
+      "x": 4274.17,
+      "y": 3497.21,
+      "w": 6.0,
+      "h": 6.0,
+      "layer": "11",
+      "kind": "ELLIPSE",
+      "points": "",
+      "angle": 0.0,
+      "id": "gge1338"
+    }
+  ],
+  "tracks": [
+    {
+      "net": "A1",
+      "layer": "2",
+      "width": 1.0,
+      "points": [
+        [
+          4056.4999,
+          3514.4999
+        ],
+        [
+          4062.1199,
+          3508.8799
+        ],
+        [
+          4062.1199,
+          3463.1959
+        ],
+        [
+          4068.9999,
+          3456.3159
+        ],
+        [
+          4068.9999,
+          3453.9999
+        ]
+      ],
+      "id": "gge11079"
+    },
+    {
+      "net": "A2",
+      "layer": "2",
+      "width": 1.0,
+      "points": [
+        [
+          4068.9999,
+          3463.9999
+        ],
+        [
+          4073.8379,
+          3459.1619
+        ],
+        [
+          4136.9829,
+          3459.1619
+        ],
+        [
+          4139.6459,
+          3456.4989
+        ]
+      ],
+      "id": "gge11055"
+    },
+    {
+      "net": "E-",
+      "layer": "2",
+      "width": 1.0,
+      "points": [
+        [
+          4175.7499,
+          3487.3699
+        ],
+        [
+          4155.1299,
+          3487.3699
+        ],
+        [
+          4151.4999,
+          3490.9999
+        ]
+      ],
+      "id": "gge11046"
+    },
+    {
+      "net": "VCC",
+      "layer": "2",
+      "width": 3.937,
+      "points": [
+        [
+          4274.1699,
+          3516.8899
+        ],
+        [
+          4286.4999,
+          3504.5599
+        ],
+        [
+          4286.4999,
+          3455.5789
+        ]
+      ],
+      "id": "gge11043"
+    },
+    {
+      "net": "VCC",
+      "layer": "2",
+      "width": 3.937,
+      "points": [
+        [
+          4068.9999,
+          3483.9999
+        ],
+        [
+          4105.4699,
+          3520.4699
+        ],
+        [
+          4132.1519,
+          3520.4699
+        ],
+        [
+          4140.3239,
+          3512.2979
+        ],
+        [
+          4140.3239,
+          3464.8329
+        ],
+        [
+          4156.1569,
+          3448.9999
+        ]
+      ],
+      "id": "gge11031"
+    },
+    {
+      "net": "VCC",
+      "layer": "2",
+      "width": 3.937,
+      "points": [
+        [
+          4226.4999,
+          3455.5789
+        ],
+        [
+          4236.5529,
+          3445.5259
+        ],
+        [
+          4236.5529,
+          3427.9469
+        ],
+        [
+          4247.4999,
+          3416.9999
+        ]
+      ],
+      "id": "gge11010"
+    },
+    {
+      "net": "MOTORGND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4224.0009,
+          3551.0199
+        ],
+        [
+          4224.0009,
+          3546.5269
+        ],
+        [
+          4218.2169,
+          3540.7429
+        ],
+        [
+          4184.8739,
+          3540.7429
+        ],
+        [
+          4180.5019,
+          3545.1149
+        ],
+        [
+          4180.5019,
+          3546.4199
+        ],
+        [
+          4180.5009,
+          3546.4199
+        ]
+      ],
+      "id": "gge11007"
+    },
+    {
+      "net": "MOTORGND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4151.4999,
+          3540.9999
+        ],
+        [
+          4152.0999,
+          3540.3999
+        ],
+        [
+          4174.4809,
+          3540.3999
+        ],
+        [
+          4180.5009,
+          3546.4199
+        ]
+      ],
+      "id": "gge11004"
+    },
+    {
+      "net": "MOTORGND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4180.5009,
+          3546.4199
+        ],
+        [
+          4180.5009,
+          3551.0199
+        ]
+      ],
+      "id": "gge11001"
+    },
+    {
+      "net": "E+",
+      "layer": "2",
+      "width": 1.0,
+      "points": [
+        [
+          4151.4999,
+          3480.9999
+        ],
+        [
+          4154.9799,
+          3477.5199
+        ],
+        [
+          4175.7499,
+          3477.5199
+        ]
+      ],
+      "id": "gge10998"
+    },
+    {
+      "net": "D10",
+      "layer": "2",
+      "width": 1.0,
+      "points": [
+        [
+          4068.9999,
+          3403.9999
+        ],
+        [
+          4113.9999,
+          3448.9999
+        ],
+        [
+          4148.1229,
+          3448.9999
+        ],
+        [
+          4153.5059,
+          3443.6169
+        ],
+        [
+          4158.0049,
+          3443.6169
+        ],
+        [
+          4161.1859,
+          3446.7979
+        ],
+        [
+          4161.1859,
+          3450.8209
+        ],
+        [
+          4145.6779,
+          3466.3289
+        ],
+        [
+          4145.6779,
+          3481.3769
+        ],
+        [
+          4149.5389,
+          3485.2379
+        ],
+        [
+          4162.4379,
+          3485.2379
+        ],
+        [
+          4164.5329,
+          3483.1429
+        ],
+        [
+          4177.3769,
+          3483.1429
+        ],
+        [
+          4234.0009,
+          3539.7669
+        ],
+        [
+          4234.0009,
+          3551.0199
+        ]
+      ],
+      "id": "gge10986"
+    },
+    {
+      "net": "A0",
+      "layer": "2",
+      "width": 1.0,
+      "points": [
+        [
+          4068.9999,
+          3443.9999
+        ],
+        [
+          4062.1099,
+          3450.8899
+        ],
+        [
+          4062.1099,
+          3460.8899
+        ],
+        [
+          4056.4999,
+          3466.4999
+        ]
+      ],
+      "id": "gge10983"
+    },
+    {
+      "net": "D6",
+      "layer": "2",
+      "width": 1.0,
+      "points": [
+        [
+          4226.4999,
+          3445.4999
+        ],
+        [
+          4210.8799,
+          3429.8799
+        ],
+        [
+          4204.1719,
+          3429.8799
+        ],
+        [
+          4200.0519,
+          3433.9999
+        ],
+        [
+          4128.9999,
+          3433.9999
+        ]
+      ],
+      "id": "gge10980"
+    },
+    {
+      "net": "D9",
+      "layer": "2",
+      "width": 1.0,
+      "points": [
+        [
+          4128.9999,
+          3403.9999
+        ],
+        [
+          4123.7689,
+          3409.2309
+        ],
+        [
+          4123.7689,
+          3436.4419
+        ],
+        [
+          4126.3269,
+          3438.9999
+        ],
+        [
+          4199.9999,
+          3438.9999
+        ],
+        [
+          4206.4999,
+          3445.4999
+        ]
+      ],
+      "id": "gge10977"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4274.1699,
+          3487.3699
+        ],
+        [
+          4258.3029,
+          3487.3699
+        ]
+      ],
+      "id": "gge10974"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4253.4999,
+          3553.9999
+        ],
+        [
+          4253.4999,
+          3492.1729
+        ],
+        [
+          4258.3029,
+          3487.3699
+        ]
+      ],
+      "id": "gge10971"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4151.4999,
+          3470.9999
+        ],
+        [
+          4159.7199,
+          3470.9999
+        ]
+      ],
+      "id": "gge10950"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4253.4999,
+          3553.9999
+        ],
+        [
+          4245.0339,
+          3553.9999
+        ]
+      ],
+      "id": "gge10947"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4213.9999,
+          3550.9809
+        ],
+        [
+          4213.9999,
+          3555.1529
+        ]
+      ],
+      "id": "gge10944"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4213.9999,
+          3555.1529
+        ],
+        [
+          4220.1059,
+          3561.2589
+        ],
+        [
+          4240.4979,
+          3561.2589
+        ],
+        [
+          4245.0339,
+          3556.7229
+        ],
+        [
+          4245.0339,
+          3553.9999
+        ]
+      ],
+      "id": "gge10941"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4175.8419,
+          3454.8779
+        ],
+        [
+          4184.6709,
+          3463.7069
+        ],
+        [
+          4209.8699,
+          3463.7069
+        ],
+        [
+          4214.8739,
+          3458.7029
+        ],
+        [
+          4214.8739,
+          3441.8229
+        ],
+        [
+          4208.5509,
+          3435.4999
+        ],
+        [
+          4206.4999,
+          3435.4999
+        ]
+      ],
+      "id": "gge10938"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4159.7199,
+          3470.9999
+        ],
+        [
+          4175.8419,
+          3454.8779
+        ]
+      ],
+      "id": "gge10935"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4175.8419,
+          3454.8779
+        ],
+        [
+          4175.8419,
+          3448.9999
+        ]
+      ],
+      "id": "gge10932"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4258.3029,
+          3487.3699
+        ],
+        [
+          4258.3029,
+          3441.6659
+        ]
+      ],
+      "id": "gge10929"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4258.3029,
+          3441.6659
+        ],
+        [
+          4264.4689,
+          3435.4999
+        ],
+        [
+          4266.4999,
+          3435.4999
+        ]
+      ],
+      "id": "gge10926"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4258.3029,
+          3441.6659
+        ],
+        [
+          4252.1369,
+          3435.4999
+        ],
+        [
+          4246.4999,
+          3435.4999
+        ]
+      ],
+      "id": "gge10923"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4286.4999,
+          3435.4999
+        ],
+        [
+          4266.4999,
+          3435.4999
+        ]
+      ],
+      "id": "gge10914"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4266.4999,
+          3435.4999
+        ],
+        [
+          4266.4999,
+          3423.6429
+        ],
+        [
+          4249.8569,
+          3406.9999
+        ],
+        [
+          4247.4999,
+          3406.9999
+        ]
+      ],
+      "id": "gge10911"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4170.4999,
+          3550.9809
+        ],
+        [
+          4170.4999,
+          3555.9829
+        ],
+        [
+          4175.7759,
+          3561.2589
+        ],
+        [
+          4207.8939,
+          3561.2589
+        ],
+        [
+          4213.9999,
+          3555.1529
+        ]
+      ],
+      "id": "gge10908"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4170.4999,
+          3550.9809
+        ],
+        [
+          4147.9099,
+          3550.9809
+        ],
+        [
+          4141.7169,
+          3544.7879
+        ],
+        [
+          4141.7169,
+          3528.3189
+        ],
+        [
+          4149.0359,
+          3520.9999
+        ],
+        [
+          4151.4999,
+          3520.9999
+        ]
+      ],
+      "id": "gge10905"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4128.9999,
+          3493.9999
+        ],
+        [
+          4128.9999,
+          3483.9999
+        ]
+      ],
+      "id": "gge10902"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4068.9999,
+          3503.9999
+        ],
+        [
+          4071.4939,
+          3503.9999
+        ],
+        [
+          4078.2819,
+          3510.7879
+        ],
+        [
+          4078.2819,
+          3517.6279
+        ],
+        [
+          4071.4099,
+          3524.4999
+        ],
+        [
+          4056.4999,
+          3524.4999
+        ]
+      ],
+      "id": "gge10899"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4056.4999,
+          3524.4999
+        ],
+        [
+          4048.2799,
+          3524.4999
+        ]
+      ],
+      "id": "gge10896"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4055.6869,
+          3476.4999
+        ],
+        [
+          4055.6869,
+          3494.4999
+        ]
+      ],
+      "id": "gge10893"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4048.2799,
+          3524.4999
+        ],
+        [
+          4048.2799,
+          3501.0929
+        ],
+        [
+          4054.8729,
+          3494.4999
+        ],
+        [
+          4055.6869,
+          3494.4999
+        ]
+      ],
+      "id": "gge10890"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4055.6869,
+          3494.4999
+        ],
+        [
+          4056.4999,
+          3494.4999
+        ]
+      ],
+      "id": "gge10887"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4056.4999,
+          3476.4999
+        ],
+        [
+          4055.6869,
+          3476.4999
+        ]
+      ],
+      "id": "gge10884"
+    },
+    {
+      "net": "GND",
+      "layer": "2",
+      "width": 8.6614,
+      "points": [
+        [
+          4055.6869,
+          3476.4999
+        ],
+        [
+          4054.8729,
+          3476.4999
+        ],
+        [
+          4048.2789,
+          3469.9059
+        ],
+        [
+          4048.2789,
+          3452.6629
+        ],
+        [
+          4054.4419,
+          3446.4999
+        ],
+        [
+          4056.4999,
+          3446.4999
+        ]
+      ],
+      "id": "gge10881"
+    },
+    {
+      "net": "A3",
+      "layer": "1",
+      "width": 1.0,
+      "points": [
+        [
+          4068.9999,
+          3473.9999
+        ],
+        [
+          4084.0009,
+          3458.9989
+        ],
+        [
+          4184.5739,
+          3458.9989
+        ],
+        [
+          4193.1089,
+          3450.4639
+        ],
+        [
+          4261.5359,
+          3450.4639
+        ],
+        [
+          4266.4999,
+          3445.4999
+        ]
+      ],
+      "id": "gge11076"
+    },
+    {
+      "net": "MOTOR12VCC",
+      "layer": "1",
+      "width": 8.6614,
+      "points": [
+        [
+          4263.4999,
+          3553.9999
+        ],
+        [
+          4263.4999,
+          3550.0409
+        ],
+        [
+          4254.2019,
+          3540.7429
+        ],
+        [
+          4171.7869,
+          3540.7429
+        ],
+        [
+          4162.0439,
+          3530.9999
+        ],
+        [
+          4151.4999,
+          3530.9999
+        ]
+      ],
+      "id": "gge11073"
+    },
+    {
+      "net": "A+",
+      "layer": "1",
+      "width": 1.0,
+      "points": [
+        [
+          4175.7499,
+          3507.0499
+        ],
+        [
+          4155.4499,
+          3507.0499
+        ],
+        [
+          4151.4999,
+          3510.9999
+        ]
+      ],
+      "id": "gge11070"
+    },
+    {
+      "net": "A-",
+      "layer": "1",
+      "width": 1.0,
+      "points": [
+        [
+          4175.7499,
+          3497.2099
+        ],
+        [
+          4155.2899,
+          3497.2099
+        ],
+        [
+          4151.4999,
+          3500.9999
+        ]
+      ],
+      "id": "gge11067"
+    },
+    {
+      "net": "D8",
+      "layer": "1",
+      "width": 1.0,
+      "points": [
+        [
+          4286.4999,
+          3445.4999
+        ],
+        [
+          4253.1199,
+          3412.1199
+        ],
+        [
+          4253.1199,
+          3404.6679
+        ],
+        [
+          4249.3079,
+          3400.8559
+        ],
+        [
+          4142.1439,
+          3400.8559
+        ],
+        [
+          4128.9999,
+          3413.9999
+        ]
+      ],
+      "id": "gge11064"
+    },
+    {
+      "net": "D4",
+      "layer": "1",
+      "width": 1.0,
+      "points": [
+        [
+          4128.9999,
+          3453.9999
+        ],
+        [
+          4160.9999,
+          3453.9999
+        ],
+        [
+          4165.9999,
+          3448.9999
+        ]
+      ],
+      "id": "gge11061"
+    },
+    {
+      "net": "A2",
+      "layer": "1",
+      "width": 1.0,
+      "points": [
+        [
+          4139.6459,
+          3456.4989
+        ],
+        [
+          4181.7589,
+          3456.4989
+        ],
+        [
+          4197.1369,
+          3441.1209
+        ],
+        [
+          4242.1209,
+          3441.1209
+        ],
+        [
+          4246.4999,
+          3445.4999
+        ]
+      ],
+      "id": "gge11052"
+    },
+    {
+      "net": "D2",
+      "layer": "1",
+      "width": 1.0,
+      "points": [
+        [
+          4274.1699,
+          3497.2099
+        ],
+        [
+          4259.4049,
+          3482.4449
+        ],
+        [
+          4165.3769,
+          3482.4449
+        ],
+        [
+          4158.4299,
+          3475.4979
+        ],
+        [
+          4130.4979,
+          3475.4979
+        ],
+        [
+          4128.9999,
+          3473.9999
+        ]
+      ],
+      "id": "gge11049"
+    },
+    {
+      "net": "VCC",
+      "layer": "1",
+      "width": 3.937,
+      "points": [
+        [
+          4062.4509,
+          3486.5229
+        ],
+        [
+          4062.4509,
+          3498.5489
+        ],
+        [
+          4056.4999,
+          3504.4999
+        ]
+      ],
+      "id": "gge11040"
+    },
+    {
+      "net": "VCC",
+      "layer": "1",
+      "width": 3.937,
+      "points": [
+        [
+          4056.4999,
+          3456.4999
+        ],
+        [
+          4050.6409,
+          3462.3589
+        ],
+        [
+          4050.6409,
+          3481.3569
+        ],
+        [
+          4055.8069,
+          3486.5229
+        ],
+        [
+          4062.4509,
+          3486.5229
+        ]
+      ],
+      "id": "gge11037"
+    },
+    {
+      "net": "VCC",
+      "layer": "1",
+      "width": 3.937,
+      "points": [
+        [
+          4062.4509,
+          3486.5229
+        ],
+        [
+          4066.4769,
+          3486.5229
+        ],
+        [
+          4068.9999,
+          3483.9999
+        ]
+      ],
+      "id": "gge11034"
+    },
+    {
+      "net": "VCC",
+      "layer": "1",
+      "width": 3.937,
+      "points": [
+        [
+          4247.4999,
+          3416.9999
+        ],
+        [
+          4211.9999,
+          3416.9999
+        ]
+      ],
+      "id": "gge11028"
+    },
+    {
+      "net": "VCC",
+      "layer": "1",
+      "width": 3.937,
+      "points": [
+        [
+          4156.1569,
+          3448.9999
+        ],
+        [
+          4168.2849,
+          3436.8719
+        ],
+        [
+          4192.1279,
+          3436.8719
+        ],
+        [
+          4211.9999,
+          3416.9999
+        ]
+      ],
+      "id": "gge11025"
+    },
+    {
+      "net": "VCC",
+      "layer": "1",
+      "width": 3.937,
+      "points": [
+        [
+          4286.4999,
+          3455.5789
+        ],
+        [
+          4266.4999,
+          3455.5789
+        ]
+      ],
+      "id": "gge11022"
+    },
+    {
+      "net": "VCC",
+      "layer": "1",
+      "width": 3.937,
+      "points": [
+        [
+          4266.4999,
+          3455.5789
+        ],
+        [
+          4246.4999,
+          3455.5789
+        ]
+      ],
+      "id": "gge11019"
+    },
+    {
+      "net": "VCC",
+      "layer": "1",
+      "width": 3.937,
+      "points": [
+        [
+          4246.4999,
+          3455.5789
+        ],
+        [
+          4226.4999,
+          3455.5789
+        ]
+      ],
+      "id": "gge11016"
+    },
+    {
+      "net": "VCC",
+      "layer": "1",
+      "width": 3.937,
+      "points": [
+        [
+          4226.4999,
+          3455.5789
+        ],
+        [
+          4206.4999,
+          3455.5789
+        ]
+      ],
+      "id": "gge11013"
+    },
+    {
+      "net": "D10",
+      "layer": "1",
+      "width": 1.0,
+      "points": [
+        [
+          4229.3259,
+          3551.0199
+        ],
+        [
+          4229.3259,
+          3554.5259
+        ],
+        [
+          4226.1439,
+          3557.7079
+        ],
+        [
+          4201.8629,
+          3557.7079
+        ],
+        [
+          4195.1749,
+          3551.0199
+        ]
+      ],
+      "id": "gge10995"
+    },
+    {
+      "net": "D10",
+      "layer": "1",
+      "width": 1.0,
+      "points": [
+        [
+          4234.0009,
+          3551.0199
+        ],
+        [
+          4229.3259,
+          3551.0199
+        ]
+      ],
+      "id": "gge10992"
+    },
+    {
+      "net": "D10",
+      "layer": "1",
+      "width": 1.0,
+      "points": [
+        [
+          4190.5009,
+          3551.0199
+        ],
+        [
+          4195.1749,
+          3551.0199
+        ]
+      ],
+      "id": "gge10989"
+    },
+    {
+      "net": "GND",
+      "layer": "1",
+      "width": 8.6614,
+      "points": [
+        [
+          4068.9999,
+          3503.9999
+        ],
+        [
+          4068.8909,
+          3503.9999
+        ]
+      ],
+      "id": "gge10968"
+    },
+    {
+      "net": "GND",
+      "layer": "1",
+      "width": 8.6614,
+      "points": [
+        [
+          4067.7049,
+          3505.1789
+        ],
+        [
+          4067.7119,
+          3505.1789
+        ],
+        [
+          4068.8909,
+          3503.9999
+        ]
+      ],
+      "id": "gge10965"
+    },
+    {
+      "net": "GND",
+      "layer": "1",
+      "width": 8.6614,
+      "points": [
+        [
+          4247.4999,
+          3406.9999
+        ],
+        [
+          4211.9999,
+          3406.9999
+        ]
+      ],
+      "id": "gge10962"
+    },
+    {
+      "net": "GND",
+      "layer": "1",
+      "width": 8.6614,
+      "points": [
+        [
+          4151.4999,
+          3520.9999
+        ],
+        [
+          4137.0379,
+          3520.9999
+        ],
+        [
+          4134.8739,
+          3523.1639
+        ],
+        [
+          4125.2379,
+          3523.1639
+        ],
+        [
+          4108.5279,
+          3506.4539
+        ],
+        [
+          4108.5279,
+          3505.1789
+        ]
+      ],
+      "id": "gge10959"
+    },
+    {
+      "net": "GND",
+      "layer": "1",
+      "width": 8.6614,
+      "points": [
+        [
+          4067.7049,
+          3505.1789
+        ],
+        [
+          4108.5279,
+          3505.1789
+        ]
+      ],
+      "id": "gge10956"
+    },
+    {
+      "net": "GND",
+      "layer": "1",
+      "width": 8.6614,
+      "points": [
+        [
+          4108.5279,
+          3505.1789
+        ],
+        [
+          4119.7069,
+          3493.9999
+        ],
+        [
+          4128.9999,
+          3493.9999
+        ]
+      ],
+      "id": "gge10953"
+    },
+    {
+      "net": "GND",
+      "layer": "1",
+      "width": 8.6614,
+      "points": [
+        [
+          4246.4999,
+          3435.4999
+        ],
+        [
+          4226.4999,
+          3435.4999
+        ]
+      ],
+      "id": "gge10920"
+    },
+    {
+      "net": "GND",
+      "layer": "1",
+      "width": 8.6614,
+      "points": [
+        [
+          4226.4999,
+          3435.4999
+        ],
+        [
+          4206.4999,
+          3435.4999
+        ]
+      ],
+      "id": "gge10917"
+    },
+    {
+      "net": "D3",
+      "layer": "1",
+      "width": 1.0,
+      "points": [
+        [
+          4274.1699,
+          3507.0499
+        ],
+        [
+          4259.9709,
+          3492.8509
+        ],
+        [
+          4164.0069,
+          3492.8509
+        ],
+        [
+          4157.1559,
+          3485.9999
+        ],
+        [
+          4143.7749,
+          3485.9999
+        ],
+        [
+          4136.6679,
+          3478.8929
+        ],
+        [
+          4126.5179,
+          3478.8929
+        ],
+        [
+          4123.8379,
+          3476.2129
+        ],
+        [
+          4123.8379,
+          3469.1619
+        ],
+        [
+          4128.9999,
+          3463.9999
+        ]
+      ],
+      "id": "gge10878"
+    }
+  ],
+  "vias": [
+    {
+      "net": "A2",
+      "x": 4139.646,
+      "y": 3456.499,
+      "diameter": 2.4016,
+      "id": "gge11058"
+    }
+  ]
+}
