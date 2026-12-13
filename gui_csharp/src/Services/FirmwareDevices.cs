@@ -11,6 +11,11 @@ public sealed record FirmwareDevice(string Port, string Caption, string PnpId, s
     public bool IsBootloader => (Vid is "1B4F" && Pid is "9205") || (Vid is "2341" or "2A03" && Pid is "0036" or "0037");
     public bool IsSupported => (Vid == "2371" && Pid is "8067" or "8068") || IsBootloader || (Vid == "1B4F" && Pid == "9206") ||
         (Vid is "2341" or "2A03" && Pid is "8036" or "8037") || (Vid == "16D0" && Pid == "0D66");
+    // Shipped V3 motor and HID images can both enumerate as 2371:8067.
+    public bool DedicatedMotor => Vid=="2371" && Pid=="8068";
+    public bool SharedPid => Vid=="2371" && Pid=="8067";
+    public bool HidCandidate => IsSupported && !IsBootloader && !DedicatedMotor;
+    public bool MotorCandidate(bool dual) => dual ? IsSupported && !IsBootloader : IsNanoCandidate;
     public bool IsBluetooth => PnpId.StartsWith("BTH", StringComparison.OrdinalIgnoreCase);
     public bool IsNanoCandidate => !IsSupported && !IsBluetooth;
     public override string ToString() => $"{Port} · {Caption} {(IsBootloader ? "[BOOTLOADER]" : IsSupported ? "[Leonardo/32U4]" : Vid == "0403" ? "[FTDI - porta Nano possibile]" : Vid is "1A86" or "10C4" ? "[USB seriale - porta Nano possibile]" : "")}";
@@ -23,26 +28,49 @@ public static class FirmwareDevices
     [DllImport("cfgmgr32.dll", CharSet = CharSet.Unicode)] private static extern uint CM_Get_DevNode_PropertyW(uint node, ref PropertyKey key, out uint type, byte[] data, ref uint size, uint flags);
     [DllImport("cfgmgr32.dll")] private static extern uint CM_Get_Parent(out uint parent, uint node, uint flags);
     [DllImport("cfgmgr32.dll", CharSet = CharSet.Unicode)] private static extern uint CM_Get_Device_IDW(uint node, StringBuilder id, uint length, uint flags);
+    // Coalesce overlapping UI, HID and motor scans. Upload polls always use List directly.
+    private static readonly object InventoryLock=new();
+    private static IReadOnlyList<FirmwareDevice>? recent;
+    private static long expires;
+    public static IReadOnlyList<FirmwareDevice> Scan()
+    {
+        lock(InventoryLock)
+        {
+            if(recent!=null && Environment.TickCount64<expires)return recent;
+            recent=List();
+            expires=Environment.TickCount64+600;
+            return recent;
+        }
+    }
     public static IReadOnlyList<FirmwareDevice> List()
     {
         var devices = new List<FirmwareDevice>();
         string[] ports = SerialPort.GetPortNames();
-        try {
-        // FTDI COM interfaces commonly live under FTDIBUS, not USB.
-        using var search = new ManagementObjectSearcher("SELECT Caption, PNPDeviceID FROM Win32_PnPEntity WHERE ConfigManagerErrorCode = 0 AND Caption LIKE '%(COM%'");
-        search.Options.Timeout = TimeSpan.FromSeconds(3);
-        foreach (ManagementObject item in search.Get())
+        void Read(string query,bool serial)
         {
-            string caption = item["Caption"]?.ToString() ?? "", id = item["PNPDeviceID"]?.ToString() ?? "";
-            var port = Regex.Match(caption, @"\((COM\d+)\)", RegexOptions.IgnoreCase);
-            if (!port.Success) continue;
-            string vid = Regex.Match(id, "VID_([0-9A-F]{4})", RegexOptions.IgnoreCase).Groups[1].Value.ToUpperInvariant();
-            string pid = Regex.Match(id, "PID_([0-9A-F]{4})", RegexOptions.IgnoreCase).Groups[1].Value.ToUpperInvariant();
-            devices.Add(new(port.Groups[1].Value.ToUpperInvariant(), caption, id, Location(id), vid, pid));
+            try
+            {
+                using var search=new ManagementObjectSearcher(query);
+                search.Options.Timeout=TimeSpan.FromSeconds(3);
+                using var results=search.Get();
+                foreach(ManagementObject item in results)
+                using(item)
+                {
+                    string caption=item["Caption"]?.ToString()??"", id=item["PNPDeviceID"]?.ToString()??"";
+                    string port=serial ? item["DeviceID"]?.ToString()??"" :
+                        Regex.Match(caption,@"\bCOM\d+\b",RegexOptions.IgnoreCase).Value;
+                    if(!ports.Contains(port,StringComparer.OrdinalIgnoreCase) || id.Length==0)continue;
+                    string Field(string key)=>Regex.Match(id,key+@"_([0-9A-F]{4})",RegexOptions.IgnoreCase).Groups[1].Value.ToUpperInvariant();
+                    devices.Add(new(port.ToUpperInvariant(),caption,id,Location(id),Field("VID"),Field("PID")));
+                }
+            }
+            catch(Exception ex) when(ex is ManagementException or COMException or UnauthorizedAccessException or TimeoutException) { }
         }
-        } catch (ManagementException) { }
-          catch (System.Runtime.InteropServices.COMException) { }
-          catch (UnauthorizedAccessException) { }
+        if(ports.Length==0)return Array.Empty<FirmwareDevice>();
+        Read("SELECT DeviceID,Caption,PNPDeviceID FROM Win32_SerialPort WHERE ConfigManagerErrorCode=0",true);
+        // Some FTDI bridges only appear in the PnP inventory.
+        if(ports.Any(port=>!devices.Any(d=>d.Port.Equals(port,StringComparison.OrdinalIgnoreCase))))
+            Read("SELECT Caption,PNPDeviceID FROM Win32_PnPEntity WHERE ConfigManagerErrorCode=0 AND Caption LIKE '%COM%'",false);
         return MergePorts(ports,devices);
     }
     // Windows' serial-port inventory is authoritative even when WMI metadata is absent.

@@ -16,3 +16,7 @@ __pycache__/
 /artifacts/tests/*.exe
 /GUI/
 /bin/*.exe
+
+/artifacts/net8/
+/artifacts/sdk-download-*/
+/bin/*.zip

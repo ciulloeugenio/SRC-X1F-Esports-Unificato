@@ -43,29 +43,46 @@ public sealed class NanoAutoConnect : IDisposable
     public bool Enabled {get{lock(_gate)return _state.Enabled;}}
     public RememberedNano? Remembered {get{lock(_gate)return _state.Device;}}
     public NanoAutoConnect(INanoConnection nano,NanoDeviceStore store,Func<IReadOnlyList<FirmwareDevice>>? list=null,Func<long>? now=null)
-    {_nano=nano;_store=store;_list=list??FirmwareDevices.List;_now=now??(()=>Environment.TickCount64);_state=store.Load();}
+    {_nano=nano;_store=store;_list=list??FirmwareDevices.Scan;_now=now??(()=>Environment.TickCount64);_state=store.Load();}
     void Save(){try{_store.Save(_state);}catch(Exception ex) when(ex is IOException or UnauthorizedAccessException){StatusChanged?.Invoke("Nano connesso, ma impossibile salvare la preferenza: "+ex.Message);}}
     public void ReloadForBoard(){lock(_gate){_state=_store.Load();_preferredPort=null;_next=0;_manual=false;}}
     public static IReadOnlyList<FirmwareDevice> Candidates(IEnumerable<FirmwareDevice> inventory,RememberedNano? known,string? leonardo)
     {
-        var candidates=inventory.Where(d=>(BoardProfile.Current.DualLeonardo ? d.IsSupported && !d.IsBootloader && d.Pid!="8067" : d.IsNanoCandidate)&&!string.Equals(d.Port,leonardo,StringComparison.OrdinalIgnoreCase));
-        if(BoardProfile.Current.Gray)return Array.Empty<FirmwareDevice>();
-        if(known==null)return candidates.Where(d=>BoardProfile.Current.DualLeonardo || d.Vid is "0403" or "1A86" or "10C4").ToArray();
-        // A stable PnP identity follows a COM renumbering. Do not substitute a different Nano.
-        if(!string.IsNullOrEmpty(known.PnpId))return candidates.Where(d=>string.Equals(d.PnpId,known.PnpId,StringComparison.OrdinalIgnoreCase)).ToArray();
-        return candidates.Where(d=>string.Equals(d.Port,known.Port,StringComparison.OrdinalIgnoreCase)).ToArray();
+        var board=BoardProfile.Current;
+        if(board.Gray)return Array.Empty<FirmwareDevice>();
+        bool SavedPort(FirmwareDevice d)=>d.Port.Equals(known?.Port,StringComparison.OrdinalIgnoreCase);
+        var candidates=inventory.Where(d=>!d.Port.Equals(leonardo,StringComparison.OrdinalIgnoreCase))
+            .Where(d=>d.MotorCandidate(board.DualLeonardo) || (SavedPort(d) && d.PnpId==""))
+            .Where(d=>!board.DualLeonardo || d.DedicatedMotor || !string.IsNullOrEmpty(leonardo))
+            .OrderByDescending(d=>d.DedicatedMotor).ToArray();
+        if(known!=null)
+        {
+            var match=candidates.Where(d=>!string.IsNullOrEmpty(known.PnpId) &&
+                d.PnpId.Equals(known.PnpId,StringComparison.OrdinalIgnoreCase)).ToArray();
+            if(match.Length>0)return match;
+            var fallback=candidates.Where(d=>SavedPort(d) && (d.PnpId=="" || string.IsNullOrEmpty(known.PnpId)
+                || (board.DualLeonardo && (d.SharedPid || d.DedicatedMotor)))).ToArray();
+            if(fallback.Length>0)return fallback;
+            if(!board.DualLeonardo)return Array.Empty<FirmwareDevice>();
+            var motors=candidates.Where(d=>d.DedicatedMotor || d.SharedPid).ToArray();
+            return motors.Length==1 ? motors : Array.Empty<FirmwareDevice>();
+        }
+        return candidates.Where(d=>board.DualLeonardo || d.Vid is "0403" or "1A86" or "10C4").ToArray();
     }
     bool Cancelled(int generation){lock(_gate)return _disposed||_maintenance||_manual||!_state.Enabled||generation!=_generation;}
     void Remember(string port,IReadOnlyList<FirmwareDevice> inventory)
     {
         var device=inventory.FirstOrDefault(d=>string.Equals(d.Port,port,StringComparison.OrdinalIgnoreCase));
-        lock(_gate){_state.Device=new(port,device?.PnpId??"",device?.Location??"",device?.Vid??"",device?.Pid??"");Save();}
+        lock(_gate){
+            if(string.IsNullOrEmpty(device?.PnpId) && _state.Device?.Port==port){Save();return;}
+            _state.Device=new(port,device?.PnpId??"",device?.Location??"",device?.Vid??"",device?.Pid??"");Save();}
     }
     public async Task TryConnectAsync(string? leonardo)
     {
         int generation;RememberedNano? known;string? preferred;
         lock(_gate){if(_disposed||_maintenance||_manual||!_state.Enabled||_nano.IsConnected||_now()<_next)return;generation=_generation;known=_state.Device;preferred=_preferredPort;}
         if(Interlocked.Exchange(ref _attempting,1)!=0)return;
+        bool probed=false;
         try
         {
             var inventory=await Task.Run(_list);
@@ -76,13 +93,14 @@ public sealed class NanoAutoConnect : IDisposable
             {
                 if(Cancelled(generation))return;
                 StatusChanged?.Invoke("Connessione automatica controller motore su "+device.Port+": attendo l'identificazione...");
+                probed=true;
                 bool connected=await Task.Run(()=>_nano.Connect(device.Port));
                 if(Cancelled(generation)){if(connected)_nano.Disconnect();return;}
                 if(connected){Remember(device.Port,inventory);lock(_gate)_preferredPort=null;return;}
             }
         }
         catch(Exception ex){StatusChanged?.Invoke("Ricerca controller motore: "+ex.Message);}
-        finally{lock(_gate)_next=_now()+5000;Volatile.Write(ref _attempting,0);}
+        finally{lock(_gate)_next=_now()+(probed?5000:0);Volatile.Write(ref _attempting,0);}
     }
     async Task WaitIdle()
     {
@@ -102,7 +120,7 @@ public sealed class NanoAutoConnect : IDisposable
             if(ok){
                 IReadOnlyList<FirmwareDevice> inventory;
                 try{inventory=await Task.Run(_list);}catch(Exception ex){inventory=Array.Empty<FirmwareDevice>();StatusChanged?.Invoke("Nano riconosciuto; metadati della porta non disponibili: "+ex.Message);}
-                lock(_gate){if(_disposed||_maintenance||generation!=_generation){_nano.Disconnect();return false;}_state.Enabled=true;Remember(port,inventory);}
+                lock(_gate){if(_disposed||_maintenance||generation!=_generation){_nano.Disconnect();return false;}_state.Enabled=true;_preferredPort=null;Remember(port,inventory);}
             }
             return ok;
         }

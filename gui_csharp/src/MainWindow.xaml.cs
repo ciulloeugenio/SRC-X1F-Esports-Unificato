@@ -52,6 +52,7 @@ namespace PedalCalibrator3Axis
             if(!_offline)_nanoAuto=new NanoAutoConnect(_comm.Nano,new NanoDeviceStore());
             SettingsPanel.SetAutoNanoEnabled(_nanoAuto?.Enabled??true);
             SettingsPanel.AutoNanoChanged+= enabled=>{_nanoAuto?.SetEnabled(enabled);if(enabled&&!_firmwareBusy)_=_nanoAuto?.TryConnectAsync(_comm.PortName);};
+            SettingsPanel.MotorPort = () => _comm.Nano.PortName ?? _nanoAuto?.Remembered?.Port;
             SettingsPanel.ConnectNano = port => _nanoAuto?.ConnectManualAsync(port)??Task.FromResult(false);
             SettingsPanel.LeonardoPort = ()=>_comm.PortName;
             SettingsPanel.DisconnectNano = ()=>{_nanoAuto?.DisconnectManually();SettingsPanel.SetAutoNanoEnabled(false);};
@@ -71,6 +72,7 @@ namespace PedalCalibrator3Axis
             FirmwarePanel.PrepareUploadAsync = PrepareFirmware;
             FirmwarePanel.CompleteUpload = FinishFirmware;
             FirmwarePanel.ConnectedPort = () => _comm.PortName;
+            FirmwarePanel.ConnectedMotorPort = () => _comm.Nano.PortName;
             _comm.PrepareIdentifiedBoardAsync=(identity,port)=>Dispatcher.InvokeAsync(async()=>{
                 if(_closing||_firmwareBusy)throw new OperationCanceledException();
                 BoardSelector.IsEnabled=FirmwarePanel.IsEnabled=SettingsPanel.IsEnabled=false;_haptics.SetFirmwareMode(true);
@@ -87,7 +89,7 @@ namespace PedalCalibrator3Axis
                     BoardSubtitle.Text=identity.Summary(port);AppendDebug("Riconosciuta "+identity.Summary(port));
                 }finally{_haptics.SetFirmwareMode(false);BoardSelector.IsEnabled=FirmwarePanel.IsEnabled=SettingsPanel.IsEnabled=true;}
             }).Task.Unwrap();
-            _comm.Nano.IdentityChanged+=(identity,port)=>{if(!_closing)Dispatcher.InvokeAsync(()=>FirmwarePanel.SetMotorIdentity(identity,port));};
+            _comm.Nano.IdentityChanged+=(identity,port)=>{if(!_closing)Dispatcher.InvokeAsync(()=>{FirmwarePanel.SetMotorIdentity(identity,port);SettingsPanel.SelectMotorPort(port);RefreshPorts();});};
             HapticsPanel.SettingsChanged += _haptics.Configure;
             HapticsPanel.TestRequested += TestHaptic;
             _haptics.StatusChanged += status => { if (!_closing) Dispatcher.InvokeAsync(() => HapticsPanel.SetStatus(status)); };
@@ -132,6 +134,7 @@ namespace PedalCalibrator3Axis
             _autoConnectTimer.Interval = TimeSpan.FromSeconds(1.5);
             _autoConnectTimer.Tick += (s, e) =>
             {
+                if(++_portTicks%2==0)RefreshPorts();
                 if(!_closing&&!_firmwareBusy&&!_offline)_=_nanoAuto?.TryConnectAsync(_comm.PortName);
                 if (_autoConnectEnabled && !_closing && !_comm.IsConnected)
                 {
@@ -181,6 +184,7 @@ namespace PedalCalibrator3Axis
         }
         private void ApplyBoard(){
             FirmwarePanel.ApplyBoard();SettingsPanel.ApplyBoard();
+            SettingsPanel.SetAutoNanoEnabled(_nanoAuto?.Enabled??true);
             BoardSubtitle.Text=BoardProfile.Current.Gray?"Rx gas A0 · Ry HX711 · Rz frizione A1 · motore D10":"Rx gas AIN0 · Ry INA333/HX711 · Rz frizione AIN1";
             if(BoardProfile.Current.Gray)_brakeSource=1;
             RefreshLanguage();
@@ -282,19 +286,28 @@ namespace PedalCalibrator3Axis
             _comm.TriggerHaptic(power, duration);
         }
 
-        private void RefreshPorts()
+        private bool _refreshing;
+        private int _portTicks;
+        private async void RefreshPorts()
         {
-            var ports = _comm.GetAvailablePorts();
-            CmbPorts.ItemsSource = ports;
-            string? pedalPort = _comm.PortName;
-            if (!string.IsNullOrEmpty(pedalPort) && Array.IndexOf(ports, pedalPort) >= 0)
+            if(_refreshing || _offline || _closing || _firmwareBusy)return;
+            _refreshing=true;
+            try
             {
-                CmbPorts.SelectedItem = pedalPort;
+                var devices=await Task.Run(FirmwareDevices.Scan);
+                if(_closing || _firmwareBusy)return;
+                SettingsPanel.ApplyInventory(devices);
+                if(CmbPorts.IsDropDownOpen)return;
+                var motor=_comm.Nano.PortName;
+                var pedal=_comm.PortName;
+                var ports=devices.Where(d=>d.Port!=motor && (d.HidCandidate || d.PnpId=="" || d.Port==pedal))
+                    .Select(d=>d.Port).ToArray();
+                var selected=pedal ?? CmbPorts.SelectedItem as string;
+                if(!ports.SequenceEqual(CmbPorts.Items.Cast<string>()))CmbPorts.ItemsSource=ports;
+                CmbPorts.SelectedItem=ports.Contains(selected)?selected:ports.Length==1?ports[0]:null;
             }
-            else if (ports.Length > 0 && CmbPorts.SelectedIndex < 0)
-            {
-                CmbPorts.SelectedIndex = 0;
-            }
+            catch(Exception ex){AppendDebug("Ricerca COM: "+ex.Message);}
+            finally{_refreshing=false;}
         }
 
         private void OnRefreshPortsClicked(object sender, RoutedEventArgs e)
@@ -331,6 +344,8 @@ namespace PedalCalibrator3Axis
                 LiveScope.SetConnected(connected);
                 SettingsPanel.SetHardwareConnected(connected);
                 _brakeWarningActive = false;
+                RefreshPorts();
+                if(connected && !_firmwareBusy)_=_nanoAuto?.TryConnectAsync(_comm.PortName);
                 if(!connected)FirmwarePanel.SetHidIdentity(null,null);
                 FirmwarePanel.SetDeviceInfo(null);
                 AppendDebug(connected ? L.F($"Connesso a {_comm.PortName}; lettura tarature e telemetria.") : L.T("Porta seriale disconnessa."));
@@ -445,7 +460,7 @@ namespace PedalCalibrator3Axis
                 return;
             }
 
-            _comm.SaveConfigToEeprom();
+            if(!_comm.SaveConfigToEeprom()){TxtLog.Text="Attendi la conferma della scheda.";return;}
             TxtLog.Text = L.T("Comando di scrittura EEPROM inviato ad Arduino Leonardo.");
         }
 
@@ -521,6 +536,7 @@ namespace PedalCalibrator3Axis
                         if(BoardProfile.Current.Gray && (profile.Gas.RawMin>1023 || profile.Gas.RawMax>1023 || profile.Clutch.RawMin>1023 || profile.Clutch.RawMax>1023))throw new ArgumentException("Il profilo usa valori ADS1115: per la grigia gas e frizione devono essere nel campo 0–1023.");
                         if(profile.BrakeSource!=_brakeSource)throw new ArgumentException("Il profilo usa una sorgente freno diversa. Seleziona prima INA333/HX711 nelle Impostazioni, poi carica il profilo.");
                         HapticsPanel.Apply(profile.Haptics);
+                        if(!_offline)HapticsPanel.Save();
                         CardGas.SetCalibration(profile.Gas);
                         CardBrake.SetCalibration(profile.Brake);
                         CardClutch.SetCalibration(profile.Clutch);

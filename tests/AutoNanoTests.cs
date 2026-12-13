@@ -24,6 +24,37 @@ internal static class AutoNanoTests
         var leo=new FirmwareDevice("COM7","Leo",@"USB\VID_2371&PID_8067","usb3","2371","8067");
         var known=new RememberedNano("COM5",nano5.PnpId,nano5.Location,nano5.Vid,nano5.Pid);
         Check(NanoAutoConnect.Candidates(new[]{leo,unknown,nano5},null,"COM7").Single()==nano5,"initial discovery probes USB bridges only");
+        Check(NanoAutoConnect.Candidates(new[]{unknown with {Port="COM5"}},known,"COM7").Count==1,"saved COM without WMI");
+        BoardProfile.Select(BoardProfile.All[2],false);
+        var dualMotor=new FirmwareDevice("COM12","MOTOR","new","usb4","2371","8068");
+        Check(NanoAutoConnect.Candidates(new[]{leo,dualMotor},known,null).Single()==dualMotor,"unique motor after USB move");
+        Check(NanoAutoConnect.Candidates(new[]{dualMotor,dualMotor with {Port="COM13"}},known,null).Count==0,"ambiguous replacement");
+        var shared=leo with { Port="COM8", PnpId="usb-motor", Location="usb8" };
+        var pair=new[]{leo,shared};
+        Check(NanoAutoConnect.Candidates(pair,null,null).Count==0,"wait for HID with identical USB descriptors");
+        Check(NanoAutoConnect.Candidates(pair,null,"COM7").Single()==shared,"legacy 8067 motor offered after HID");
+        Check(NanoAutoConnect.Candidates(pair,null,"COM8").Single()==leo,"reversed role assignment");
+        var saved=new RememberedNano("COM8","usb-motor","usb8","2371","8067");
+        Check(NanoAutoConnect.Candidates(pair,saved,null).Count==0,"saved COM cannot preempt HID startup");
+        var swapped=new[]{leo with {Port="COM8"},shared with {Port="COM7"}};
+        Check(NanoAutoConnect.Candidates(swapped,saved,"COM8").Single().Port=="COM7","COM assignment swapped");
+        var tempFile=Path.Combine(Path.GetTempPath(),Guid.NewGuid()+".json");
+        var motorStore=new NanoDeviceStore(tempFile);
+        var simulated=new FakeNano{Accept=port=>port=="COM8"};
+        using(var session=new NanoAutoConnect(simulated,motorStore,()=>pair))
+        {
+            await session.TryConnectAsync(null);
+            await session.TryConnectAsync("COM7");
+            Check(simulated.Attempts.SequenceEqual(new[]{"COM8"}) && simulated.IsConnected,"first V3 discovery skips HID");
+        }
+        simulated.Accept=port=>port=="COM7";
+        using(var session=new NanoAutoConnect(simulated,motorStore,()=>swapped))
+        {
+            await session.TryConnectAsync("COM8");
+            Check(simulated.PortName=="COM7" && motorStore.Load().Device?.Port=="COM7","V3 restart updates persistent port");
+        }
+        File.Delete(tempFile);
+        BoardProfile.Select(BoardProfile.All[1],false);
         var nano9=nano5 with{Port="COM9"};
         Check(NanoAutoConnect.Candidates(new[]{other,nano9},known,"COM7").Single()==nano9,"saved PnP follows COM renumbering");
         Check(NanoAutoConnect.Candidates(new[]{other},known,"COM7").Count==0,"different physical Nano not substituted");

@@ -6,7 +6,7 @@
     "MotorLeonardo.hex": "930B0B314823A285E16751F26F3420A3B6BD1EC39E143C83283DF67F9DAC532B",
     "Nano.hex": "45248E64BAB4020361644AC4EE569D2C4B6F91AAD2B7A55AC3E6525B92A5075C"
   },
-  "version": "4.1.0",
+  "version": "4.3.0",
   "controllerIdentities": [
     {
       "image": "GrayD10.hex",

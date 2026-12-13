@@ -1,10 +1,12 @@
 # SRC-X1F ESPORTS Unificato
 
-**Firmware, calibrazione e vibrazione per pedaliere sim racing · GUI 4.1.0 · firmware 1.0**
+**Firmware, calibrazione e vibrazione per pedaliere sim racing · GUI 4.3.0 · firmware 1.0**
 
 Una sola applicazione Windows per calibrare gas, freno e frizione, aggiornare i controller e configurare la vibrazione in tre configurazioni hardware.
 
-[Scarica il Setup per Windows x64](https://github.com/ciulloeugenio/SRC-X1F-Esports-Unificato/releases/download/v4.1.0/SRC-X1F-ESPORTS-Unificato-4.1.0-Setup.exe) · [Versione portatile e file di rilascio](https://github.com/ciulloeugenio/SRC-X1F-Esports-Unificato/releases/tag/v4.1.0) · [Manuale italiano illustrato (PDF)](output/pdf/Manuale_SRC-X1F_Italiano_4.1.0.pdf)
+[Installer Windows x64](https://github.com/ciulloeugenio/SRC-X1F-Esports-Unificato/releases/download/v4.3.0/SRC-X1F-ESPORTS-Unificato-4.3.0-Setup.exe) | [Versione portatile ZIP](https://github.com/ciulloeugenio/SRC-X1F-Esports-Unificato/releases/download/v4.3.0/SRC-X1F-4.3.0-Portatile.zip) | [Verifica delle COM](docs/VERIFICA_4.3.0.md) | [Manuale italiano 4.1 (PDF)](output/pdf/Manuale_SRC-X1F_Italiano_4.1.0.pdf)
+
+**Aggiornamento dalla 4.1 con firmware 1.0**. Basta aggiornare la GUI. Per le differenze rispetto alla 4.0 e alla 4.1 consulta il [changelog](CHANGELOG.md).
 
 | Scheda grigia | Nano + Leonardo | Leonardo + Leonardo |
 | --- | --- | --- |
@@ -57,7 +59,7 @@ Su Windows servono Arduino CLI con core `arduino:avr`, SDK .NET 8, strumenti C++
 
 La pubblicazione genera i file portatili in `GUI/` e il Setup in `bin/`. Per rigenerare il rapporto testuale dei collegamenti usa `python scripts/audit-schematics.py`. I [manifest dell'installer](bin/installer-manifest.json) riportano dimensioni e SHA-256 degli eseguibili, del bridge e delle immagini firmware.
 
-## Stato della versione 4.1.0
+## Verifiche precedenti della versione 4.1.0
 
 Il [rapporto di validazione](docs/VALIDAZIONE_4.1.0.md) documenta 301 controlli software, di cui 136 sul firmware e 165 sull'integrazione e sul layout. La validazione usa risposte simulate per il riconoscimento delle tre famiglie. Il collaudo elettrico e funzionale sulle PCB fisiche resta da fare. Le modifiche delle varie versioni sono nel [changelog](CHANGELOG.md).
 

@@ -25,7 +25,7 @@ public static class NanoHandshake
     public static NanoIdentity? Wait(Func<string> read,Action ping,Func<bool> cancelled,Func<long>? elapsed=null)
     {
         // Do not feed ASCII into an old bootloader: serial traffic can keep it awake.
-        var timer=Stopwatch.StartNew();elapsed??=()=>timer.ElapsedMilliseconds;long nextPing=StartupQuietMs;
+        var timer=Stopwatch.StartNew();elapsed??=()=>timer.ElapsedMilliseconds;long nextPing=BoardProfile.Current.DualLeonardo ? 0 : StartupQuietMs;
         while(elapsed()<TimeoutMs)
         {
             if(cancelled())return null;

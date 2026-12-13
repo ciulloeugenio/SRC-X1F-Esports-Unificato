@@ -3,7 +3,6 @@ using System.Diagnostics;
 using System.IO.Ports;
 using System.IO;
 using System.Linq;
-using System.Management;
 using System.Threading;
 using System.Threading.Tasks;
 using PedalCalibrator3Axis.Models;
@@ -21,6 +20,7 @@ public sealed class PedalComm : IDisposable
     private bool _maintenance;
     private readonly bool[] _loaded = new bool[3];
     private long _lastReceive;
+    private CalibrationSave _save=new();
     public bool IsConnected { get { lock (_gate) return _serial?.IsOpen == true; } }
     public string? PortName { get { lock (_gate) return _serial?.PortName; } }
     public bool AllConfigsLoaded { get { lock (_gate) return _loaded.All(x => x); } }
@@ -35,22 +35,15 @@ public sealed class PedalComm : IDisposable
     public Func<ControllerIdentity,string,Task>? PrepareIdentifiedBoardAsync {get;set;}
     public ControllerIdentity? Identity {get;private set;}
     private void Log(string message) => LogMessage?.Invoke(message);
-    public string[] GetAvailablePorts() => SerialPort.GetPortNames().OrderBy(x => x).ToArray();
-
-    // Discovery only lists likely USB serial devices. Identity is verified on the open port.
     private string[] CandidatePorts()
     {
         try
         {
-            using var search = new ManagementObjectSearcher("SELECT Caption, PNPDeviceID FROM Win32_PnPEntity WHERE PNPDeviceID LIKE '%VID_%'");
-            return search.Get().Cast<ManagementObject>().Where(o =>
-            {
-                string id = o["PNPDeviceID"]?.ToString() ?? "";
-                return new[] { "VID_2371", "VID_2341", "VID_2A03", "VID_1B4F", "VID_16D0" }.Any(v => id.Contains(v, StringComparison.OrdinalIgnoreCase));
-            }).Select(o => System.Text.RegularExpressions.Regex.Match(o["Caption"]?.ToString() ?? "", @"\((COM\d+)\)").Groups[1].Value)
-              .Where(x => x.Length > 0).Distinct().ToArray();
+            var motor=Nano.PortName;
+            return FirmwareDevices.Scan().Where(d=>d.HidCandidate && d.Port!=motor)
+                .OrderByDescending(d=>d.SharedPid).Select(d=>d.Port).ToArray();
         }
-        catch { return Array.Empty<string>(); }
+        catch(Exception ex){Log("Ricerca porte HID: "+ex.Message);return Array.Empty<string>();}
     }
     public bool FindAndConnect()
     {
@@ -96,7 +89,7 @@ public sealed class PedalComm : IDisposable
             lock (_gate)
             {
                 if (_disposed || _maintenance) return false;
-                Identity=board; _serial = port; _cancel = new CancellationTokenSource(); token = _cancel.Token;
+                _save=new(); Identity=board; _serial = port; _cancel = new CancellationTokenSource(); token = _cancel.Token;
                 Array.Clear(_loaded); _lastReceive = Environment.TickCount64;
             }
             SerialPort sessionPort = port;
@@ -115,6 +108,19 @@ public sealed class PedalComm : IDisposable
                         if (Environment.TickCount64 - Interlocked.Read(ref _lastReceive) > 2000) break;
                         tick++;
                         if (!AllConfigsLoaded && tick % 2 == 0) RequestConfig();
+                        lock(_gate)
+                        {
+                            if(!ReferenceEquals(sessionPort,_serial)) break;
+                            long now=Environment.TickCount64;
+                            if(_save.TimedOut(now))
+                            {
+                                _save=new();
+                                Array.Clear(_loaded);
+                                RequestConfig();
+                                Log("Conferma mancante. Verifica le tarature e premi Salva in EEPROM.");
+                            }
+                            else if(AllConfigsLoaded && _save.Begin(now)) SendPacket(0x03,Array.Empty<byte>());
+                        }
                         Ping();
                         if (tick % 5 == 0) RequestDeviceInfo();
                     }
@@ -147,8 +153,7 @@ public sealed class PedalComm : IDisposable
     }
     public async Task EnterFirmwareMode()
     {
-        lock (_gate) _maintenance = true;
-        Disconnect();
+        lock (_gate) { Disconnect(); _maintenance = true; }
         var timer = Stopwatch.StartNew();
         while (Volatile.Read(ref _connecting) != 0)
         {
@@ -157,7 +162,16 @@ public sealed class PedalComm : IDisposable
         }
     }
     public void ExitFirmwareMode() { lock (_gate) _maintenance = false; }
-    public void Disconnect() { SerialPort? port; lock (_gate) port = _serial; if (port != null) DisconnectSession(port); }
+    public void Disconnect()
+    {
+        lock (_gate)
+        {
+            if (_serial is not { } port) return;
+            // Serial ordering puts this after the last edit even on an immediate exit.
+            if (AllConfigsLoaded && _save.FlushOnClose) SendPacket(0x03,Array.Empty<byte>());
+            DisconnectSession(port);
+        }
+    }
     private void DisconnectSession(SerialPort port)
     {
         lock (_gate)
@@ -190,10 +204,23 @@ public sealed class PedalComm : IDisposable
     public void SendPedalCalibration(byte index, PedalCalibration calibration)
     {
         calibration.Validate(index);
-        SendPacket(0x02, new[] { index }.Concat(calibration.ToBytes()).ToArray());
+        lock(_gate)
+        {
+            if(!AllConfigsLoaded)return;
+            _save.Sent(Environment.TickCount64);
+            SendPacket(0x02, new[] { index }.Concat(calibration.ToBytes()).ToArray());
+        }
     }
-    public void SaveConfigToEeprom() { if (AllConfigsLoaded) SendPacket(0x03, Array.Empty<byte>()); }
-    public void ResetDefaults() { lock (_gate) Array.Clear(_loaded); SendPacket(0x05, Array.Empty<byte>()); }
+    public bool SaveConfigToEeprom()
+    {
+        lock(_gate)
+        {
+            if(!AllConfigsLoaded || !_save.Begin(Environment.TickCount64,true))return false;
+            SendPacket(0x03, Array.Empty<byte>());
+            return IsConnected;
+        }
+    }
+    public void ResetDefaults() { lock (_gate) { _save=new(); Array.Clear(_loaded); } SendPacket(0x05, Array.Empty<byte>()); }
     public bool HapticConnected => BoardProfile.Current.Gray ? IsConnected : Nano.IsConnected;
     public void TriggerHaptic(byte intensity, ushort duration) {
         duration=Math.Min(duration,(ushort)2000);
@@ -221,6 +248,8 @@ public sealed class PedalComm : IDisposable
             else if (cmd == 0x0B && data.Length == 8) DeviceInfoReceived?.Invoke(DeviceInfo.Parse(data));
             else if (cmd is 0x02 or 0x03 or 0x05 or 0x06 && data.Length == 1)
             {
+                if(cmd==0x02)_save.Accepted(data[0]==1);
+                if(cmd==0x03)_save.Completed(data[0]==1,Environment.TickCount64);
                 if (data[0] != 1) {
                     Log(L.F($"Comando 0x{cmd:X2} rifiutato dal firmware."));
                     if(cmd is 0x02 or 0x05){Array.Clear(_loaded);RequestConfig();}

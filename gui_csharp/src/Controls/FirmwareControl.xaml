@@ -4,7 +4,7 @@
  <Viewbox Stretch="Uniform" StretchDirection="DownOnly">
   <Grid Width="1100" Height="610" Margin="20">
    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
-   <StackPanel Margin="0,0,0,18"><TextBlock Text="FIRMWARE · SRC-X1F ESPORTS · GUI 4.1.0" Foreground="White" FontSize="26"/>
+   <StackPanel Margin="0,0,0,18"><TextBlock Text="FIRMWARE · SRC-X1F ESPORTS · GUI 4.3.0" Foreground="White" FontSize="26"/>
     <TextBlock Text="Il modello selezionato in alto determina firmware, controller e collegamenti." Foreground="#A8B3CA" Margin="0,8,0,0"/>
     <TextBlock x:Name="DeviceFirmwareDetails" Foreground="#6DDCFF" Margin="0,8,0,0"/>
    </StackPanel>

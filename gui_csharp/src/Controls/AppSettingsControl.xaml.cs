@@ -11,8 +11,20 @@ public partial class AppSettingsControl : UserControl
     public Func<string,Task<bool>>? ConnectNano { get;set; }
     public Action? DisconnectNano {get;set;}
     public event Action<bool>? AutoNanoChanged;
-    public void SetAutoNanoEnabled(bool enabled)=>AutoNanoConnect.IsChecked=enabled;
-    private void OnAutoNanoChanged(object sender,RoutedEventArgs e)=>AutoNanoChanged?.Invoke(AutoNanoConnect.IsChecked==true);
+    private bool _syncAuto;
+    public Func<string?>? MotorPort {get;set;}
+    public void SetAutoNanoEnabled(bool enabled)
+    {
+        _syncAuto=true;
+        try { AutoNanoConnect.IsChecked=enabled; } finally { _syncAuto=false; }
+    }
+    public void SelectMotorPort(string? port)
+    {
+        if(port==null || port==LeonardoPort?.Invoke())return;
+        if(!NanoPort.Items.Contains(port))ApplyNanoPorts(NanoPort.Items.Cast<string>().Append(port).ToArray());
+        NanoPort.SelectedItem=port;
+    }
+    private void OnAutoNanoChanged(object sender,RoutedEventArgs e){if(!_syncAuto)AutoNanoChanged?.Invoke(AutoNanoConnect.IsChecked==true);}
     public Func<string?>? LeonardoPort {get;set;}
     private bool _refreshingPorts;
     public void ApplyNanoPorts(IEnumerable<string> ports)
@@ -20,13 +32,23 @@ public partial class AppSettingsControl : UserControl
         string? previous=NanoPort.SelectedItem as string;
         var available=ports.Where(p=>!string.Equals(p,LeonardoPort?.Invoke(),StringComparison.OrdinalIgnoreCase)).ToArray();
         NanoPort.ItemsSource=available;
-        NanoPort.SelectedItem=available.Contains(previous)?previous:available.Length==1?available[0]:null;
-        if(available.Length==0)NanoStatus.Text="Nessuna porta Nano disponibile: verifica la COM in Arduino IDE e premi Cerca porte.";
+        var saved=MotorPort?.Invoke();
+        NanoPort.SelectedItem=available.Contains(saved)?saved:available.Contains(previous)?previous:available.Length==1?available[0]:null;
+        if(available.Length>0 && NanoStatus.Text.StartsWith("Nessuna porta motore"))NanoStatus.Text="Seleziona la porta motore.";
+        if(available.Length==0)NanoStatus.Text="Nessuna porta motore disponibile. Verifica il collegamento USB.";
+    }
+    public void ApplyInventory(IReadOnlyList<Services.FirmwareDevice> devices)
+    {
+        if(NanoPort.IsDropDownOpen)return;
+        var dual=Services.BoardProfile.Current.DualLeonardo;
+        var ports=devices.Where(d=>d.MotorCandidate(dual) || (dual && d.PnpId==""))
+            .Select(d=>d.Port).Where(p=>p!=LeonardoPort?.Invoke()).ToArray();
+        if(!ports.SequenceEqual(NanoPort.Items.Cast<string>()))ApplyNanoPorts(ports);
     }
     private async Task RefreshNanoPorts()
     {
         if(_refreshingPorts)return;_refreshingPorts=true;
-        try { var devices=await Task.Run(Services.FirmwareDevices.List);ApplyNanoPorts(devices.Where(d=>Services.BoardProfile.Current.DualLeonardo?d.IsSupported&&!d.IsBootloader:d.IsNanoCandidate).Select(d=>d.Port)); }
+        try { ApplyInventory(await Task.Run(Services.FirmwareDevices.List)); }
         catch(Exception ex){NanoStatus.Text="Elenco porte: "+ex.Message;}
         finally{_refreshingPorts=false;}
     }
@@ -59,12 +81,12 @@ public partial class AppSettingsControl : UserControl
     private async void OnNanoRefresh(object sender,RoutedEventArgs e)=>await RefreshNanoPorts();
     private async void OnNanoConnect(object sender,RoutedEventArgs e)
     {
-        if(NanoPort.SelectedItem is not string port||ConnectNano==null){NanoStatus.Text="Seleziona la COM del Nano, ad esempio COM5 se è quella indicata da Arduino IDE.";return;}
+        if(NanoPort.SelectedItem is not string port||ConnectNano==null){NanoStatus.Text="Seleziona la COM del controller motore.";return;}
         NanoConnectButton.IsEnabled=false;
-        NanoStatus.Text=$"Connessione a {port}: attendo avvio e identificazione del Nano (fino a 10 secondi). Chiudi il monitor seriale Arduino IDE.";
+        NanoStatus.Text=$"Connessione a {port}: attendo avvio e identificazione del controller motore (fino a 10 secondi). Chiudi il monitor seriale Arduino IDE.";
         try{await ConnectNano(port);}finally{NanoConnectButton.IsEnabled=true;}
     }
-    private void OnNanoDisconnect(object sender,RoutedEventArgs e){DisconnectNano?.Invoke();NanoStatus.Text="Nano disconnesso";}
+    private void OnNanoDisconnect(object sender,RoutedEventArgs e){DisconnectNano?.Invoke();NanoStatus.Text="Controller motore disconnesso";}
 
     public event Action<AppPreferences>? PreferencesChanged;
     public AppSettingsControl()

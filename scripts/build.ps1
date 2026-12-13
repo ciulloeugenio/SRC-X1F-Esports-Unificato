@@ -12,7 +12,7 @@ try {
         @{Name='MotorLeonardo';Sketch='MotorController';Fqbn='arduino:avr:leonardo';Extra='';Product='SRC-X1F MOTOR';Pid='0x8068'}
     )
     foreach($target in $targets) {
-        $arguments=@('compile','--fqbn',$target.Fqbn,'--output-dir',"artifacts/firmware/$($target.Name)")
+        $arguments=@('compile','--clean','--fqbn',$target.Fqbn,'--output-dir',"artifacts/firmware/$($target.Name)")
         if($target.Product){$arguments+=@('--build-property','build.vid=0x2371','--build-property',"build.pid=$($target.Pid)",'--build-property',('build.usb_product="'+$target.Product+'"'),'--build-property','build.usb_manufacturer="SRC"')}
         if($target.Extra){$arguments+=@('--build-property',('compiler.cpp.extra_flags='+$target.Extra))}
         $arguments+=$target.Sketch
@@ -38,5 +38,5 @@ try {
     }
     $hashes=[ordered]@{}
     Get-ChildItem Firmware/*.hex | ForEach-Object {$hashes[$_.Name]=(Get-FileHash $_.FullName -Algorithm SHA256).Hash}
-    @{version='4.1.0';hardwareTested=$false;firmware=$hashes;controllerIdentities=@(@{image='GrayD10.hex';family='V1';role='HID';version='1.0'},@{image='LeonardoNano.hex';family='V2';role='HID';version='1.0'},@{image='Nano.hex';family='V2';role='MOTOR';version='1.0'},@{image='LeonardoDual.hex';family='V3';role='HID';version='1.0'},@{image='MotorLeonardo.hex';family='V3';role='MOTOR';version='1.0'})}|ConvertTo-Json -Depth 5|Set-Content Firmware/manifest.json -Encoding utf8
+    @{version='4.3.0';hardwareTested=$false;firmware=$hashes;controllerIdentities=@(@{image='GrayD10.hex';family='V1';role='HID';version='1.0'},@{image='LeonardoNano.hex';family='V2';role='HID';version='1.0'},@{image='Nano.hex';family='V2';role='MOTOR';version='1.0'},@{image='LeonardoDual.hex';family='V3';role='HID';version='1.0'},@{image='MotorLeonardo.hex';family='V3';role='MOTOR';version='1.0'})}|ConvertTo-Json -Depth 5|Set-Content Firmware/manifest.json -Encoding utf8
 } finally {Pop-Location}

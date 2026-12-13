@@ -8,6 +8,7 @@ public partial class FirmwareControl : UserControl
 {
     public Func<Task>? PrepareUploadAsync {get;set;}
     public Action<bool>? CompleteUpload {get;set;}
+    public Func<string?>? ConnectedMotorPort {get;set;}
     public Func<string?>? ConnectedPort {get;set;}
     public bool IsBusy {get;private set;}
     public string? LastUploadedNanoPort {get;private set;}
@@ -38,9 +39,9 @@ public partial class FirmwareControl : UserControl
         try
         {
             var devices=await Task.Run(FirmwareDevices.List);
-            string? previousNano=(NanoPorts.SelectedItem as FirmwareDevice)?.Port;
-            LeonardoPorts.ItemsSource=devices.Where(x=>x.IsSupported && x.Pid!="8068").ToArray();
-            var nanoPorts=devices.Where(x=>(BoardProfile.Current.DualLeonardo?x.IsSupported && x.Pid!="8067":x.IsNanoCandidate) && x.Port!=ConnectedPort?.Invoke()).ToArray();
+            string? previousNano=ConnectedMotorPort?.Invoke() ?? (NanoPorts.SelectedItem as FirmwareDevice)?.Port;
+            LeonardoPorts.ItemsSource=devices.Where(x=>x.IsSupported && !x.DedicatedMotor && x.Port!=ConnectedMotorPort?.Invoke()).ToArray();
+            var nanoPorts=devices.Where(x=>(BoardProfile.Current.DualLeonardo?x.IsSupported:x.IsNanoCandidate) && x.Port!=ConnectedPort?.Invoke()).ToArray();
             NanoPorts.ItemsSource=nanoPorts;
             NanoPorts.SelectedItem=nanoPorts.SingleOrDefault(x=>x.Port==previousNano) ?? (nanoPorts.Length==1?nanoPorts[0]:null);
             LeonardoPorts.SelectedItem=devices.SingleOrDefault(x=>x.IsSupported&&x.Port==ConnectedPort?.Invoke());
@@ -57,7 +58,8 @@ public partial class FirmwareControl : UserControl
         if(IsBusy)return;
         LastUploadedNanoPort=null;
         var selected=(nano?NanoPorts:LeonardoPorts).SelectedItem as FirmwareDevice;
-        if(nano && selected?.Port==(LeonardoPorts.SelectedItem as FirmwareDevice)?.Port){Status.Text="Le porte HID e motore devono essere diverse.";return;}
+        if(selected!=null && selected.Port==(nano?ConnectedPort:ConnectedMotorPort)?.Invoke()){Status.Text="Porta riservata all'altro controller.";return;}
+        if(nano && selected!=null && selected.Port==(LeonardoPorts.SelectedItem as FirmwareDevice)?.Port){Status.Text="Le porte HID e motore devono essere diverse.";return;}
         if(selected==null||(nano?ConfirmNano:ConfirmLeonardo).IsChecked!=true){Status.Text="Seleziona e conferma la porta della scheda.";return;}
         IsBusy=true;Enable(false);Progress.Visibility=Visibility.Visible;UploadLog.Clear();bool success=false,finished=false;
         var log=new Progress<string>(line=>{UploadLog.AppendText(line+Environment.NewLine);UploadLog.ScrollToEnd();if(!finished)Status.Text=line;});

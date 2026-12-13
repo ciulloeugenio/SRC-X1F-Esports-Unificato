@@ -23,6 +23,31 @@ internal static class Program
                 return 0;
             }
             var app=new App(false);app.InitializeComponent();
+            {
+            var file=Path.Combine(Path.GetTempPath(),Guid.NewGuid()+".json");
+            var panel=new HapticSettingsControl(file);
+            ((Slider)panel.FindName("ManualHapticPower")).Value=102;
+            ((Slider)panel.FindName("AbsPower")).Value=44;
+            ((Slider)panel.FindName("LockPower")).Value=58;
+            panel.Save();
+            var again=new HapticSettingsControl(file);
+            Check(((Slider)again.FindName("ManualHapticPower")).Value==102,"manual power restored after restart");
+            Check(again.Settings.AbsIntensity==44 && again.Settings.LockIntensity==58,"ABS and lock restored");
+            File.Delete(file);
+            var save=new CalibrationSave();
+            save.Sent(100); save.Accepted(true); save.Sent(500);
+            Check(!save.Begin(2200) && save.FlushOnClose,"wait for ACK and flush on exit");
+            save.Accepted(true);
+            Check(!save.Begin(1999) && save.Begin(2000) && !save.Begin(4500),"coalesce changes");
+            save.Completed(false,4500);
+            Check(save.Begin(6000),"retry refused EEPROM save");
+            save.Completed(true,6100);
+            Check(!save.Begin(9000) && !save.FlushOnClose,"no redundant save");
+            save.Sent(9100);save.Accepted(false);
+            Check(!save.Begin(12000),"rejected edit does not trigger a write");
+            save.Sent(13000);
+            Check(!save.TimedOut(15999) && save.TimedOut(16000),"recover missing acknowledgement");
+            }
             var p=new PedalCalibration{RawMin=32767,RawMax=0,Invert=true};p.Validate(0);
             Check(PedalCalibration.FromBytes(p.ToBytes()).RawMin==32767,"ADS full-range/decreasing calibration roundtrip");
             Check(p.ToBytes().Length==45,"wire layout");
@@ -100,6 +125,9 @@ internal static class Program
             var nanoSelector=(ComboBox)settings.FindName("NanoPort");
             Check(nanoSelector.Items.Count==1&&(string?)nanoSelector.SelectedItem=="COM5","Nano selector excludes connected Leonardo and selects sole candidate COM5");
             settings.ApplyNanoPorts(new[]{"COM5","COM10"});Check((string?)nanoSelector.SelectedItem=="COM5","refresh preserves selected Nano COM5");
+            settings.MotorPort=()=>"COM10";
+            settings.ApplyNanoPorts(new[]{"COM5","COM10"});
+            Check((string?)nanoSelector.SelectedItem=="COM10","restore saved COM among multiple ports");
             settings.BrakeSourceChanged+=_=>changed++;settings.SetBrakeSource(1);settings.SetBrakeSource(0);
             Check(changed==0,"config synchronization does not send source commands");
             ((ComboBox)settings.FindName("BrakeSourceSelector")).SelectedIndex=1;
@@ -130,7 +158,12 @@ internal static class Program
                     var motorImage=FirmwareImage.Parse(FirmwareTools.Resource(board.MotorImage));
                     Check(Encoding.ASCII.GetString(motorImage.FlashBytes).Contains("SRC_MOTOR:3.0.0"),"Leonardo motor distinct identity");
                     Check(NanoIdentity.Parse("SRC_MOTOR:3.0.0,D9,20000")!=null && NanoIdentity.Parse("SRC_NANO:3.0.0,D9,20000")==null,"motor handshake rejects wrong MCU role");
-                    var motorLeo=leo with{Pid="8068"};
+                    var sharedMotor=leo with{Port="COM11",PnpId="V3motor"};
+                    settings.ApplyInventory(new[]{leo,sharedMotor,ftdi,bluetooth});
+                    Check(nanoSelector.Items.Count==1 && (string?)nanoSelector.SelectedItem=="COM11","V3 shared PID visible in settings");
+                    var motorLeo=leo with{Pid="8068",Port="COM12"};
+                    Check(!motorLeo.HidCandidate && !ftdi.HidCandidate && leo.HidCandidate,"filter pedal ports by role");
+                    Check(!(leo with{Vid="2341",Pid="0036"}).MotorCandidate(true),"exclude bootloader from live motor scan");
                     Check(NanoAutoConnect.Candidates(new[]{ftdi,leo,motorLeo},null,null).SequenceEqual(new[]{motorLeo}),"dual Leonardo discovery excludes HID controller");
                 }
                 if(board.Gray){

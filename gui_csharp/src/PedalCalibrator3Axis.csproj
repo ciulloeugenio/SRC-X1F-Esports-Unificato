@@ -9,7 +9,7 @@
     <UseWindowsForms>true</UseWindowsForms>
     <AssemblyName>SRC_X1F_ESPORTS</AssemblyName>
     <RootNamespace>PedalCalibrator3Axis</RootNamespace>
-    <Version>4.1.0</Version>
+    <Version>4.3.0</Version>
     <ApplicationIcon>Assets\src-pedals.ico</ApplicationIcon>
     <Description>SRC-X1F ESPORTS Unificato</Description>
   </PropertyGroup>

@@ -1,3 +1,16 @@
+# GUI 4.3.0 / firmware 1.0 invariato
+
+- Riconoscimento dei due Leonardo con lo stesso VID/PID 2371:8067 tramite ruolo dichiarato dal firmware.
+- Ricerca COM tramite DeviceID Windows e inventario Plug and Play, con aggiornamento degli elenchi e ordinamento numerico.
+- Prove simulate di riavvio e scambio delle COM tra pedali e motore.
+
+# GUI 4.2.0 / firmware 1.0 invariato
+
+- Potenza del test manuale conservata al riavvio e recupero dei profili validi.
+- Selezione della COM memorizzata e ricerca separata per HID e motore V3.
+- Scrittura automatica in EEPROM dopo 1,5 secondi senza modifiche e conferma delle regolazioni.
+- Procedura per il collaudo con hardware in docs/VERIFICA_4.2.0.md.
+
 # GUI 4.1.0 / firmware V1-1.0, V2-1.0, V3-1.0
 
 - Identità firmware esplicita con famiglia, ruolo HID/MOTOR, versione e pin motore.

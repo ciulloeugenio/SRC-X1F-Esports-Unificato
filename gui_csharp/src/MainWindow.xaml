@@ -32,7 +32,7 @@
                     <StackPanel Orientation="Horizontal">
                         <TextBlock Text="🏎️ SRC PEDALS" FontSize="16" FontWeight="Black" Foreground="#FFFFFF"/>
                         <Border Margin="10,0,0,0" Background="#1D2A3D" BorderBrush="#00E5FF" BorderThickness="1" CornerRadius="4" Padding="6,2">
-                            <TextBlock Text="UNIFICATO 4.1" FontSize="9.5" FontWeight="Black" Foreground="#00E5FF"/>
+                            <TextBlock Text="UNIFICATO 4.3" FontSize="9.5" FontWeight="Black" Foreground="#00E5FF"/>
                         </Border>
                     </StackPanel>
                     <TextBlock x:Name="BoardSubtitle" Text="{DynamicResource Loc.976B9734B7CCC04B}" FontSize="10" FontWeight="SemiBold" Foreground="#7A8499" Margin="0,3,0,0"/>
